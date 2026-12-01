@@ -1875,6 +1875,18 @@
     "行铃": {
       "isLimited": false,
       "releaseOrder": 468
+    },
+    "初旬": {
+      "isLimited": false,
+      "releaseOrder": 469
+    },
+    "罗兰": {
+      "isLimited": false,
+      "releaseOrder": 470
+    },
+    "莫菲丝": {
+      "isLimited": false,
+      "releaseOrder": 471
     }
   },
   "skinObtainSourceAndCosts": {}
