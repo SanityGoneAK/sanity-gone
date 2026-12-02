@@ -363,5 +363,10 @@
     "branchName": "调度者",
     "class": "Specialist",
     "trait": "开启技能后可以造成超远距离的群体物理伤害"
+  },
+  "mechanizedrifleman": {
+    "branchName": "阵地射手",
+    "class": "Sniper",
+    "trait": "可以在自身周围部署<span class=\"keyword\">射击机关</span>，并转向<span class=\"keyword\">射击机关</span>以其攻击范围进行攻击"
   }
 }

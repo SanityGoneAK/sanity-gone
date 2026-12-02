@@ -3111,6 +3111,22 @@
     "usage": "用于提升镜匠的潜能。",
     "rarity": 5
   },
+  "p_char_4240_roland": {
+    "itemId": "p_char_4240_roland",
+    "name": "罗兰的信物",
+    "iconId": "p_char_4240_roland",
+    "description": "一盏精巧的手摇式发电提灯，引路人将它赠予你，只因你也同样在为寻找前路而奔走于黑夜。",
+    "usage": "用于提升罗兰的潜能。",
+    "rarity": 5
+  },
+  "p_char_4241_renatu": {
+    "itemId": "p_char_4241_renatu",
+    "name": "初旬的信物",
+    "iconId": "p_char_4241_renatu",
+    "description": "一根美丽的蓝色羽毛，来自不知名的羽兽。她为追寻那抹踪影而一路走来，沿途的收获却比它本身更为珍贵。",
+    "usage": "用于提升初旬的潜能。",
+    "rarity": 5
+  },
   "p_char_103_angel": {
     "itemId": "p_char_103_angel",
     "name": "Exusiai's Token",
@@ -4229,6 +4245,14 @@
     "iconId": "p_char_4246_dminon",
     "description": "他所触碰的一切皆会被染污，他交不出一件纯净的礼物。所以，他说，如果你有什么东西需要弃置，就交给他。至少他有办法让那东西消失。",
     "usage": "用于提升国度的潜能。",
+    "rarity": 6
+  },
+  "p_char_4152_morphs": {
+    "itemId": "p_char_4152_morphs",
+    "name": "莫菲丝的信物",
+    "iconId": "p_char_4152_morphs",
+    "description": "一个手工缝制的布艺挂件，莫菲丝称这不过是游戏之作，随手丢给了你。你将它挂在床头，收获一夜好梦。",
+    "usage": "用于提升莫菲丝的潜能。",
     "rarity": 6
   },
   "class_p_char_123_fang": {
