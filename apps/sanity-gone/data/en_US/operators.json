@@ -997096,6 +997096,21 @@
           ]
         },
         "voiceId": null
+      },
+      {
+        "type": "skin",
+        "name": "探天",
+        "skinId": "char_4213_skybx@epoque#62",
+        "illustId": "illust_char_4213_skybx_epoque#62",
+        "avatarId": "char_4213_skybx_epoque#62",
+        "portraitId": "char_4213_skybx_epoque#62",
+        "displaySkin": {
+          "modelName": "Skybox",
+          "drawerList": [
+            "臼"
+          ]
+        },
+        "voiceId": null
       }
     ],
     "summons": [],
