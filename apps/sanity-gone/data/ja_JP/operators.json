@@ -53142,7 +53142,7 @@
             "minElite": "PHASE_0",
             "minLevel": 1,
             "name": "源岩解析",
-            "description": "进驻制造站时，<@cc.kw>源石</>类配方的生产力<@cc.vup>+35%</>",
+            "description": "製造所配置時、<@cc.kw>源石</>製造の製造効率<@cc.vup>+35%</>",
             "skillIcon": "bskill_man_originium2"
           }
         ]
@@ -107823,7 +107823,7 @@
             "minElite": "PHASE_2",
             "minLevel": 1,
             "name": "扶危義侠",
-            "description": "応接室配置時、手がかり捜索速度<@cc.vup>+20%</>、<$cc.bd_b1><@cc.rem>俗世の憂</></><@cc.vup>10</>につき、追加で<@cc.vup>+1%</>",
+            "description": "応接室配置時、手がかり捜索速度<@cc.vup>+20%</>、<$cc.bd_b1><@cc.rem>俗世之憂</></><@cc.vup>10</>につき、追加で<@cc.vup>+1%</>",
             "skillIcon": "bskill_meet_bd_to_spd"
           }
         ]
@@ -332476,7 +332476,7 @@
             "minElite": "PHASE_2",
             "minLevel": 1,
             "name": "バベルの旗印",
-            "description": "制御中枢配置時、<$cc.c.room2><@cc.kw>他の施設</></>内で仕事中のオペレーターの体力が1時間ごとに<@cc.vup>+0.1</>回復し、<@cc.kw>シヴィライト・エテルナ</>を配置した場合は追加で<@cc.vup>+0.1</>回復（制御中枢内の他のスキル間とは<$cc.c.sui2_1><@cc.rem>特殊比較方式</></>が適用される）",
+            "description": "制御中枢配置時、<$cc.c.room2><@cc.kw>他の施設</></>内で仕事中のオペレーターの体力が1時間ごとに<@cc.vup>+0.1</>回復し、制御中枢に<@cc.kw>シヴィライト・エテルナ</>を配置した場合は追加で<@cc.vup>+0.1</>回復（制御中枢内の他のスキル間とは<$cc.c.sui2_1><@cc.rem>特殊比較方式</></>が適用される）",
             "skillIcon": "bskill_ctrl_cost_expand"
           }
         ]
@@ -566338,7 +566338,7 @@
             "minElite": "PHASE_2",
             "minLevel": 1,
             "name": "地下の住人",
-            "description": "貿易所配置時、基地内（補佐と活動室利用者を除く）に配置中の<$cc.tag.durin><@cc.kw>ドゥリン族</></>オペレーター<@cc.kw>1</>人につき（最大<@cc.kw>4</>人）、配置貿易所の<$cc.t.flow_gold><@cc.kw>純金生産ライン</></>の数<@cc.kw>1</>+",
+            "description": "貿易所配置時、基地内（補佐と活動室利用者を除く）に配置中の<$cc.tag.durin><@cc.kw>ドゥリン族</></>オペレーター<@cc.kw>1</>人につき（最大<@cc.kw>4</>人）、配置貿易所の<$cc.t.flow_gold><@cc.kw>純金生産ライン</></>の数+<@cc.kw>1</>",
             "skillIcon": "bskill_tra_flow_durin"
           }
         ]
@@ -581312,7 +581312,7 @@
             "minElite": "PHASE_0",
             "minLevel": 1,
             "name": "音感",
-            "description": "製造所配置時、宿舎中のオペレーター<@cc.kw>1</>人につき、<$cc.bd_a1><@cc.rem>知覚情報</></><@cc.vup>+1</>。<@cc.vup>1</>の<$cc.bd_a1><@cc.rem>知覚情報</></>が<@cc.vup>1</>の<$cc.bd_B><@cc.rem>静かなる共鳴</></>に転化される",
+            "description": "貿易所配置時、宿舎中のオペレーター<@cc.kw>1</>人につき、<$cc.bd_a1><@cc.rem>知覚情報</></><@cc.vup>+1</>。<@cc.vup>1</>の<$cc.bd_a1><@cc.rem>知覚情報</></>が<@cc.vup>1</>の<$cc.bd_B><@cc.rem>静かなる共鳴</></>に転化される",
             "skillIcon": "bskill_tra_bd_n1"
           }
         ]
@@ -611305,7 +611305,7 @@
             "minElite": "PHASE_0",
             "minLevel": 1,
             "name": "一蓮托生",
-            "description": "宿舎休養時、自身の<@cc.kw>体力が最大値</>であれば、同じ宿舎内で<@cc.kw>一つ前に</>配置したオペレーター1人と体力を入れ替わる",
+            "description": "宿舎休養時、自身の<@cc.kw>体力が最大値</>であれば、同じ宿舎内で<@cc.kw>一つ前に</>配置したオペレーター1人と体力を入れ替える",
             "skillIcon": "bskill_dorm_exchangeAp"
           }
         ]
@@ -736895,7 +736895,7 @@
             "minElite": "PHASE_0",
             "minLevel": 1,
             "name": "「物を以て喜ばず」",
-            "description": "制御中枢配置時、制御中枢内全員の体力が1時間ごとに<@cc.vup>+0.05</>回復。自身の体力が<@cc.kw>12</>を以下の時、<$cc.bd_b1><@cc.rem>俗世之憂</></><@cc.vup>+15</>",
+            "description": "制御中枢配置時、制御中枢内全員の体力が1時間ごとに<@cc.vup>+0.05</>回復。自身の体力が<@cc.kw>12</>以下の時、<$cc.bd_b1><@cc.rem>俗世之憂</></><@cc.vup>+15</>",
             "skillIcon": "bskill_ctrl_cost_bd1"
           }
         ]
@@ -841325,7 +841325,7 @@
             "minElite": "PHASE_2",
             "minLevel": 1,
             "name": "「まてない」",
-            "description": "製造所配置時、最初の1時間製造効率<@cc.vup>+20%</>、その後まで1時間ごと更に<@cc.vup>+1%</>、最終的に<@cc.vup>+25%</>になる",
+            "description": "製造所配置時、最初の1時間製造効率<@cc.vup>+20%</>、その後は1時間ごとにさらに<@cc.vup>+1%</>、最終的に<@cc.vup>+25%</>になる",
             "skillIcon": "bskill_man_spd_add1"
           }
         ]
@@ -880353,7 +880353,7 @@
             "minElite": "PHASE_1",
             "minLevel": 1,
             "name": "昇華",
-            "description": "配置宿舎内、全員の1時間ごとの体力回復量<@cc.vup>+0.1</>（同種の効果は高いほうのみ適用）",
+            "description": "配置宿舎内、自身を除く全員の1時間ごとの体力回復量<@cc.vup>+0.1</>（同種の効果は高いほうのみ適用）",
             "skillIcon": "bskill_dorm_all1"
           },
           {
@@ -1155767,7 +1155767,7 @@
             "minElite": "PHASE_2",
             "minLevel": 1,
             "name": "計算上手",
-            "description": "制御中枢配属時、貿易所に配置された<$cc.g.glasgow><@cc.kw>グラスゴー</></>オペレーター<@cc.vup>1</>人につき、受注効率<@cc.vup>+10%</>",
+            "description": "制御中枢配属時、同じ貿易所に配置された<$cc.g.glasgow><@cc.kw>グラスゴー</></>オペレーター<@cc.vup>1</>人につき、受注効率<@cc.vup>+10%</>",
             "skillIcon": "bskill_ctrl_g_limit&spd"
           }
         ]
@@ -1188585,7 +1188585,7 @@
             "minElite": "PHASE_0",
             "minLevel": 1,
             "name": "湖を越え山を越え",
-            "description": "貿易所配置時、配属オペレーターの1時間ごとの体力消費量<@cc.vup>-0.1</>、<$cc.bd_b1><@cc.rem>俗世の憂</></><@cc.vup>10</>につき、体力消費量が追加で<@cc.vup>-0.01</>",
+            "description": "貿易所配置時、配属オペレーターの1時間ごとの体力消費量<@cc.vup>-0.1</>、<$cc.bd_b1><@cc.rem>俗世之憂</></><@cc.vup>10</>につき、体力消費量が追加で<@cc.vup>-0.01</>",
             "skillIcon": "bskill_tra_bd_cost1"
           },
           {
@@ -1188593,7 +1188593,7 @@
             "minElite": "PHASE_2",
             "minLevel": 1,
             "name": "遠き便りを手に",
-            "description": "貿易所配置時、配属オペレーターの1時間ごとの体力消費量<@cc.vup>-0.1</>、<$cc.bd_b1><@cc.rem>俗世の憂</></><@cc.vup>10</>につき、体力消費量が追加で<@cc.vup>-0.02</>",
+            "description": "貿易所配置時、配属オペレーターの1時間ごとの体力消費量<@cc.vup>-0.1</>、<$cc.bd_b1><@cc.rem>俗世之憂</></><@cc.vup>10</>につき、体力消費量が追加で<@cc.vup>-0.02</>",
             "skillIcon": "bskill_tra_bd_cost2"
           }
         ]
@@ -1277848,7 +1277848,7 @@
             "minElite": "PHASE_2",
             "minLevel": 1,
             "name": "救援隊業務・災後検診",
-            "description": "事務室配置時、公開求人の最大同時求人可能数が2より1多いごとに、<$cc.bd_b1><@cc.rem>俗世の憂</></><@cc.vup>+10</>",
+            "description": "事務室配置時、公開求人の最大同時求人可能数が2より1多いごとに、<$cc.bd_b1><@cc.rem>俗世之憂</></><@cc.vup>+10</>",
             "skillIcon": "bskill_hire_spd_bd_n2"
           }
         ]
@@ -1537033,16 +1537033,16 @@
             "buffId": "train_spd&profession3[190]",
             "minElite": "PHASE_0",
             "minLevel": 1,
-            "name": "辅助专精·α",
-            "description": "进驻训练室协助位时，<@cc.kw>辅助</>干员的专精技能训练速度<@cc.vup>+30%</>",
+            "name": "補助エキスパートα",
+            "description": "訓練室で協力者として配置時、<@cc.kw>補助</>の訓練速度<@cc.vup>+30%</>",
             "skillIcon": "bskill_train_supporter1"
           },
           {
             "buffId": "train_spd&profession3[191]",
             "minElite": "PHASE_2",
             "minLevel": 1,
-            "name": "实战技巧：游击手",
-            "description": "进驻训练室协助位时，<@cc.kw>辅助</>干员的专精技能训练速度<@cc.vup>+30%</>，如果训练位干员分支为<@cc.kw>游击手</>，则训练速度额外<@cc.vup>+45%</>",
+            "name": "実戦技術：遊撃者",
+            "description": "訓練室で協力者として配置時、<@cc.kw>補助</>の訓練速度<@cc.vup>+30%</>。訓練者の職分が<@cc.kw>遊撃者</>である場合、訓練速度がさらに<@cc.vup>+45%</>",
             "skillIcon": "bskill_train_supportiveranger"
           }
         ]
@@ -1777280,7 +1777280,7 @@
             "minElite": "PHASE_0",
             "minLevel": 1,
             "name": "タイムラプス",
-            "description": "製造所配置時、最初の1時間製造効率<@cc.vup>+15%</>、その後まで1時間ごと更に<@cc.vup>+2%</>、最終的に<@cc.vup>+25%</>になる",
+            "description": "製造所配置時、最初の1時間製造効率<@cc.vup>+15%</>、その後は1時間ごとにさらに<@cc.vup>+2%</>、最終的に<@cc.vup>+25%</>になる",
             "skillIcon": "bskill_man_spd_add2"
           }
         ]
@@ -1808854,7 +1808854,7 @@
             "minElite": "PHASE_2",
             "minLevel": 1,
             "name": "コンビネーション",
-            "description": "製造所配置時、配置製造所の製造効率<@cc.vup>5%</>上昇（施設の数量による製造効率上昇を含めず）につき、製造効率<@cc.vup>+5%</>、最大<@cc.vup>40%</>",
+            "description": "製造所配置時、自身以外の配属オペレーターによる配置製造所の製造効率<@cc.vup>5%</>上昇（施設の数量による製造効率上昇を含めず）につき、製造効率<@cc.vup>+5%</>、最大<@cc.vup>40%</>",
             "skillIcon": "bskill_man_spd_variable21"
           }
         ]
@@ -1941109,7 +1941109,7 @@
             "minElite": "PHASE_0",
             "minLevel": 1,
             "name": "義侠の人脈",
-            "description": "応接室配置時、公開求人の最大同時求人可能数が2より1多いごとに、事務連絡速度<@cc.vup>+5%</>",
+            "description": "応接室配置時、公開求人の最大同時求人可能数が2より1多いごとに、手がかり捜索速度<@cc.vup>+5%</>",
             "skillIcon": "bskill_meet_spd_clue"
           }
         ]
@@ -2246801,7 +2246801,7 @@
             "minElite": "PHASE_0",
             "minLevel": 1,
             "name": "のんびり",
-            "description": "製造所配置時、最初の1時間製造効率<@cc.vup>+15%</>、その後まで1時間ごと更に<@cc.vup>+2%</>、最終的に<@cc.vup>+25%</>になる",
+            "description": "製造所配置時、最初の1時間製造効率<@cc.vup>+15%</>、その後は1時間ごとにさらに<@cc.vup>+2%</>、最終的に<@cc.vup>+25%</>になる",
             "skillIcon": "bskill_man_spd_add2"
           }
         ]
@@ -2265865,7 +2265865,7 @@
             "minElite": "PHASE_0",
             "minLevel": 1,
             "name": "せっかち",
-            "description": "製造所配置時、最初の1時間製造効率<@cc.vup>+20%</>、その後まで1時間ごと更に<@cc.vup>+1%</>、最終的に<@cc.vup>+25%</>になる",
+            "description": "製造所配置時、最初の1時間製造効率<@cc.vup>+20%</>、その後は1時間ごとにさらに<@cc.vup>+1%</>、最終的に<@cc.vup>+25%</>になる",
             "skillIcon": "bskill_man_spd_add1"
           }
         ]

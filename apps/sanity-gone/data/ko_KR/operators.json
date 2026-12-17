@@ -53141,8 +53141,8 @@
             "buffId": "manu_formula_spd[214]",
             "minElite": "PHASE_0",
             "minLevel": 1,
-            "name": "源岩解析",
-            "description": "进驻制造站时，<@cc.kw>源石</>类配方的生产力<@cc.vup>+35%</>",
+            "name": "원암 분석",
+            "description": "제조소에 배치 시, <@cc.kw>오리지늄</>류에 대한 생산력 <@cc.vup>+35%</>",
             "skillIcon": "bskill_man_originium2"
           }
         ]
@@ -332476,7 +332476,7 @@
             "minElite": "PHASE_2",
             "minLevel": 1,
             "name": "바벨의 깃발",
-            "description": "제어 센터에 배치 시, <$cc.c.room2><@cc.kw>기타 시설</></>의 작업 중인 오퍼레이터의 시간당 컨디션 회복<@cc.vup>+0.1</>, <@cc.kw>시빌라이트 에테르나</>가 제어 센터에 배치 시 추가로 <@cc.vup>+0.1</> (제어 센터의 버프와 <$cc.c.sui2_1><@cc.rem>특별 비교 규칙</></> 적용)",
+            "description": "제어 센터에 배치 시, <$cc.c.room2><@cc.kw>기타 시설</></>의 작업 중인 오퍼레이터의 시간당 컨디션 회복<@cc.vup>+0.1</>, <@cc.kw>시빌라이트 에테르나</>가 제어 센터에 배치되어 있으면 추가로 <@cc.vup>+0.1</> (제어 센터의 버프와 <$cc.c.sui2_1><@cc.rem>특별 비교 규칙</></> 적용)",
             "skillIcon": "bskill_ctrl_cost_expand"
           }
         ]
@@ -1184070,7 +1184070,7 @@
             "minElite": "PHASE_0",
             "minLevel": 1,
             "name": "팀워크",
-            "description": "제어 센터에 배치 시, 제어 센터 내 <$cc.tag.mh><@cc.kw>아이루와 유쾌한 친구들</></> 오퍼레이터 1명이 늘어날 때마다 <$cc.bd_felyne><@cc.rem>아이룰루</></> <@cc.vup>+2</>",
+            "description": "제어 센터에 배치 시, 제어 센터 내 <$cc.tag.mh><@cc.kw>아이루와 유쾌한 친구들</></> 오퍼레이터가 1명이 증가할 때마다 <$cc.bd_felyne><@cc.rem>아이룰루</></> <@cc.vup>+2</>",
             "skillIcon": "bskill_ctrl_felyne"
           }
         ]
@@ -1188585,7 +1188585,7 @@
             "minElite": "PHASE_0",
             "minLevel": 1,
             "name": "산 넘고 물 건너",
-            "description": "무역소에 배치 시, 무역소 내 오퍼레이터의 시간당 컨디션 소모 <@cc.vup>-0.1</>, 동시에 <$cc.bd_b1><@cc.rem>속세의 화식</></> <@cc.vup>10</>점당 추가로 <@cc.vup>-0.01</>",
+            "description": "무역소에 배치 시, 무역소 내 오퍼레이터의 시간당 컨디션 소모 <@cc.vup>-0.1</>, 보유한 <$cc.bd_b1><@cc.rem>속세의 화식</></> <@cc.vup>10</>점당 추가로 <@cc.vup>-0.01</>",
             "skillIcon": "bskill_tra_bd_cost1"
           },
           {
@@ -1188593,7 +1188593,7 @@
             "minElite": "PHASE_2",
             "minLevel": 1,
             "name": "만리전서",
-            "description": "무역소에 배치 시, 무역소 내 오퍼레이터의 시간당 컨디션 소모 <@cc.vup>-0.1</>, 동시에 <$cc.bd_b1><@cc.rem>속세의 화식</></> <@cc.vup>10</>점당 추가로 <@cc.vup>-0.02</>",
+            "description": "무역소에 배치 시, 무역소 내 오퍼레이터의 시간당 컨디션 소모 <@cc.vup>-0.1</>, 보유한 <$cc.bd_b1><@cc.rem>속세의 화식</></> <@cc.vup>10</>점당 추가로 <@cc.vup>-0.02</>",
             "skillIcon": "bskill_tra_bd_cost2"
           }
         ]
@@ -1294752,7 +1294752,7 @@
             "minElite": "PHASE_2",
             "minLevel": 1,
             "name": "우르수스 특제 음료",
-            "description": "제어 센터에 배치 시, 제어 센터 내 <$cc.g.ussg><@cc.kw>우르수스 학생자치단</> 오퍼레이터가 1명 증가할 때마다 <$cc.bd_tachanka><@cc.rem>우르수스 특제 음료</></> <@cc.vup>+1</>",
+            "description": "제어 센터에 배치 시, 제어 센터 내 <$cc.g.ussg><@cc.kw>우르수스 학생자치단</></> 오퍼레이터가 1명 증가할 때마다 <$cc.bd_tachanka><@cc.rem>우르수스 특제 음료</></> <@cc.vup>+1</>",
             "skillIcon": "bskill_ctrl_tachanka"
           }
         ]
@@ -1323864,7 +1323864,7 @@
             "minElite": "PHASE_2",
             "minLevel": 1,
             "name": "추억 회상",
-            "description": "인사부 사무실에 배치 시, <$cc.bd_a1_a1><@cc.rem>기억 조각</> <@cc.vup>1</>개마다 <$cc.bd_a1><@cc.rem>감지 정보</></> <@cc.vup>1</>점으로 전환, 컨디션 소진 시 모든 <$cc.bd_a1_a1><@cc.rem>기억 조각</></>과 자신이 누적한 <$cc.bd_a1><@cc.rem>감지 정보</></> 초기화",
+            "description": "인사부 사무실에 배치 시, <$cc.bd_a1_a1><@cc.rem>기억 조각</></> <@cc.vup>1</>개마다 <$cc.bd_a1><@cc.rem>감지 정보</></> <@cc.vup>1</>점으로 전환, 컨디션 소진 시 모든 <$cc.bd_a1_a1><@cc.rem>기억 조각</></>과 자신이 누적한 <$cc.bd_a1><@cc.rem>감지 정보</></> 초기화",
             "skillIcon": "bskill_hire_spd_memento"
           }
         ]
@@ -1537033,16 +1537033,16 @@
             "buffId": "train_spd&profession3[190]",
             "minElite": "PHASE_0",
             "minLevel": 1,
-            "name": "辅助专精·α",
-            "description": "进驻训练室协助位时，<@cc.kw>辅助</>干员的专精技能训练速度<@cc.vup>+30%</>",
+            "name": "서포터 마스터리 α",
+            "description": "훈련실에 배치 시, <@cc.kw>서포터</> 오퍼레이터의 스킬 훈련 속도 <@cc.vup>+30%</>",
             "skillIcon": "bskill_train_supporter1"
           },
           {
             "buffId": "train_spd&profession3[191]",
             "minElite": "PHASE_2",
             "minLevel": 1,
-            "name": "实战技巧：游击手",
-            "description": "进驻训练室协助位时，<@cc.kw>辅助</>干员的专精技能训练速度<@cc.vup>+30%</>，如果训练位干员分支为<@cc.kw>游击手</>，则训练速度额外<@cc.vup>+45%</>",
+            "name": "실전 기술: 유격수",
+            "description": "훈련실에 배치 시, <@cc.kw>서포터</> 오퍼레이터의 스킬 훈련 속도 <@cc.vup>+30%</>, 만약 훈련 대상의 오퍼레이터 세부분류가 <@cc.kw>유격수</>일 경우, 훈련 속도가 추가로 <@cc.vup>+45%</>",
             "skillIcon": "bskill_train_supportiveranger"
           }
         ]
@@ -1738647,7 +1738647,7 @@
             "minElite": "PHASE_0",
             "minLevel": 1,
             "name": "주문 흐름 가시화 α",
-            "description": "무역소에 배치 시, 오더 수주 효율 <@cc.vup>+5%</>, <$cc.t.flow_gold><@cc.kw>순금 생산 라인</></> <@cc.kw>4</>개당 현재 무역소에 <$cc.t.flow_gold><@cc.kw>순금 생산 라인</></>이 추가로 <@cc.vup>+2</>",
+            "description": "무역소에 배치 시, 오더 수주 효율 <@cc.vup>+5%</>, <$cc.t.flow_gold><@cc.kw>순금 생산 라인</></> <@cc.kw>4</>개당 현재 무역소에 <$cc.t.flow_gold><@cc.kw>순금 생산 라인</></>이 추가로 <@cc.vup>2</>",
             "skillIcon": "bskill_tra_flow_gc1"
           },
           {
@@ -1738655,7 +1738655,7 @@
             "minElite": "PHASE_2",
             "minLevel": 1,
             "name": "주문 흐름 가시화 β",
-            "description": "무역소에 배치 시, 오더 수주 효율 <@cc.vup>+5%</>, <$cc.t.flow_gold><@cc.kw>순금 생산 라인</></> <@cc.kw>2</>개당 현재 무역소에 <$cc.t.flow_gold><@cc.kw>순금 생산 라인</></>이 추가로 <@cc.vup>+2</>",
+            "description": "무역소에 배치 시, 오더 수주 효율 <@cc.vup>+5%</>, <$cc.t.flow_gold><@cc.kw>순금 생산 라인</></> <@cc.kw>2</>개당 현재 무역소에 <$cc.t.flow_gold><@cc.kw>순금 생산 라인</></>이 추가로 <@cc.vup>2</>",
             "skillIcon": "bskill_tra_flow_gc2"
           }
         ]
@@ -1964860,7 +1964860,7 @@
             "minElite": "PHASE_1",
             "minLevel": 1,
             "name": "아껴야 산다",
-            "description": "가공소에 배치해 컨디션 <@cc.kw>2</> 소모하는 <@cc.kw>정예화 재료</> 가공 시, 부산물 산출 확률이 추가로 <@cc.vup>40%</>",
+            "description": "가공소에 배치해 컨디션 <@cc.kw>2</> 소모하는 <@cc.kw>정예화 재료</> 가공 시, 부산물 산출 확률이 추가로 <@cc.vup>40%</> 상승",
             "skillIcon": "bskill_ws_rub"
           }
         ]
