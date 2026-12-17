@@ -48321,7 +48321,9 @@
     "charId": "char_4229_aphris",
     "slug": "aphrissa",
     "serverLocales": [
-      "zh_CN"
+      "zh_CN",
+      "ja_JP",
+      "ko_KR"
     ],
     "skillData": [
       {
@@ -50318,7 +50320,9 @@
         "charId": "token_10070_aphris_pc",
         "slug": "repeater",
         "serverLocales": [
-          "zh_CN"
+          "zh_CN",
+          "ja_JP",
+          "ko_KR"
         ],
         "skillData": [],
         "skins": [
@@ -1527171,7 +1527175,9 @@
     "charId": "char_4234_pedro",
     "slug": "pedro",
     "serverLocales": [
-      "zh_CN"
+      "zh_CN",
+      "ja_JP",
+      "ko_KR"
     ],
     "skillData": [
       {

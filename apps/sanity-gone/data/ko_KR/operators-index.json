@@ -127,7 +127,7 @@
   },
   "char_4229_aphris": {
     "charId": "char_4229_aphris",
-    "name": "Aphrissa",
+    "name": "아프리사",
     "slug": "aphrissa",
     "position": "RANGED",
     "rarity": 6,
@@ -3709,7 +3709,7 @@
   },
   "char_4234_pedro": {
     "charId": "char_4234_pedro",
-    "name": "Pedro",
+    "name": "페드로",
     "slug": "pedro",
     "position": "RANGED",
     "rarity": 5,

@@ -2,7 +2,7 @@
   "pioneer": {
     "branchName": "척후병",
     "class": "Vanguard",
-    "trait": "적 2명 저지 가능, <span class=\"keyword\">배치 가능 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
+    "trait": "적 2명 저지 가능, <span class=\"keyword\">배치 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
   },
   "charger": {
     "branchName": "돌격수",
@@ -12,7 +12,7 @@
   "tactician": {
     "branchName": "전술가",
     "class": "Vanguard",
-    "trait": "공격 범위 내의 <span class=\"keyword\">전술 포인트</span>에 지원군 소환 가능, 지원군이 저지한 적 공격 시 공격력이 150%로 증가, <span class=\"keyword\">배치 가능 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
+    "trait": "공격 범위 내의 <span class=\"keyword\">전술 포인트</span>에 지원군 소환 가능, 지원군이 저지한 적 공격 시 공격력이 150%로 증가, <span class=\"keyword\">배치 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
   },
   "bearer": {
     "branchName": "기수",
@@ -22,7 +22,7 @@
   "centurion": {
     "branchName": "공격수",
     "class": "Guard",
-    "trait": "저지하고 있는 <span class=\"keyword\">모든 적</span> 동시에 공격"
+    "trait": "저지 중인 <span class=\"keyword\">모든 적</span>을 동시에 공격"
   },
   "fighter": {
     "branchName": "파이터",
@@ -57,7 +57,7 @@
   "fearless": {
     "branchName": "드레드노트",
     "class": "Guard",
-    "trait": "적 1명 저지 가능, <span class=\"keyword\">배치 가능 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
+    "trait": "적 1명 저지 가능, <span class=\"keyword\">배치 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
   },
   "reaper": {
     "branchName": "리퍼",
@@ -72,7 +72,7 @@
   "protector": {
     "branchName": "프로텍터",
     "class": "Defender",
-    "trait": "적 3명 저지 가능, <span class=\"keyword\">배치 가능 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
+    "trait": "적 3명 저지 가능, <span class=\"keyword\">배치 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
   },
   "guardian": {
     "branchName": "가디언",
@@ -102,7 +102,7 @@
   "fastshot": {
     "branchName": "명사수",
     "class": "Sniper",
-    "trait": "공중 유닛 우선 공격, <span class=\"keyword\">배치 가능 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
+    "trait": "공중 유닛 우선 공격, <span class=\"keyword\">배치 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
   },
   "closerange": {
     "branchName": "헤비슈터",
@@ -132,12 +132,12 @@
   "bombarder": {
     "branchName": "투척수",
     "class": "Sniper",
-    "trait": "작은 범위 내 <span class=\"keyword\">지상</span> 적에게 물리 대미지를 <span class=\"keyword\">2회</span> 입히며(2회차부터는 여진으로써 대미지가 공격력의 절반으로 감소), <span class=\"keyword\">배치 가능 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
+    "trait": "작은 범위 내 <span class=\"keyword\">지상</span> 적에게 물리 대미지를 <span class=\"keyword\">2회</span> 입히며(2회차부터는 여진으로써 대미지가 공격력의 절반으로 감소), <span class=\"keyword\">배치 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
   },
   "corecaster": {
     "branchName": "코어 캐스터",
     "class": "Caster",
-    "trait": "공격 시 <span class=\"keyword\">마법 대미지</span>를 입힘, <span class=\"keyword\">배치 가능 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
+    "trait": "공격 시 <span class=\"keyword\">마법 대미지</span>를 입힘, <span class=\"keyword\">배치 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
   },
   "splashcaster": {
     "branchName": "스플래시 캐스터",
@@ -172,7 +172,7 @@
   "physician": {
     "branchName": "메딕",
     "class": "Medic",
-    "trait": "아군 유닛의 HP 회복, <span class=\"keyword\">배치 가능 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
+    "trait": "아군 유닛의 HP 회복, <span class=\"keyword\">배치 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
   },
   "ringhealer": {
     "branchName": "멀티 타겟 메딕",
@@ -187,7 +187,7 @@
   "wandermedic": {
     "branchName": "방랑 메딕",
     "class": "Medic",
-    "trait": "아군 유닛의 HP 회복, 동시에 공격력의 50%에 해당하는 <span class=\"elemental-damage\">원소 손상</span> 회복 (부상이 없는 아군 유닛의 <span class=\"elemental-damage\">원소 손상</span>도 회복 가능)"
+    "trait": "아군 유닛의 HP 회복, 동시에 공격력의 50%에 해당하는 <span class=\"skill-tooltip\">원소 손상</span> 회복 (부상이 없는 아군 유닛의 <span class=\"skill-tooltip\">원소 손상</span>도 회복 가능)"
   },
   "slower": {
     "branchName": "감속자",
@@ -202,7 +202,7 @@
   "bard": {
     "branchName": "음유시인",
     "class": "Supporter",
-    "trait": "공격을 진행하지 않으며, 범위 내 모든 아군의 <span class=\"keyword\">HP</span>를 초당 자신 공격력의 10%만큼 회복, 자신은 <span class=\"skill-tooltip\">격려</span>의 영향을 받지 않음, <span class=\"keyword\">배치 가능 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
+    "trait": "공격을 진행하지 않으며, 범위 내 모든 아군의 <span class=\"keyword\">HP</span>를 초당 자신 공격력의 10%만큼 회복, 자신은 <span class=\"skill-tooltip\">격려</span>의 영향을 받지 않음, <span class=\"keyword\">배치 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
   },
   "blessing": {
     "branchName": "비호자",
@@ -222,17 +222,17 @@
   "executor": {
     "branchName": "처형자",
     "class": "Specialist",
-    "trait": "공격을 진행하지 않으며, <span class=\"keyword\">배치 가능 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
+    "trait": "공격을 진행하지 않으며, <span class=\"keyword\">배치 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
   },
   "pusher": {
     "branchName": "푸쉬마스터",
     "class": "Specialist",
-    "trait": "저지하고 있는 <span class=\"keyword\">모든 적</span> 동시에 공격<br>고지대 위치에 배치 가능"
+    "trait": "저지 중인 <span class=\"keyword\">모든 적</span>을 동시에 공격<br>고지대 위치에 배치 가능"
   },
   "stalker": {
     "branchName": "매복자",
     "class": "Specialist",
-    "trait": "공격 범위 내 <span class=\"keyword\">모든 적</span> 동시 공격<br>50%의 물리 및 마법 회피 보유, <span class=\"keyword\">적의 공격</span>을 쉽게 받지 않음"
+    "trait": "공격 범위 내 <span class=\"keyword\">모든 적</span>을 동시에 공격<br>50%의 물리 및 마법 회피 보유, <span class=\"keyword\">적의 공격</span>을 쉽게 받지 않음"
   },
   "hookmaster": {
     "branchName": "후크마스터",
@@ -282,12 +282,12 @@
   "crusher": {
     "branchName": "대검사",
     "class": "Guard",
-    "trait": "저지하고 있는 <span class=\"keyword\">모든 적</span> 동시에 공격"
+    "trait": "저지 중인 <span class=\"keyword\">모든 적</span>을 동시에 공격"
   },
   "ritualist": {
     "branchName": "의식술사",
     "class": "Supporter",
-    "trait": "공격 시 <span class=\"keyword\">마법 대미지</span>를 입히며, <span class=\"keyword\">원소 손상</span>을 입힐 수 있음, <span class=\"keyword\">배치 가능 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
+    "trait": "공격 시 <span class=\"keyword\">마법 대미지</span>를 입히며, <span class=\"keyword\">원소 손상</span>을 입힐 수 있음, <span class=\"keyword\">배치 인원수</span> 제약을 받지 않으나, 재배치 시간이 매우 김"
   },
   "hunter": {
     "branchName": "사냥꾼",
@@ -355,9 +355,9 @@
     "trait": "아군 유닛의 HP 회복, <span class=\"skill-tooltip\">이륙</span> 가능"
   },
   "supportiveranger": {
-    "branchName": "游击手",
+    "branchName": "유격수",
     "class": "Supporter",
-    "trait": "可以使用<span class=\"skill-tooltip\">触发型效果</span>协助作战"
+    "trait": "<span class=\"skill-tooltip\">발동형 효과</span>를 사용해 작전 지원"
   },
   "dispatcher": {
     "branchName": "调度者",

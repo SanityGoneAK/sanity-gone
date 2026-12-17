@@ -187,7 +187,7 @@
   "wandermedic": {
     "branchName": "放浪医",
     "class": "Medic",
-    "trait": "味方のHPを回復し、同時に対象に蓄積された<span class=\"elemental-damage\">元素損傷</span>を自身の攻撃力の50%の値分治療する（HP最大の味方も<span class=\"elemental-damage\">元素損傷</span>の治療対象となる）"
+    "trait": "味方のHPを回復し、同時に対象に蓄積された<span class=\"skill-tooltip\">元素損傷</span>を自身の攻撃力の50%の値分治療する（HP最大の味方も<span class=\"skill-tooltip\">元素損傷</span>の治療対象となる）"
   },
   "slower": {
     "branchName": "緩速師",
@@ -355,9 +355,9 @@
     "trait": "味方のHPを回復<br><span class=\"skill-tooltip\">離陸</span>できる"
   },
   "supportiveranger": {
-    "branchName": "游击手",
+    "branchName": "遊撃者",
     "class": "Supporter",
-    "trait": "可以使用<span class=\"skill-tooltip\">触发型效果</span>协助作战"
+    "trait": "<span class=\"skill-tooltip\">連動効果</span>による戦闘支援が行える"
   },
   "dispatcher": {
     "branchName": "调度者",
