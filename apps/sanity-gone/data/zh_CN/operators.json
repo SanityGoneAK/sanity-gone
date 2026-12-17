@@ -48322,6 +48322,7 @@
     "slug": "aphrissa",
     "serverLocales": [
       "zh_CN",
+      "en_US",
       "ja_JP",
       "ko_KR"
     ],
@@ -50321,6 +50322,7 @@
         "slug": "repeater",
         "serverLocales": [
           "zh_CN",
+          "en_US",
           "ja_JP",
           "ko_KR"
         ],
@@ -1527176,6 +1527178,7 @@
     "slug": "pedro",
     "serverLocales": [
       "zh_CN",
+      "en_US",
       "ja_JP",
       "ko_KR"
     ],

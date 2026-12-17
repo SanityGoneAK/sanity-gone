@@ -355,9 +355,9 @@
     "trait": "Restores the HP of allies, and can <span class=\"skill-tooltip\">Take Off</span>"
   },
   "supportiveranger": {
-    "branchName": "游击手",
+    "branchName": "Supportive Ranger",
     "class": "Supporter",
-    "trait": "可以使用<span class=\"skill-tooltip\">触发型效果</span>协助作战"
+    "trait": "Can use <span class=\"skill-tooltip\">Trigger Effects</span> to help in combat"
   },
   "dispatcher": {
     "branchName": "调度者",
