@@ -390,6 +390,8 @@ export interface Skin {
 	illustId: string;
 	avatarId: string;
 	portraitId: string;
+	/** Spine dynamic illustration id from skin_table, if the skin has one. @see operatorDynIllust */
+	dynIllustId?: string | null;
 	displaySkin: {
 		modelName: string | null;
 		drawerList: string[] | null;

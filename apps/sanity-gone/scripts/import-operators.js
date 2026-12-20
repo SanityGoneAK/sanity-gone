@@ -516,6 +516,7 @@ function addSkins(characters, locale, { skinObtainSourceAndCosts }) {
 					illustId: cnSkin.illustId,
 					avatarId: cnSkin.avatarId,
 					portraitId: cnSkin.portraitId,
+					dynIllustId: cnSkin.dynIllustId ?? null,
 					displaySkin: {
 						modelName: cnSkin.displaySkin.modelName,
 						drawerList: cnSkin.displaySkin.drawerList,

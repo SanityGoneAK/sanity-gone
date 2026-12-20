@@ -1,10 +1,11 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import { Tab } from "@headlessui/react";
 import { useStore } from "@nanostores/react";
 
 import { operatorStore } from "~/pages/[locale]/operators/_slugstore";
-import { operatorSplash, operatorSplashAvatar } from "~/utils/images.ts";
+import { operatorSplashAvatar } from "~/utils/images.ts";
+import SkinArt from "~/components/operator/SkinArt.tsx";
 import { cx } from "~/utils/styles.ts";
 
 import { EliteOneIcon, EliteTwoIcon, EliteZeroIcon } from "../icons";
@@ -28,6 +29,14 @@ const CharacterSplash: React.FC = () => {
 	});
 
 	const [selectedIndex, setSelectedIndex] = useState(startIndex);
+	// Dynamic (Spine) illustrations are on by default, except for users who prefer
+	// reduced motion; the choice carries across skins.
+	const [live2d, setLive2d] = useState(true);
+	useEffect(() => {
+		if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+			setLive2d(false);
+		}
+	}, []);
 
 	const locale = useStore(localeStore);
 	const t = useTranslations(locale);
@@ -87,10 +96,11 @@ const CharacterSplash: React.FC = () => {
                   Change to Astro native images / provide height */}
 							{/* This was fixed by fixing the width and position of the panel on the right.
 							No more layout shift, just make sure there's also no layout shift on mobile */}
-							<img
-								className="mx-auto my-0 h-full w-[clamp(0px,auto,85vw)] object-contain md:w-[clamp(0px,100%,60rem)]"
-								src={operatorSplash(operator.charId, skin.portraitId, skin.type)}
-								alt={skin.name}
+							<SkinArt
+								charId={operator.charId}
+								skin={skin}
+								live2d={live2d}
+								onLive2dChange={setLive2d}
 							/>
 							<div className="absolute bottom-0 left-0 inline-flex h-16 items-center gap-4 rounded bg-neutral-700/[0.6] p-3">
 								{skin.type === "elite-zero" && (
@@ -106,16 +116,11 @@ const CharacterSplash: React.FC = () => {
 									)}
 
 								<div className="inline-flex w-fit flex-col gap-2">
-									<div
-										className={
-											`inline-flex w-fit items-center gap-2 ${!skin.type.toLowerCase().includes("elite") ? "h-6" : ""}`
-											// weird fix that's necessary because we want there to be no leading when the skin is elite
-											// in order to better center the icon,
-											// but if it's a skin that's not bought using OP and also not an elite skin, not setting
-											// the height here causes a layout difference between those skins and the ones bought
-											// using OP.
-										}
-									>
+									{/* Same height for every skin (the name's own 18px) so the text sits in
+									    the same place on Elite and purchasable skins, centred on the Elite
+									    icon. The 24px price badge overflows this row evenly, centred on the
+									    name, rather than making the row taller. */}
+									<div className="inline-flex h-[18px] w-fit items-center gap-2">
 										<span className="text-lg font-semibold leading-none">
 											{skinName}
 										</span>
@@ -165,7 +170,8 @@ const CharacterSplash: React.FC = () => {
 									</div>
 									<div className="inline-flex h-5 gap-2">
 										<PaintbrushIcon />
-										<span>
+										{/* SkinArt centres the zoom control on this line. */}
+										<span data-artist-line>
 											{skin.displaySkin.drawerList?.map(
 												(drawer, index) => (
 													<span key={drawer}>

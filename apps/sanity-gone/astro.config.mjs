@@ -80,6 +80,18 @@ export default defineConfig({
         // 		plugins: [tailwindcssNesting],
         // 	},
         // },
-        plugins: [tailwindcss()]
+        plugins: [tailwindcss()],
+        server: {
+            // Dev-only proxy for Spine assets: the R2 bucket sends no CORS
+            // headers, and WebGL can't use cross-origin textures without them.
+            // See operatorDynIllust in src/utils/images.ts.
+            proxy: {
+                "/__r2": {
+                    target: "https://penguacestergonenemypresslabdbdareprtsterradragonsheets.stinggy.com",
+                    changeOrigin: true,
+                    rewrite: (p) => p.replace(/^\/__r2/, ""),
+                },
+            },
+        },
     },
 });

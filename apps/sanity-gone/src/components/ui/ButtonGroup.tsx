@@ -18,6 +18,7 @@ interface Props<T> {
 	onChange: (newValue: T) => void;
 	disabled?: boolean;
 	elite?: boolean; // if true, the button group will be styled as an elite button group
+	size?: "base" | "sm";
 }
 
 const eventsToStartAnimatingOn = ["click", "touchstart", "hover"];
@@ -42,6 +43,7 @@ const PillButtonGroup = <T extends string | number = string>({
 	onChange,
 	disabled,
 	elite,
+	size = "base",
 }: Props<T>) => {
 	const [isAnimating, setIsAnimating] = useState(false);
 	const buttonWidths = useRef(Array(labels.length));
@@ -139,10 +141,12 @@ const PillButtonGroup = <T extends string | number = string>({
 						aria-pressed={value === label}
 						// what in god's name is going on here
 						className={cx(
-							`relative z-20 cursor-pointer rounded border-none bg-none text-base font-semibold text-neutral-200 transition-[background-color,color] duration-200 disabled:cursor-not-allowed aria-pressed:text-neutral-950 disabled:aria-pressed:bg-neutral-200 [&:not([aria-pressed="true"],:disabled)]:hover:text-blue-light`,
+							`relative z-20 cursor-pointer rounded border-none bg-none font-semibold text-neutral-200 transition-[background-color,color] duration-200 disabled:cursor-not-allowed aria-pressed:text-neutral-950 disabled:aria-pressed:bg-neutral-200 [&:not([aria-pressed="true"],:disabled)]:hover:text-blue-light`,
 							elite
 								? `h-8 w-9 items-center [&:not([aria-pressed="true"],:disabled)]:hover:bg-yellow-light/10`
-								: `px-1.5 py-[7px] leading-4 [&:not([aria-pressed="true"],:disabled)]:hover:bg-blue-light/10`
+								: `px-1.5 leading-4 [&:not([aria-pressed="true"],:disabled)]:hover:bg-blue-light/10`,
+							size === "sm" ? "py-[5px] text-sm" : "text-base",
+							!elite && size !== "sm" && "py-[7px]"
 						)}
 						ref={(el) => {
 							buttonWidths.current[i] =

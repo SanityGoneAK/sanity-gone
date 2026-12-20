@@ -25,6 +25,69 @@ export const operatorSplash = (
 	return `${baseURL}/cn/arts/characters/${charId}/${encodeURIComponent(portraitId)}.webp`;
 };
 
+// The R2 bucket doesn't send CORS headers, which WebGL needs to read textures,
+// so in dev Spine assets go through the Vite proxy in astro.config.mjs.
+// In production the bucket needs a CORS policy allowing the site's origin.
+const spineBaseURL = import.meta.env.DEV ? "/__r2" : baseURL;
+
+export interface DynIllustUrls {
+	/** Binary Spine skeleton (most dynamic illustrations). */
+	skel: string;
+	/** JSON Spine skeleton; a few are exported as `.prefab` by Arknights Studio. */
+	json: string;
+	atlas: string;
+	/**
+	 * URL of an atlas page's texture. The atlas names pages `<name>.png`, but the
+	 * bucket stores them as webp next to the atlas. Some atlases have two pages.
+	 */
+	texture: (pageName: string) => string;
+}
+
+/**
+ * File names on the bucket come from asset names inside the game bundle, which
+ * occasionally don't match the dynIllustId. Keyed by dynIllustId.
+ */
+const DYN_ILLUST_FILE_OVERRIDES: Record<
+	string,
+	{ skel?: string; atlas?: string }
+> = {
+	// The skeleton is named after the second atlas page.
+	dyn_illust_char_2014_nian_2: { skel: "dyn_illust_char_2014_nian2" },
+	// The bundle's asset names drop the "#5".
+	"dyn_illust_char_4087_ines_ambienceSynesthesia#5": {
+		skel: "dyn_illust_char_4087_ines_ambienceSynesthesia",
+		atlas: "dyn_illust_char_4087_ines_ambienceSynesthesia",
+	},
+};
+
+/**
+ * Builds Spine asset URLs for a skin's dynamic illustration (`dynIllustId` in skin_table).
+ *
+ * Layout on the bucket, as produced by sanity-pack's Arknights Studio unpacker:
+ * - skins (`#` in the id): `cn/arts/dynchars/{charId}/{dynIllustId}.*`
+ * - E2 art (`_2` suffix): `cn/arts/dynchars/{charId}/{dynIllustId}/{dynIllustId without _2}.*`
+ */
+export const operatorDynIllust = (
+	skinId: string,
+	dynIllustId: string
+): DynIllustUrls => {
+	const charId = skinId.split(/[@#]/)[0];
+	const isSkin = dynIllustId.includes("#");
+	const dir = `${spineBaseURL}/cn/arts/dynchars/${charId}${
+		isSkin ? "" : `/${encodeURIComponent(dynIllustId)}`
+	}`;
+	const defaultName = isSkin ? dynIllustId : dynIllustId.replace(/_\d+$/, "");
+	const overrides = DYN_ILLUST_FILE_OVERRIDES[dynIllustId] ?? {};
+	const file = (name: string, ext: string) =>
+		`${dir}/${encodeURIComponent(name)}.${ext}`;
+	return {
+		skel: file(overrides.skel ?? defaultName, "skel"),
+		json: file(overrides.skel ?? defaultName, "prefab"),
+		atlas: file(overrides.atlas ?? defaultName, "atlas"),
+		texture: (pageName) => file(pageName.replace(/\.png$/, ""), "webp"),
+	};
+};
+
 export const operatorSplashAvatar = (avatarId: string): string => {
 	return `${baseURL}/cn/arts/charavatars/${encodeURIComponent(
 		avatarId
