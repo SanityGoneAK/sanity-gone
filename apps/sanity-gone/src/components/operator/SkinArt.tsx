@@ -68,6 +68,9 @@ const SkinArt: React.FC<SkinArtProps> = ({
 		token: number;
 	} | null>(null);
 
+	// Overlays on the art (thumbnails, controls, label, zoom) round only the panel
+	// corner they sit in and the corner facing the art, so zoomed-in art never
+	// shows through a curve along an edge; the frame below is rounded to match.
 	// Zoom/pan, shared by the static image (CSS transform) and the Live2D
 	// canvas (camera, so it stays sharp). Resets when switching skins.
 	const frameRef = useRef<HTMLDivElement>(null);
@@ -128,7 +131,7 @@ const SkinArt: React.FC<SkinArtProps> = ({
 			<div
 				ref={frameRef}
 				className={cx(
-					"relative flex h-full w-full items-center overflow-hidden",
+					"relative flex h-full w-full items-center overflow-hidden rounded",
 					// Only capture touch drags when zoomed, so the page still scrolls normally.
 					zoomed && "cursor-grab touch-none active:cursor-grabbing"
 				)}
@@ -194,7 +197,7 @@ const SkinArt: React.FC<SkinArtProps> = ({
 			<div
 				ref={zoomBoxRef}
 				style={{ bottom: zoomBottom }}
-				className="absolute right-0 z-10 inline-flex h-7 items-center gap-1.5 rounded bg-neutral-700/[0.6] px-2 sm:gap-2 sm:px-3"
+				className="absolute right-0 z-10 inline-flex h-[34px] items-center gap-1.5 rounded-br rounded-tl bg-neutral-700/[0.6] px-2 sm:gap-2 sm:px-3"
 			>
 				<IconZoomIn className="mr-1 size-3.5 shrink-0 text-neutral-200 sm:size-4" aria-hidden />
 				<Slider.Root
@@ -223,7 +226,7 @@ const SkinArt: React.FC<SkinArtProps> = ({
 				</button>
 			</div>
 			{dynUrls && (
-				<div className="absolute right-0 top-0 z-10 flex min-h-12 max-w-[calc(100%-4.5rem)] flex-wrap items-center justify-end gap-x-3 gap-y-1 rounded bg-neutral-700/[0.6] px-3 py-2">
+				<div className="absolute right-0 top-0 z-10 flex min-h-12 max-w-[calc(100%-4.5rem)] flex-wrap items-center justify-end gap-x-3 gap-y-1 rounded-bl rounded-tr bg-neutral-700/[0.6] px-3 py-2">
 					{spineVisible &&
 						currentAnimation &&
 						animations.length > 1 && (

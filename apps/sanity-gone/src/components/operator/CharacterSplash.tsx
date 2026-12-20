@@ -50,7 +50,7 @@ const CharacterSplash: React.FC = () => {
 			selectedIndex={selectedIndex}
 			onChange={setSelectedIndex}
 		>
-			<Tab.List className="absolute z-10 flex flex-col overflow-hidden rounded">
+			<Tab.List className="absolute z-10 flex flex-col overflow-hidden rounded-br rounded-tl">
 				{skins.map((skin, i) => {
 					return (
 						<Tab
@@ -102,7 +102,7 @@ const CharacterSplash: React.FC = () => {
 								live2d={live2d}
 								onLive2dChange={setLive2d}
 							/>
-							<div className="absolute bottom-0 left-0 inline-flex h-16 items-center gap-4 rounded bg-neutral-700/[0.6] p-3">
+							<div className="absolute bottom-0 left-0 inline-flex h-16 items-center gap-4 rounded-bl rounded-tr bg-neutral-700/[0.6] p-3">
 								{skin.type === "elite-zero" && (
 									<EliteZeroIcon className="h-12 w-12 stroke-neutral-50" />
 								)}
