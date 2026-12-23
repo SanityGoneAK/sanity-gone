@@ -42073,8 +42073,8 @@
     "releaseOrder": 453
   },
   "char_4230_mcnist": {
-    "name": "Mechanist",
-    "description": "能够阻挡三个敌人，可以进行远程攻击",
+    "name": "메커니스트",
+    "description": "적 3명 저지 가능, 원거리 공격 가능",
     "sortIndex": 551,
     "spTargetType": "ROGUE",
     "spTargetId": "rogue_6",
@@ -42102,13 +42102,13 @@
     "appellation": "Mechanist",
     "position": "MELEE",
     "tagList": [
-      "生存",
-      "召唤",
-      "输出"
+      "생존형",
+      "소환",
+      "딜러"
     ],
-    "itemUsage": "重装干员机械师，即日起纳入你的指挥序列。",
-    "itemDesc": "但其实，你早就已经被列入了他的指挥序列。毕竟，你用过的许许多多设备，都由他创造，也由他掌控。",
-    "itemObtainApproach": "集成战略获得",
+    "itemUsage": "디펜더 오퍼레이터 메커니스트. 금일부로 당신의 지휘 계통에 편입됩니다.",
+    "itemDesc": "하지만 사실, 당신은 오래전부터 이미 그의 지휘 계통에 속해 있었다. 지금껏 써온 수많은 장비 모두 그가 만들고 관리해 온 것이니까.",
+    "itemObtainApproach": "통합 전략 획득",
     "isNotObtainable": false,
     "isSpChar": false,
     "maxPotentialLevel": 5,
@@ -42696,8 +42696,8 @@
             },
             "requiredPotentialRank": 0,
             "prefabKey": "1",
-            "name": "结构性原理",
-            "description": "可以使用一个持续20秒的结构性原理，拥有独立的再部署时间",
+            "name": "구조적 원리",
+            "description": "20초간 지속되는 구조적 원리 사용 가능, 별도의 재배치 시간 보유",
             "rangeId": null,
             "blackboard": [],
             "tokenKey": "token_10069_mcnist_mcgraf",
@@ -42711,8 +42711,8 @@
             },
             "requiredPotentialRank": 0,
             "prefabKey": "1",
-            "name": "结构性原理",
-            "description": "可以使用一个持续30秒的结构性原理，拥有独立的再部署时间",
+            "name": "구조적 원리",
+            "description": "30초간 지속되는 구조적 원리 사용 가능, 별도의 재배치 시간 보유",
             "rangeId": null,
             "blackboard": [],
             "tokenKey": "token_10069_mcnist_mcgraf",
@@ -42730,8 +42730,8 @@
             },
             "requiredPotentialRank": 0,
             "prefabKey": "2",
-            "name": "生命方程",
-            "description": "自身和结构性原理部署时获得最大生命30%的<$ba.barrier>屏障</>；来自自身的<$ba.barrier>屏障</>可以抵挡超额的伤害",
+            "name": "생명 방정식",
+            "description": "자신과 구조적 원리가 배치 후 최대 HP의 30%에 해당하는 <$ba.barrier>보호막</> 획득, 자신이 생성한 <$ba.barrier>보호막</>은 초과한 대미지 방어 가능",
             "rangeId": null,
             "blackboard": [
               {
@@ -42751,8 +42751,8 @@
             },
             "requiredPotentialRank": 4,
             "prefabKey": "2",
-            "name": "生命方程",
-            "description": "自身和结构性原理部署时获得最大生命40%<@ba.talpu>（+10%）</>的<$ba.barrier>屏障</>；来自自身的<$ba.barrier>屏障</>可以抵挡超额的伤害",
+            "name": "생명 방정식",
+            "description": "자신과 구조적 원리가 배치 후 최대 HP의 40%<@ba.talpu>(+10%)</>에 해당하는 <$ba.barrier>보호막</> 획득, 자신이 생성한 <$ba.barrier>보호막</>은 초과한 대미지 방어 가능",
             "rangeId": null,
             "blackboard": [
               {
@@ -42771,7 +42771,7 @@
     "potentialRanks": [
       {
         "type": "BUFF",
-        "description": "部署费用-1",
+        "description": "배치 코스트 -1",
         "buff": {
           "attributes": {
             "abnormalFlags": null,
@@ -42794,7 +42794,7 @@
       },
       {
         "type": "BUFF",
-        "description": "再部署时间-4秒",
+        "description": "재배치 시간 -4초",
         "buff": {
           "attributes": {
             "abnormalFlags": null,
@@ -42817,7 +42817,7 @@
       },
       {
         "type": "BUFF",
-        "description": "防御力+28",
+        "description": "방어력 +28",
         "buff": {
           "attributes": {
             "abnormalFlags": null,
@@ -42840,13 +42840,13 @@
       },
       {
         "type": "CUSTOM",
-        "description": "第二天赋效果增强",
+        "description": "제2재능 강화",
         "buff": null,
         "equivalentCost": null
       },
       {
         "type": "BUFF",
-        "description": "部署费用-1",
+        "description": "배치 코스트 -1",
         "buff": {
           "attributes": {
             "abnormalFlags": null,
@@ -43061,7 +43061,10 @@
     "charId": "char_4230_mcnist",
     "slug": "mechanist",
     "serverLocales": [
-      "zh_CN"
+      "zh_CN",
+      "en_US",
+      "ja_JP",
+      "ko_KR"
     ],
     "skillData": [
       {
@@ -43070,9 +43073,9 @@
         "hidden": false,
         "levels": [
           {
-            "name": "聚类分析",
+            "name": "군집 분석",
             "rangeId": null,
-            "description": "攻击间隔<@ba.vdown>增大</>，攻击变为<@ba.vup>五连击</>的群体攻击，每次造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的范围物理伤害\\n<@ba.rem>攻击装有{attack@trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격 딜레이 <@ba.vdown>증가</>, 공격이 <@ba.vup>5연 공격</>의 광역 공격으로 변경, 공격 1회당 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 범위 물리 대미지를 입힘\n<@ba.rem>스킬 발동 시 {attack@trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "AUTO",
             "durationType": "AMMO",
             "spData": {
@@ -43125,9 +43128,9 @@
             "range": null
           },
           {
-            "name": "聚类分析",
+            "name": "군집 분석",
             "rangeId": null,
-            "description": "攻击间隔<@ba.vdown>增大</>，攻击变为<@ba.vup>五连击</>的群体攻击，每次造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的范围物理伤害\\n<@ba.rem>攻击装有{attack@trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격 딜레이 <@ba.vdown>증가</>, 공격이 <@ba.vup>5연 공격</>의 광역 공격으로 변경, 공격 1회당 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 범위 물리 대미지를 입힘\n<@ba.rem>스킬 발동 시 {attack@trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "AUTO",
             "durationType": "AMMO",
             "spData": {
@@ -43180,9 +43183,9 @@
             "range": null
           },
           {
-            "name": "聚类分析",
+            "name": "군집 분석",
             "rangeId": null,
-            "description": "攻击间隔<@ba.vdown>增大</>，攻击变为<@ba.vup>五连击</>的群体攻击，每次造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的范围物理伤害\\n<@ba.rem>攻击装有{attack@trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격 딜레이 <@ba.vdown>증가</>, 공격이 <@ba.vup>5연 공격</>의 광역 공격으로 변경, 공격 1회당 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 범위 물리 대미지를 입힘\n<@ba.rem>스킬 발동 시 {attack@trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "AUTO",
             "durationType": "AMMO",
             "spData": {
@@ -43235,9 +43238,9 @@
             "range": null
           },
           {
-            "name": "聚类分析",
+            "name": "군집 분석",
             "rangeId": null,
-            "description": "攻击间隔<@ba.vdown>增大</>，攻击变为<@ba.vup>五连击</>的群体攻击，每次造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的范围物理伤害\\n<@ba.rem>攻击装有{attack@trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격 딜레이 <@ba.vdown>증가</>, 공격이 <@ba.vup>5연 공격</>의 광역 공격으로 변경, 공격 1회당 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 범위 물리 대미지를 입힘\n<@ba.rem>스킬 발동 시 {attack@trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "AUTO",
             "durationType": "AMMO",
             "spData": {
@@ -43290,9 +43293,9 @@
             "range": null
           },
           {
-            "name": "聚类分析",
+            "name": "군집 분석",
             "rangeId": null,
-            "description": "攻击间隔<@ba.vdown>增大</>，攻击变为<@ba.vup>五连击</>的群体攻击，每次造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的范围物理伤害\\n<@ba.rem>攻击装有{attack@trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격 딜레이 <@ba.vdown>증가</>, 공격이 <@ba.vup>5연 공격</>의 광역 공격으로 변경, 공격 1회당 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 범위 물리 대미지를 입힘\n<@ba.rem>스킬 발동 시 {attack@trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "AUTO",
             "durationType": "AMMO",
             "spData": {
@@ -43345,9 +43348,9 @@
             "range": null
           },
           {
-            "name": "聚类分析",
+            "name": "군집 분석",
             "rangeId": null,
-            "description": "攻击间隔<@ba.vdown>增大</>，攻击变为<@ba.vup>五连击</>的群体攻击，每次造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的范围物理伤害\\n<@ba.rem>攻击装有{attack@trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격 딜레이 <@ba.vdown>증가</>, 공격이 <@ba.vup>5연 공격</>의 광역 공격으로 변경, 공격 1회당 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 범위 물리 대미지를 입힘\n<@ba.rem>스킬 발동 시 {attack@trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "AUTO",
             "durationType": "AMMO",
             "spData": {
@@ -43400,9 +43403,9 @@
             "range": null
           },
           {
-            "name": "聚类分析",
+            "name": "군집 분석",
             "rangeId": null,
-            "description": "攻击间隔<@ba.vdown>增大</>，攻击变为<@ba.vup>五连击</>的群体攻击，每次造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的范围物理伤害\\n<@ba.rem>攻击装有{attack@trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격 딜레이 <@ba.vdown>증가</>, 공격이 <@ba.vup>5연 공격</>의 광역 공격으로 변경, 공격 1회당 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 범위 물리 대미지를 입힘\n<@ba.rem>스킬 발동 시 {attack@trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "AUTO",
             "durationType": "AMMO",
             "spData": {
@@ -43455,9 +43458,9 @@
             "range": null
           },
           {
-            "name": "聚类分析",
+            "name": "군집 분석",
             "rangeId": null,
-            "description": "攻击间隔<@ba.vdown>增大</>，攻击变为<@ba.vup>五连击</>的群体攻击，每次造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的范围物理伤害\\n<@ba.rem>攻击装有{attack@trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격 딜레이 <@ba.vdown>증가</>, 공격이 <@ba.vup>5연 공격</>의 광역 공격으로 변경, 공격 1회당 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 범위 물리 대미지를 입힘\n<@ba.rem>스킬 발동 시 {attack@trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "AUTO",
             "durationType": "AMMO",
             "spData": {
@@ -43510,9 +43513,9 @@
             "range": null
           },
           {
-            "name": "聚类分析",
+            "name": "군집 분석",
             "rangeId": null,
-            "description": "攻击间隔<@ba.vdown>增大</>，攻击变为<@ba.vup>五连击</>的群体攻击，每次造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的范围物理伤害\\n<@ba.rem>攻击装有{attack@trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격 딜레이 <@ba.vdown>증가</>, 공격이 <@ba.vup>5연 공격</>의 광역 공격으로 변경, 공격 1회당 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 범위 물리 대미지를 입힘\n<@ba.rem>스킬 발동 시 {attack@trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "AUTO",
             "durationType": "AMMO",
             "spData": {
@@ -43565,9 +43568,9 @@
             "range": null
           },
           {
-            "name": "聚类分析",
+            "name": "군집 분석",
             "rangeId": null,
-            "description": "攻击间隔<@ba.vdown>增大</>，攻击变为<@ba.vup>五连击</>的群体攻击，每次造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的范围物理伤害\\n<@ba.rem>攻击装有{attack@trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격 딜레이 <@ba.vdown>증가</>, 공격이 <@ba.vup>5연 공격</>의 광역 공격으로 변경, 공격 1회당 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 범위 물리 대미지를 입힘\n<@ba.rem>스킬 발동 시 {attack@trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "AUTO",
             "durationType": "AMMO",
             "spData": {
@@ -43627,9 +43630,9 @@
         "hidden": false,
         "levels": [
           {
-            "name": "协防术式",
+            "name": "협동방어 술식",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，自身和结构性原理立刻获得最大生命<@ba.vup>{hp_ratio:0%}</>的<$ba.barrier>屏障</>，<$ba.barrier>屏障</>被摧毁时对周围敌人造成攻击力<@ba.vup>{atk_scale:0%}</>的法术伤害和<@ba.vup>{not_combat}</>秒的<$ba.tremble>战栗</>，并消耗1发弹药再次获得<$ba.barrier>屏障</>\\n<@ba.rem>攻击装有{trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 자신과 구조적 원리가 최대 HP의 <@ba.vup>{hp_ratio:0%}</>에 해당하는 <$ba.barrier>보호막</> 획득, <$ba.barrier>보호막</> 파괴 시 주변 적에게 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 마법 대미지를 입히고 상대를 <@ba.vup>{not_combat}</>초간 <$ba.tremble>전율</>시킴, 동시에 탄약 1발을 소모해 다시 <$ba.barrier>보호막</> 획득\n<@ba.rem>스킬 발동 시 {trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "MANUAL",
             "durationType": "AMMO",
             "spData": {
@@ -43677,9 +43680,9 @@
             "range": null
           },
           {
-            "name": "协防术式",
+            "name": "협동방어 술식",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，自身和结构性原理立刻获得最大生命<@ba.vup>{hp_ratio:0%}</>的<$ba.barrier>屏障</>，<$ba.barrier>屏障</>被摧毁时对周围敌人造成攻击力<@ba.vup>{atk_scale:0%}</>的法术伤害和<@ba.vup>{not_combat}</>秒的<$ba.tremble>战栗</>，并消耗1发弹药再次获得<$ba.barrier>屏障</>\\n<@ba.rem>攻击装有{trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 자신과 구조적 원리가 최대 HP의 <@ba.vup>{hp_ratio:0%}</>에 해당하는 <$ba.barrier>보호막</> 획득, <$ba.barrier>보호막</> 파괴 시 주변 적에게 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 마법 대미지를 입히고 상대를 <@ba.vup>{not_combat}</>초간 <$ba.tremble>전율</>시킴, 동시에 탄약 1발을 소모해 다시 <$ba.barrier>보호막</> 획득\n<@ba.rem>스킬 발동 시 {trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "MANUAL",
             "durationType": "AMMO",
             "spData": {
@@ -43727,9 +43730,9 @@
             "range": null
           },
           {
-            "name": "协防术式",
+            "name": "협동방어 술식",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，自身和结构性原理立刻获得最大生命<@ba.vup>{hp_ratio:0%}</>的<$ba.barrier>屏障</>，<$ba.barrier>屏障</>被摧毁时对周围敌人造成攻击力<@ba.vup>{atk_scale:0%}</>的法术伤害和<@ba.vup>{not_combat}</>秒的<$ba.tremble>战栗</>，并消耗1发弹药再次获得<$ba.barrier>屏障</>\\n<@ba.rem>攻击装有{trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 자신과 구조적 원리가 최대 HP의 <@ba.vup>{hp_ratio:0%}</>에 해당하는 <$ba.barrier>보호막</> 획득, <$ba.barrier>보호막</> 파괴 시 주변 적에게 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 마법 대미지를 입히고 상대를 <@ba.vup>{not_combat}</>초간 <$ba.tremble>전율</>시킴, 동시에 탄약 1발을 소모해 다시 <$ba.barrier>보호막</> 획득\n<@ba.rem>스킬 발동 시 {trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "MANUAL",
             "durationType": "AMMO",
             "spData": {
@@ -43777,9 +43780,9 @@
             "range": null
           },
           {
-            "name": "协防术式",
+            "name": "협동방어 술식",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，自身和结构性原理立刻获得最大生命<@ba.vup>{hp_ratio:0%}</>的<$ba.barrier>屏障</>，<$ba.barrier>屏障</>被摧毁时对周围敌人造成攻击力<@ba.vup>{atk_scale:0%}</>的法术伤害和<@ba.vup>{not_combat}</>秒的<$ba.tremble>战栗</>，并消耗1发弹药再次获得<$ba.barrier>屏障</>\\n<@ba.rem>攻击装有{trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 자신과 구조적 원리가 최대 HP의 <@ba.vup>{hp_ratio:0%}</>에 해당하는 <$ba.barrier>보호막</> 획득, <$ba.barrier>보호막</> 파괴 시 주변 적에게 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 마법 대미지를 입히고 상대를 <@ba.vup>{not_combat}</>초간 <$ba.tremble>전율</>시킴, 동시에 탄약 1발을 소모해 다시 <$ba.barrier>보호막</> 획득\n<@ba.rem>스킬 발동 시 {trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "MANUAL",
             "durationType": "AMMO",
             "spData": {
@@ -43827,9 +43830,9 @@
             "range": null
           },
           {
-            "name": "协防术式",
+            "name": "협동방어 술식",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，自身和结构性原理立刻获得最大生命<@ba.vup>{hp_ratio:0%}</>的<$ba.barrier>屏障</>，<$ba.barrier>屏障</>被摧毁时对周围敌人造成攻击力<@ba.vup>{atk_scale:0%}</>的法术伤害和<@ba.vup>{not_combat}</>秒的<$ba.tremble>战栗</>，并消耗1发弹药再次获得<$ba.barrier>屏障</>\\n<@ba.rem>攻击装有{trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 자신과 구조적 원리가 최대 HP의 <@ba.vup>{hp_ratio:0%}</>에 해당하는 <$ba.barrier>보호막</> 획득, <$ba.barrier>보호막</> 파괴 시 주변 적에게 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 마법 대미지를 입히고 상대를 <@ba.vup>{not_combat}</>초간 <$ba.tremble>전율</>시킴, 동시에 탄약 1발을 소모해 다시 <$ba.barrier>보호막</> 획득\n<@ba.rem>스킬 발동 시 {trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "MANUAL",
             "durationType": "AMMO",
             "spData": {
@@ -43877,9 +43880,9 @@
             "range": null
           },
           {
-            "name": "协防术式",
+            "name": "협동방어 술식",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，自身和结构性原理立刻获得最大生命<@ba.vup>{hp_ratio:0%}</>的<$ba.barrier>屏障</>，<$ba.barrier>屏障</>被摧毁时对周围敌人造成攻击力<@ba.vup>{atk_scale:0%}</>的法术伤害和<@ba.vup>{not_combat}</>秒的<$ba.tremble>战栗</>，并消耗1发弹药再次获得<$ba.barrier>屏障</>\\n<@ba.rem>攻击装有{trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 자신과 구조적 원리가 최대 HP의 <@ba.vup>{hp_ratio:0%}</>에 해당하는 <$ba.barrier>보호막</> 획득, <$ba.barrier>보호막</> 파괴 시 주변 적에게 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 마법 대미지를 입히고 상대를 <@ba.vup>{not_combat}</>초간 <$ba.tremble>전율</>시킴, 동시에 탄약 1발을 소모해 다시 <$ba.barrier>보호막</> 획득\n<@ba.rem>스킬 발동 시 {trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "MANUAL",
             "durationType": "AMMO",
             "spData": {
@@ -43927,9 +43930,9 @@
             "range": null
           },
           {
-            "name": "协防术式",
+            "name": "협동방어 술식",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，自身和结构性原理立刻获得最大生命<@ba.vup>{hp_ratio:0%}</>的<$ba.barrier>屏障</>，<$ba.barrier>屏障</>被摧毁时对周围敌人造成攻击力<@ba.vup>{atk_scale:0%}</>的法术伤害和<@ba.vup>{not_combat}</>秒的<$ba.tremble>战栗</>，并消耗1发弹药再次获得<$ba.barrier>屏障</>\\n<@ba.rem>攻击装有{trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 자신과 구조적 원리가 최대 HP의 <@ba.vup>{hp_ratio:0%}</>에 해당하는 <$ba.barrier>보호막</> 획득, <$ba.barrier>보호막</> 파괴 시 주변 적에게 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 마법 대미지를 입히고 상대를 <@ba.vup>{not_combat}</>초간 <$ba.tremble>전율</>시킴, 동시에 탄약 1발을 소모해 다시 <$ba.barrier>보호막</> 획득\n<@ba.rem>스킬 발동 시 {trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "MANUAL",
             "durationType": "AMMO",
             "spData": {
@@ -43977,9 +43980,9 @@
             "range": null
           },
           {
-            "name": "协防术式",
+            "name": "협동방어 술식",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，自身和结构性原理立刻获得最大生命<@ba.vup>{hp_ratio:0%}</>的<$ba.barrier>屏障</>，<$ba.barrier>屏障</>被摧毁时对周围敌人造成攻击力<@ba.vup>{atk_scale:0%}</>的法术伤害和<@ba.vup>{not_combat}</>秒的<$ba.tremble>战栗</>，并消耗1发弹药再次获得<$ba.barrier>屏障</>\\n<@ba.rem>攻击装有{trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 자신과 구조적 원리가 최대 HP의 <@ba.vup>{hp_ratio:0%}</>에 해당하는 <$ba.barrier>보호막</> 획득, <$ba.barrier>보호막</> 파괴 시 주변 적에게 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 마법 대미지를 입히고 상대를 <@ba.vup>{not_combat}</>초간 <$ba.tremble>전율</>시킴, 동시에 탄약 1발을 소모해 다시 <$ba.barrier>보호막</> 획득\n<@ba.rem>스킬 발동 시 {trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "MANUAL",
             "durationType": "AMMO",
             "spData": {
@@ -44027,9 +44030,9 @@
             "range": null
           },
           {
-            "name": "协防术式",
+            "name": "협동방어 술식",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，自身和结构性原理立刻获得最大生命<@ba.vup>{hp_ratio:0%}</>的<$ba.barrier>屏障</>，<$ba.barrier>屏障</>被摧毁时对周围敌人造成攻击力<@ba.vup>{atk_scale:0%}</>的法术伤害和<@ba.vup>{not_combat}</>秒的<$ba.tremble>战栗</>，并消耗1发弹药再次获得<$ba.barrier>屏障</>\\n<@ba.rem>攻击装有{trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 자신과 구조적 원리가 최대 HP의 <@ba.vup>{hp_ratio:0%}</>에 해당하는 <$ba.barrier>보호막</> 획득, <$ba.barrier>보호막</> 파괴 시 주변 적에게 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 마법 대미지를 입히고 상대를 <@ba.vup>{not_combat}</>초간 <$ba.tremble>전율</>시킴, 동시에 탄약 1발을 소모해 다시 <$ba.barrier>보호막</> 획득\n<@ba.rem>스킬 발동 시 {trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "MANUAL",
             "durationType": "AMMO",
             "spData": {
@@ -44077,9 +44080,9 @@
             "range": null
           },
           {
-            "name": "协防术式",
+            "name": "협동방어 술식",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，自身和结构性原理立刻获得最大生命<@ba.vup>{hp_ratio:0%}</>的<$ba.barrier>屏障</>，<$ba.barrier>屏障</>被摧毁时对周围敌人造成攻击力<@ba.vup>{atk_scale:0%}</>的法术伤害和<@ba.vup>{not_combat}</>秒的<$ba.tremble>战栗</>，并消耗1发弹药再次获得<$ba.barrier>屏障</>\\n<@ba.rem>攻击装有{trigger_time}发弹药，打完后结束（可随时停止技能）</>",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 자신과 구조적 원리가 최대 HP의 <@ba.vup>{hp_ratio:0%}</>에 해당하는 <$ba.barrier>보호막</> 획득, <$ba.barrier>보호막</> 파괴 시 주변 적에게 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 마법 대미지를 입히고 상대를 <@ba.vup>{not_combat}</>초간 <$ba.tremble>전율</>시킴, 동시에 탄약 1발을 소모해 다시 <$ba.barrier>보호막</> 획득\n<@ba.rem>스킬 발동 시 {trigger_time}발의 탄약이 장전되며, 탄약 소진 시 스킬 종료 (수동 종료 가능)</>",
             "skillType": "MANUAL",
             "durationType": "AMMO",
             "spData": {
@@ -44134,9 +44137,9 @@
         "hidden": false,
         "levels": [
           {
-            "name": "工程学十字星",
+            "name": "공학 십자성",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，攻击间隔<@ba.vdown>大幅增大</>，攻击变为对十字范围内所有敌人造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，可攻击结构性原理阻挡的目标\\n结构性原理向前方冲锋，碰到敌人或高台时对范围内所有敌人造成机械师攻击力<@ba.vup>{atk_scale:0%}</>的物理伤害并停下，周围的敌人获得逐渐衰减的50%的<$ba.weaken>虚弱</>效果",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 공격 딜레이 <@ba.vdown>대폭 증가</>, 공격 시 십자 범위 내 모든 적에게 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 마법 대미지를 입힘, 구조적 원리가 저지한 목표 공격 가능\n구조적 원리가 전방으로 돌진, 적 또는 고지대에 충돌 시 범위 내 모든 적에게 메커니스트 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 물리 대미지를 입히고 멈춤, 동시에 주변 적에게 점차 감소하는 50%의 <$ba.weaken>약화</> 효과 부여",
             "skillType": "MANUAL",
             "durationType": "NONE",
             "spData": {
@@ -44184,9 +44187,9 @@
             "range": null
           },
           {
-            "name": "工程学十字星",
+            "name": "공학 십자성",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，攻击间隔<@ba.vdown>大幅增大</>，攻击变为对十字范围内所有敌人造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，可攻击结构性原理阻挡的目标\\n结构性原理向前方冲锋，碰到敌人或高台时对范围内所有敌人造成机械师攻击力<@ba.vup>{atk_scale:0%}</>的物理伤害并停下，周围的敌人获得逐渐衰减的50%的<$ba.weaken>虚弱</>效果",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 공격 딜레이 <@ba.vdown>대폭 증가</>, 공격 시 십자 범위 내 모든 적에게 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 마법 대미지를 입힘, 구조적 원리가 저지한 목표 공격 가능\n구조적 원리가 전방으로 돌진, 적 또는 고지대에 충돌 시 범위 내 모든 적에게 메커니스트 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 물리 대미지를 입히고 멈춤, 동시에 주변 적에게 점차 감소하는 50%의 <$ba.weaken>약화</> 효과 부여",
             "skillType": "MANUAL",
             "durationType": "NONE",
             "spData": {
@@ -44234,9 +44237,9 @@
             "range": null
           },
           {
-            "name": "工程学十字星",
+            "name": "공학 십자성",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，攻击间隔<@ba.vdown>大幅增大</>，攻击变为对十字范围内所有敌人造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，可攻击结构性原理阻挡的目标\\n结构性原理向前方冲锋，碰到敌人或高台时对范围内所有敌人造成机械师攻击力<@ba.vup>{atk_scale:0%}</>的物理伤害并停下，周围的敌人获得逐渐衰减的50%的<$ba.weaken>虚弱</>效果",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 공격 딜레이 <@ba.vdown>대폭 증가</>, 공격 시 십자 범위 내 모든 적에게 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 마법 대미지를 입힘, 구조적 원리가 저지한 목표 공격 가능\n구조적 원리가 전방으로 돌진, 적 또는 고지대에 충돌 시 범위 내 모든 적에게 메커니스트 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 물리 대미지를 입히고 멈춤, 동시에 주변 적에게 점차 감소하는 50%의 <$ba.weaken>약화</> 효과 부여",
             "skillType": "MANUAL",
             "durationType": "NONE",
             "spData": {
@@ -44284,9 +44287,9 @@
             "range": null
           },
           {
-            "name": "工程学十字星",
+            "name": "공학 십자성",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，攻击间隔<@ba.vdown>大幅增大</>，攻击变为对十字范围内所有敌人造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，可攻击结构性原理阻挡的目标\\n结构性原理向前方冲锋，碰到敌人或高台时对范围内所有敌人造成机械师攻击力<@ba.vup>{atk_scale:0%}</>的物理伤害并停下，周围的敌人获得逐渐衰减的50%的<$ba.weaken>虚弱</>效果",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 공격 딜레이 <@ba.vdown>대폭 증가</>, 공격 시 십자 범위 내 모든 적에게 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 마법 대미지를 입힘, 구조적 원리가 저지한 목표 공격 가능\n구조적 원리가 전방으로 돌진, 적 또는 고지대에 충돌 시 범위 내 모든 적에게 메커니스트 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 물리 대미지를 입히고 멈춤, 동시에 주변 적에게 점차 감소하는 50%의 <$ba.weaken>약화</> 효과 부여",
             "skillType": "MANUAL",
             "durationType": "NONE",
             "spData": {
@@ -44334,9 +44337,9 @@
             "range": null
           },
           {
-            "name": "工程学十字星",
+            "name": "공학 십자성",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，攻击间隔<@ba.vdown>大幅增大</>，攻击变为对十字范围内所有敌人造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，可攻击结构性原理阻挡的目标\\n结构性原理向前方冲锋，碰到敌人或高台时对范围内所有敌人造成机械师攻击力<@ba.vup>{atk_scale:0%}</>的物理伤害并停下，周围的敌人获得逐渐衰减的50%的<$ba.weaken>虚弱</>效果",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 공격 딜레이 <@ba.vdown>대폭 증가</>, 공격 시 십자 범위 내 모든 적에게 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 마법 대미지를 입힘, 구조적 원리가 저지한 목표 공격 가능\n구조적 원리가 전방으로 돌진, 적 또는 고지대에 충돌 시 범위 내 모든 적에게 메커니스트 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 물리 대미지를 입히고 멈춤, 동시에 주변 적에게 점차 감소하는 50%의 <$ba.weaken>약화</> 효과 부여",
             "skillType": "MANUAL",
             "durationType": "NONE",
             "spData": {
@@ -44384,9 +44387,9 @@
             "range": null
           },
           {
-            "name": "工程学十字星",
+            "name": "공학 십자성",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，攻击间隔<@ba.vdown>大幅增大</>，攻击变为对十字范围内所有敌人造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，可攻击结构性原理阻挡的目标\\n结构性原理向前方冲锋，碰到敌人或高台时对范围内所有敌人造成机械师攻击力<@ba.vup>{atk_scale:0%}</>的物理伤害并停下，周围的敌人获得逐渐衰减的50%的<$ba.weaken>虚弱</>效果",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 공격 딜레이 <@ba.vdown>대폭 증가</>, 공격 시 십자 범위 내 모든 적에게 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 마법 대미지를 입힘, 구조적 원리가 저지한 목표 공격 가능\n구조적 원리가 전방으로 돌진, 적 또는 고지대에 충돌 시 범위 내 모든 적에게 메커니스트 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 물리 대미지를 입히고 멈춤, 동시에 주변 적에게 점차 감소하는 50%의 <$ba.weaken>약화</> 효과 부여",
             "skillType": "MANUAL",
             "durationType": "NONE",
             "spData": {
@@ -44434,9 +44437,9 @@
             "range": null
           },
           {
-            "name": "工程学十字星",
+            "name": "공학 십자성",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，攻击间隔<@ba.vdown>大幅增大</>，攻击变为对十字范围内所有敌人造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，可攻击结构性原理阻挡的目标\\n结构性原理向前方冲锋，碰到敌人或高台时对范围内所有敌人造成机械师攻击力<@ba.vup>{atk_scale:0%}</>的物理伤害并停下，周围的敌人获得逐渐衰减的50%的<$ba.weaken>虚弱</>效果",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 공격 딜레이 <@ba.vdown>대폭 증가</>, 공격 시 십자 범위 내 모든 적에게 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 마법 대미지를 입힘, 구조적 원리가 저지한 목표 공격 가능\n구조적 원리가 전방으로 돌진, 적 또는 고지대에 충돌 시 범위 내 모든 적에게 메커니스트 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 물리 대미지를 입히고 멈춤, 동시에 주변 적에게 점차 감소하는 50%의 <$ba.weaken>약화</> 효과 부여",
             "skillType": "MANUAL",
             "durationType": "NONE",
             "spData": {
@@ -44484,9 +44487,9 @@
             "range": null
           },
           {
-            "name": "工程学十字星",
+            "name": "공학 십자성",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，攻击间隔<@ba.vdown>大幅增大</>，攻击变为对十字范围内所有敌人造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，可攻击结构性原理阻挡的目标\\n结构性原理向前方冲锋，碰到敌人或高台时对范围内所有敌人造成机械师攻击力<@ba.vup>{atk_scale:0%}</>的物理伤害并停下，周围的敌人获得逐渐衰减的50%的<$ba.weaken>虚弱</>效果",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 공격 딜레이 <@ba.vdown>대폭 증가</>, 공격 시 십자 범위 내 모든 적에게 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 마법 대미지를 입힘, 구조적 원리가 저지한 목표 공격 가능\n구조적 원리가 전방으로 돌진, 적 또는 고지대에 충돌 시 범위 내 모든 적에게 메커니스트 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 물리 대미지를 입히고 멈춤, 동시에 주변 적에게 점차 감소하는 50%의 <$ba.weaken>약화</> 효과 부여",
             "skillType": "MANUAL",
             "durationType": "NONE",
             "spData": {
@@ -44534,9 +44537,9 @@
             "range": null
           },
           {
-            "name": "工程学十字星",
+            "name": "공학 십자성",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，攻击间隔<@ba.vdown>大幅增大</>，攻击变为对十字范围内所有敌人造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，可攻击结构性原理阻挡的目标\\n结构性原理向前方冲锋，碰到敌人或高台时对范围内所有敌人造成机械师攻击力<@ba.vup>{atk_scale:0%}</>的物理伤害并停下，周围的敌人获得逐渐衰减的50%的<$ba.weaken>虚弱</>效果",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 공격 딜레이 <@ba.vdown>대폭 증가</>, 공격 시 십자 범위 내 모든 적에게 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 마법 대미지를 입힘, 구조적 원리가 저지한 목표 공격 가능\n구조적 원리가 전방으로 돌진, 적 또는 고지대에 충돌 시 범위 내 모든 적에게 메커니스트 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 물리 대미지를 입히고 멈춤, 동시에 주변 적에게 점차 감소하는 50%의 <$ba.weaken>약화</> 효과 부여",
             "skillType": "MANUAL",
             "durationType": "NONE",
             "spData": {
@@ -44584,9 +44587,9 @@
             "range": null
           },
           {
-            "name": "工程学十字星",
+            "name": "공학 십자성",
             "rangeId": null,
-            "description": "攻击力<@ba.vup>+{atk:0%}</>，攻击间隔<@ba.vdown>大幅增大</>，攻击变为对十字范围内所有敌人造成攻击力<@ba.vup>{attack@atk_scale:0%}</>的法术伤害，可攻击结构性原理阻挡的目标\\n结构性原理向前方冲锋，碰到敌人或高台时对范围内所有敌人造成机械师攻击力<@ba.vup>{atk_scale:0%}</>的物理伤害并停下，周围的敌人获得逐渐衰减的50%的<$ba.weaken>虚弱</>效果",
+            "description": "공격력 <@ba.vup>+{atk:0%}</>, 공격 딜레이 <@ba.vdown>대폭 증가</>, 공격 시 십자 범위 내 모든 적에게 공격력의 <@ba.vup>{attack@atk_scale:0%}</>에 해당하는 마법 대미지를 입힘, 구조적 원리가 저지한 목표 공격 가능\n구조적 원리가 전방으로 돌진, 적 또는 고지대에 충돌 시 범위 내 모든 적에게 메커니스트 공격력의 <@ba.vup>{atk_scale:0%}</>에 해당하는 물리 대미지를 입히고 멈춤, 동시에 주변 적에게 점차 감소하는 50%의 <$ba.weaken>약화</> 효과 부여",
             "skillType": "MANUAL",
             "durationType": "NONE",
             "spData": {
@@ -44672,8 +44675,8 @@
     ],
     "summons": [
       {
-        "name": "Structural Principle",
-        "description": "能够阻挡三个敌人",
+        "name": "구조적 원리",
+        "description": "적 3명 저지 가능",
         "sortIndex": 496,
         "spTargetType": "NONE",
         "spTargetId": null,
@@ -45033,8 +45036,8 @@
                 },
                 "requiredPotentialRank": 0,
                 "prefabKey": "1",
-                "name": "结构性原理",
-                "description": "部署后持续20秒",
+                "name": "구조적 원리",
+                "description": "배치 후 20초간 지속",
                 "rangeId": null,
                 "blackboard": [
                   {
@@ -45054,8 +45057,8 @@
                 },
                 "requiredPotentialRank": 0,
                 "prefabKey": "1",
-                "name": "结构性原理",
-                "description": "部署后持续30秒",
+                "name": "구조적 원리",
+                "description": "배치 후 30초간 지속",
                 "rangeId": null,
                 "blackboard": [
                   {
@@ -45079,8 +45082,8 @@
                 },
                 "requiredPotentialRank": 0,
                 "prefabKey": "2",
-                "name": "生命方程",
-                "description": "部署时获得最大生命30%的<$ba.barrier>屏障</>；来自自身的<$ba.barrier>屏障</>可以抵挡超额的伤害",
+                "name": "생명 방정식",
+                "description": "배치 후 최대 HP의 30%에 해당하는 <$ba.barrier>보호막</> 획득, 자신이 생성한 <$ba.barrier>보호막</>은 초과한 대미지 방어 가능",
                 "rangeId": null,
                 "blackboard": [
                   {
@@ -45100,8 +45103,8 @@
                 },
                 "requiredPotentialRank": 4,
                 "prefabKey": "2",
-                "name": "生命方程",
-                "description": "部署时获得最大生命40%<@ba.talpu>（+10%）</>的<$ba.barrier>屏障</>；来自自身的<$ba.barrier>屏障</>可以抵挡超额的伤害",
+                "name": "생명 방정식",
+                "description": "배치 후 최대 HP의 40%<@ba.talpu>(+10%)</>에 해당하는 <$ba.barrier>보호막</> 획득, 자신이 생성한 <$ba.barrier>보호막</>은 초과한 대미지 방어 가능",
                 "rangeId": null,
                 "blackboard": [
                   {
@@ -45237,7 +45240,10 @@
         "charId": "token_10069_mcnist_mcgraf",
         "slug": "structural-principle",
         "serverLocales": [
-          "zh_CN"
+          "zh_CN",
+          "en_US",
+          "ja_JP",
+          "ko_KR"
         ],
         "skillData": [
           {
@@ -45825,7 +45831,7 @@
           "wordkey": "char_4230_mcnist",
           "voiceLangType": "CN_MANDARIN",
           "cvName": [
-            "冷泉夜月"
+            "Ji Huang"
           ],
           "voicePath": null
         },
@@ -45833,7 +45839,23 @@
           "wordkey": "char_4230_mcnist",
           "voiceLangType": "JP",
           "cvName": [
-            "三浦祥朗"
+            "미우라 히로아키"
+          ],
+          "voicePath": null
+        },
+        "KR": {
+          "wordkey": "char_4230_mcnist",
+          "voiceLangType": "KR",
+          "cvName": [
+            "김종엽"
+          ],
+          "voicePath": null
+        },
+        "EN": {
+          "wordkey": "char_4230_mcnist",
+          "voiceLangType": "EN",
+          "cvName": [
+            "Thomas Mitchells"
           ],
           "voicePath": null
         }
@@ -45847,13 +45869,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_001",
-            "voiceText": "如果你不介意，可以试试这套测试版的全自动文件归档系统。绝对高效，绝对可靠。嗯，是的，得把你的整个书架和档案库都改造一遍，花不了太久。唔，你还是更喜欢现在的环境？我明白了。",
-            "voiceTitle": "任命助理",
+            "voiceText": "괜찮다면, 한번 이 전자동 아카이브 시스템의 프로토타입을 도입해 보지 않을래? 작동 효율도 신뢰성도 내가 보증하지. 아, 그래. 네 책장과 서류고는 전면적인 개조가 필요하지만, 그리 시간이 걸리지는 않을 거야. 음? 역시 지금 이대로가 좋다고? 그런가. 알았어.",
+            "voiceTitle": "어시스턴트 임명",
             "voiceIndex": 1,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "HOME_PLACE",
             "voiceAsset": "char_4230_mcnist/CN_001"
           },
@@ -45862,13 +45884,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_002",
-            "voiceText": "那是我的工作列表，虽然严格执行它的机会不多，但有一份总不是件坏事，至少它可以分割我的项目进程，在组装工厂用起重机时不至于把武器轴承嵌进去。",
-            "voiceTitle": "交谈1",
+            "voiceText": "그건 내 투두리스트야. 그대로 해내는 케이스는 많지 않지만, 적어 둬서 나쁠 건 없잖아. 적어도 이렇게 프로젝트의 작업 공정을 세분화해 두면, 공장용 크레인을 조립할 때 무기에 쓸 베어링을 끼워버리는 실수는 방지할 수 있으니까.",
+            "voiceTitle": "대화 1",
             "voiceIndex": 2,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "HOME_SHOW",
             "voiceAsset": "char_4230_mcnist/CN_002"
           },
@@ -45877,13 +45899,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_003",
-            "voiceText": "抱歉，再给我几秒钟，醒酒药还没生效……我知道了，下次会注意——你找我有什么事吗，博士？是新制式武器评选、罗德岛建设进度会议，还是进口重型机械贸易谈判？",
-            "voiceTitle": "交谈2",
+            "voiceText": "미안, 몇 초만 기다려 줘. 숙취해소제가 슬슬 돌 거다…… 알았어, 다음엔 조심하지…… 그래서, 용건이 뭐야, 박사? 뭐 대충 새 표준 장비의 설정이나 로도스 아일랜드 재건 진척 회의라거나, 아니면 수입 중장비의 무역 교섭 같은 거겠지?",
+            "voiceTitle": "대화 2",
             "voiceIndex": 3,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "HOME_SHOW",
             "voiceAsset": "char_4230_mcnist/CN_003"
           },
@@ -45892,13 +45914,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_004",
-            "voiceText": "矢量突破考核的数据已经传回工坊了，我标记了数个漏洞，修复后能让携带装备和结构性原理在极端环境下更稳定地发挥效用。对了，测试的时候玩得还开心吗，博士？",
-            "voiceTitle": "交谈3",
+            "voiceText": "벡터 돌파의 심사 데이터라면 이미 공방에 도착했어. 취약성이 있는 부분을 몇 군데 표시해 뒀는데, 그 수정이 끝나면 극한 환경에서도 전투 보급이나 구조적 원리가 더 안정적으로 기능하게 될 거다. 그러고 보니, 테스트는 즐거웠나, 박사?",
+            "voiceTitle": "대화 3",
             "voiceIndex": 4,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "HOME_SHOW",
             "voiceAsset": "char_4230_mcnist/CN_004"
           },
@@ -45907,8 +45929,8 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_005",
-            "voiceText": "你或许很难想象作品会比创作者本身更有价值，但沃尔沃特科钦斯基就是如此衡量的，只要经过“资产再组合”，发明和发明人就再无关联了。我很庆幸这套逻辑在罗德岛并不生效。",
-            "voiceTitle": "晋升后交谈1",
+            "voiceText": "작품이 그 창작자 이상의 가치를 지닌다는 건, 너에게는 상상하기 어려울지도 몰라. 하지만 볼보트 코친스키는 딱 그런 가치관으로 사물을 바라보고 있어. '자산 정돈'이 끝나기만 하면, 발명품과 발명가는 완전히 분리되고 말지. 로도스 아일랜드가 그런 논리가 통하는 곳이 아니라 다행이라고 생각해.",
+            "voiceTitle": "1차 정예화 후 대화",
             "voiceIndex": 5,
             "voiceType": "ONLY_TEXT",
             "unlockType": "AWAKE",
@@ -45931,8 +45953,8 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_006",
-            "voiceText": "没有Whitesmith的话，我确实有可能离开罗德岛回到哥伦比亚。你应该能够理解，科技那种剥离感性的璀璨。她把工坊留给了我，所以我仍在这里，用钢铁泛起的每一抹光来纪念她。",
-            "voiceTitle": "晋升后交谈2",
+            "voiceText": "화이트스미스가 없었다면, 확실히 난 로도스 아일랜드를 떠나 컬럼비아로 돌아갔을지도 몰라. 너라면 테크놀로지가 뿜어내는, 극한까지 감성이 깎여 나간 그 반짝임을 이해할 수 있겠지. 하지만 화이트스미스가 내게 공방을 남겨 줬기 때문에, 나는 지금도 여기에 있어. 그리고 강철에 떠오르는 한 줄기 한 줄기의 빛으로 화이트스미스를 기리고 있지.",
+            "voiceTitle": "2차 정예화 후 대화",
             "voiceIndex": 6,
             "voiceType": "ONLY_TEXT",
             "unlockType": "AWAKE",
@@ -45955,8 +45977,8 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_007",
-            "voiceText": "可能我也不算是纯粹的技术狂人，愿意为了说服投资人打扮自己、混酒会、上演讲课、学习打猎……这算是全面吗？好吧，那我就收下你的称赞了。",
-            "voiceTitle": "信赖提升后交谈1",
+            "voiceText": "어쩌면 나도 순수하게 기술에 미친 엔지니어라고는 할 수 없을 테지. 투자자를 구워삶기 위해 제대로 차려입기도 하고, 술자리도 나가고, 스피치 수업도 듣고, 사냥도 배우고…… 이걸 올라운더라고 해주는 건가? 그럼, 칭찬으로 받아들일게.",
+            "voiceTitle": "신뢰도 상승 후 대화 1",
             "voiceIndex": 7,
             "voiceType": "ONLY_TEXT",
             "unlockType": "FAVOR",
@@ -45975,8 +45997,8 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_008",
-            "voiceText": "女妖咒言其实是一种专业术语，只要放下对神秘学的某些偏见，学起来并不困难。哦，还得找位好女妖当师父。哈哈，别看逻各斯平时那样，其实他很擅长教学的，要不下次我带你一起去上课？",
-            "voiceTitle": "信赖提升后交谈2",
+            "voiceText": "밴시의 주문은 사실 일종의 전문 용어일 뿐이야. 신비학에 대한 편견을 버릴 수만 있다면 습득은 그렇게 어렵지 않아…… 좋은 스승이 될 만한 밴시와 만날 수만 있다면 말이지. 하하, 로고스는 저래 보여도 의외로 가르치는 데 능숙하거든. 너도 다음에 같이 수강해 볼래?",
+            "voiceTitle": "신뢰도 상승 후 대화 2",
             "voiceIndex": 8,
             "voiceType": "ONLY_TEXT",
             "unlockType": "FAVOR",
@@ -45995,8 +46017,8 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_009",
-            "voiceText": "罗德岛所有源石与钢铁的堆叠都只指向一个目标，虽然不知道这份消耗什么时候会让我手背上的石头停止扩散，但技术发展终会在未来回答这个问题。我很庆幸，能在这份答案上留下自己的注脚。",
-            "voiceTitle": "信赖提升后交谈3",
+            "voiceText": "로도스 아일랜드에서 쌓아온 오리지늄과 강철은 전부 단 하나의 목표를 위한 거야. 이렇게 소모를 거듭해도 내 손등에 있는 돌의 확산이 언제 멈출지는 모르겠지만, 언젠가 기술의 발전이 답을 제시해 주겠지. 나는 그 답에 내 손으로 주석을 달 수 있다는 걸 진심으로 행운이라고 생각해.",
+            "voiceTitle": "신뢰도 상승 후 대화 3",
             "voiceIndex": 9,
             "voiceType": "ONLY_TEXT",
             "unlockType": "FAVOR",
@@ -46015,13 +46037,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_010",
-            "voiceText": "来点喝的润润脑子？",
-            "voiceTitle": "闲置",
+            "voiceText": "뭐라도 마시면서 뇌에 기름칠 좀 할까?",
+            "voiceTitle": "방치",
             "voiceIndex": 10,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "HOME_WAIT",
             "voiceAsset": "char_4230_mcnist/CN_010"
           },
@@ -46030,13 +46052,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_011",
-            "voiceText": "已获取授权口令……比对无误……行，这就可以了，其他移交手续我会统一处理。罗德岛精英干员机械师，即日起纳入你的指挥序列。",
-            "voiceTitle": "干员报到",
+            "voiceText": "승인 지시 획득…… 대조 완료…… 좋아, 이거면 됐어. 남은 이관 절차는 나중에 내가 일괄 처리하지. 정예 오퍼레이터 메커니스트, 오늘부로 네 지휘하에 들어간다.",
+            "voiceTitle": "오퍼레이터 입사",
             "voiceIndex": 11,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "GACHA",
             "voiceAsset": "char_4230_mcnist/CN_011"
           },
@@ -46045,13 +46067,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_012",
-            "voiceText": "改进方案我已经有思路了，一会儿讨论下。",
-            "voiceTitle": "观看作战记录",
+            "voiceText": "개선안 구상은 떠올랐어. 나중에 같이 맞춰보도록 하지.",
+            "voiceTitle": "작전기록 학습",
             "voiceIndex": 12,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "LEVEL_UP",
             "voiceAsset": "char_4230_mcnist/CN_012"
           },
@@ -46060,8 +46082,8 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_013",
-            "voiceText": "虽然奖章是经我之手制作的，但你的信任无可替代，博士。",
-            "voiceTitle": "精英化晋升1",
+            "voiceText": "승진 훈장을 만든 건 다름 아닌 나지만, 네 신뢰는 무엇하고도 바꿀 수 없는 거지, 박사.",
+            "voiceTitle": "1차 정예화 (승진)",
             "voiceIndex": 13,
             "voiceType": "ONLY_TEXT",
             "unlockType": "AWAKE",
@@ -46084,8 +46106,8 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_014",
-            "voiceText": "有您的带领，我想有一天，我们可以破除源石对技术的桎梏。",
-            "voiceTitle": "精英化晋升2",
+            "voiceText": "네가 이끌어 간다면, 분명 언젠가, 우리는 오리지늄이 테크놀로지에 채운 족쇄를 부술 수 있겠지.",
+            "voiceTitle": "2차 정예화 (승진)",
             "voiceIndex": 14,
             "voiceType": "ONLY_TEXT",
             "unlockType": "AWAKE",
@@ -46108,13 +46130,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_017",
-            "voiceText": "设备已启动。",
-            "voiceTitle": "编入队伍",
+            "voiceText": "디바이스 기동.",
+            "voiceTitle": "팀 배치",
             "voiceIndex": 17,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "SQUAD",
             "voiceAsset": "char_4230_mcnist/CN_017"
           },
@@ -46123,13 +46145,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_018",
-            "voiceText": "已连接至指挥中枢，请各位确认简报。",
-            "voiceTitle": "任命队长",
+            "voiceText": "사령부 접속 완료. 각자 작전 개요를 확인해 줘.",
+            "voiceTitle": "팀장 임명",
             "voiceIndex": 18,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "SQUAD_FIRST",
             "voiceAsset": "char_4230_mcnist/CN_018"
           },
@@ -46138,13 +46160,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_019",
-            "voiceText": "再次检查设备。",
-            "voiceTitle": "行动出发",
+            "voiceText": "다시 한번, 디바이스 체크.",
+            "voiceTitle": "작전 출발",
             "voiceIndex": 19,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_START",
             "voiceAsset": "char_4230_mcnist/CN_019"
           },
@@ -46153,13 +46175,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_020",
-            "voiceText": "开始行动。",
-            "voiceTitle": "行动开始",
+            "voiceText": "행동 개시.",
+            "voiceTitle": "작전 개시",
             "voiceIndex": 20,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_FACE_ENEMY",
             "voiceAsset": "char_4230_mcnist/CN_020"
           },
@@ -46168,13 +46190,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_021",
-            "voiceText": "准备就绪。",
-            "voiceTitle": "选中干员1",
+            "voiceText": "스탠바이 완료.",
+            "voiceTitle": "오퍼레이터 선택 1",
             "voiceIndex": 21,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_SELECT",
             "voiceAsset": "char_4230_mcnist/CN_021"
           },
@@ -46183,13 +46205,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_022",
-            "voiceText": "设备整备完毕。",
-            "voiceTitle": "选中干员2",
+            "voiceText": "디바이스 셋업 완료.",
+            "voiceTitle": "오퍼레이터 선택 2",
             "voiceIndex": 22,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_SELECT",
             "voiceAsset": "char_4230_mcnist/CN_022"
           },
@@ -46198,13 +46220,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_023",
-            "voiceText": "结构性原理准备部署。",
-            "voiceTitle": "部署1",
+            "voiceText": "구조적 원리, 배치 스탠바이.",
+            "voiceTitle": "배치 1",
             "voiceIndex": 23,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_PLACE",
             "voiceAsset": "char_4230_mcnist/CN_023"
           },
@@ -46213,13 +46235,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_024",
-            "voiceText": "解除武器保险。",
-            "voiceTitle": "部署2",
+            "voiceText": "세이프티 해제.",
+            "voiceTitle": "배치 2",
             "voiceIndex": 24,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_PLACE",
             "voiceAsset": "char_4230_mcnist/CN_024"
           },
@@ -46228,13 +46250,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_025",
-            "voiceText": "协议一，火力覆盖。",
-            "voiceTitle": "作战中1",
+            "voiceText": "프로토콜 원, 제압 사격.",
+            "voiceTitle": "작전 중 1",
             "voiceIndex": 25,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_SKILL_1",
             "voiceAsset": "char_4230_mcnist/CN_025"
           },
@@ -46243,13 +46265,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_026",
-            "voiceText": "协议二，炮火抵御。",
-            "voiceTitle": "作战中2",
+            "voiceText": "프로토콜 투, 방어 포화.",
+            "voiceTitle": "작전 중 2",
             "voiceIndex": 26,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_SKILL_2",
             "voiceAsset": "char_4230_mcnist/CN_026"
           },
@@ -46258,13 +46280,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_027",
-            "voiceText": "协议三，根除威胁。",
-            "voiceTitle": "作战中3",
+            "voiceText": "프로토콜 쓰리, 위협 제거.",
+            "voiceTitle": "작전 중 3",
             "voiceIndex": 27,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_SKILL_3",
             "voiceAsset": "char_4230_mcnist/CN_027"
           },
@@ -46273,13 +46295,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_028",
-            "voiceText": "协议四，“机械黎明”。",
-            "voiceTitle": "作战中4",
+            "voiceText": "프로토콜 포, '메카니컬 던'.",
+            "voiceTitle": "작전 중 4",
             "voiceIndex": 28,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_SKILL_4",
             "voiceAsset": "char_4230_mcnist/CN_028"
           },
@@ -46288,13 +46310,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_029",
-            "voiceText": "唉，看来我的模型又该升级了。",
-            "voiceTitle": "完成高难行动",
+            "voiceText": "이런 이런, 내 베이스 모델을 다시 업그레이드할 필요가 있겠군.",
+            "voiceTitle": "고난이도 작전 종료",
             "voiceIndex": 29,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "FOUR_STAR",
             "voiceAsset": "char_4230_mcnist/CN_029"
           },
@@ -46303,13 +46325,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_030",
-            "voiceText": "各项数据基本符合战前预估，辛苦了。",
-            "voiceTitle": "3星结束行动",
+            "voiceText": "모든 데이터가 대체로 작전 전 평가대로군. 수고했어.",
+            "voiceTitle": "3★ 작전 종료",
             "voiceIndex": 30,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "THREE_STAR",
             "voiceAsset": "char_4230_mcnist/CN_030"
           },
@@ -46318,13 +46340,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_031",
-            "voiceText": "数据波动还在可接受范围。",
-            "voiceTitle": "非3星结束行动",
+            "voiceText": "데이터 변동은 아직 허용 범위 내다.",
+            "voiceTitle": "비 3★ 작전 종료",
             "voiceIndex": 31,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "TWO_STAR",
             "voiceAsset": "char_4230_mcnist/CN_031"
           },
@@ -46333,13 +46355,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_032",
-            "voiceText": "启动应急预案，该离开了，博士。",
-            "voiceTitle": "行动失败",
+            "voiceText": "긴급 상황 대응 플랜으로 전환한다. 여길 벗어나자, 박사.",
+            "voiceTitle": "작전 실패",
             "voiceIndex": 32,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "LOSE",
             "voiceAsset": "char_4230_mcnist/CN_032"
           },
@@ -46348,13 +46370,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_033",
-            "voiceText": "在哪里干活都一样。",
-            "voiceTitle": "进驻设施",
+            "voiceText": "어디서 일하든 마찬가지야.",
+            "voiceTitle": "시설에 배치",
             "voiceIndex": 33,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BUILDING_PLACE",
             "voiceAsset": "char_4230_mcnist/CN_033"
           },
@@ -46363,13 +46385,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_034",
-            "voiceText": "我刚把头盔调整舒服……",
-            "voiceTitle": "戳一下",
+            "voiceText": "방금 헬멧을 겨우 편한 각도로 맞춰 놨는데 말이지……",
+            "voiceTitle": "터치",
             "voiceIndex": 34,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BUILDING_TOUCHING",
             "voiceAsset": "char_4230_mcnist/CN_034"
           },
@@ -46378,13 +46400,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_036",
-            "voiceText": "借一下你的终端，有些数据我没权限。",
-            "voiceTitle": "信赖触摸",
+            "voiceText": "단말기 좀 빌려줘. 열람 권한이 없는 데이터가 있어서 말이지.",
+            "voiceTitle": "신뢰도 터치",
             "voiceIndex": 36,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BUILDING_FAVOR_BUBBLE",
             "voiceAsset": "char_4230_mcnist/CN_036"
           },
@@ -46393,13 +46415,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_037",
-            "voiceText": "明日方舟。",
-            "voiceTitle": "标题",
+            "voiceText": "명일방주.",
+            "voiceTitle": "타이틀",
             "voiceIndex": 37,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "LOADING_PANEL",
             "voiceAsset": "char_4230_mcnist/CN_037"
           },
@@ -46408,13 +46430,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_038",
-            "voiceText": "这就已经到新年了？！唉，一忙起来就什么都忘了。走吧博士，我们该去和大家一起庆祝了。这次就不沾酒精了，有些时光还是清醒着好，这样能记得更清楚。",
-            "voiceTitle": "新年祝福",
+            "voiceText": "벌써 해가 바뀌었다고?! 하아, 일에 빠져 있으면 주변이 안 보이게 된단 말이지. 가자, 박사. 다들 있는 축하 자리에 합류하자고. 이번엔 알코올은 자제할 생각이야. 맨정신으로 보내는 게 나은 시간도 있지. 그래야 더 선명하게 기억에 남겨둘 수 있으니까.",
+            "voiceTitle": "새해",
             "voiceIndex": 38,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "NEW_YEAR",
             "voiceAsset": "char_4230_mcnist/CN_038"
           },
@@ -46423,13 +46445,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_042",
-            "voiceText": "气色不错，博士。",
-            "voiceTitle": "问候",
+            "voiceText": "건강해 보이는군, 박사.",
+            "voiceTitle": "인사",
             "voiceIndex": 42,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "GREETING",
             "voiceAsset": "char_4230_mcnist/CN_042"
           },
@@ -46438,13 +46460,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_043",
-            "voiceText": "我一直想知道，你出生时依据的历法，和我们用的是同一套吗？如果是，这究竟是巧合，还是某种承继？哎，这不就是好奇嘛，我知道你没答案，来，干杯，祝你生日快乐。",
-            "voiceTitle": "生日",
+            "voiceText": "전부터 궁금했는데, 네가 태어났을 때 쓰이던 역법은 우리가 쓰는 것과 같은 건가? 만약 같다면, 그건 우연의 일치인가 아니면 어떤 계승에 의한 건가? 아니, 그냥 호기심이야. 답이 없다는 건 알고 있어. 자, 건배하지. 생일 축하해.",
+            "voiceTitle": "생일",
             "voiceIndex": 43,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BIRTHDAY",
             "voiceAsset": "char_4230_mcnist/CN_043"
           },
@@ -46453,13 +46475,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_044",
-            "voiceText": "时间就像源石，我们永远在哀叹不足，却又害怕得到更多。我们什么时候才能铸成承载它们的天平，好让那些难题彻底远离大地？呵，我明白，这是你的课题，只是，如果遇到问题了，记得来找我们。",
-            "voiceTitle": "周年庆典",
+            "voiceText": "시간이란 오리지늄 같은 거다. 우리는 늘 그 부족함을 한탄하면서도, 더 많이 얻는 것을 두려워하지. 대체 언제쯤이면 우리는 그걸 감당할 수 있는 저울을 만들어 내고, 그런 난제들을 이 대지에서 철저히 배제할 수 있을까? 훗, 그게 네 과제라는 건 알고 있어. 다만 문제에 부딪혔을 때는, 우리에게 의지하는 것도 잊지 말아 줘.",
+            "voiceTitle": "애니버서리",
             "voiceIndex": 44,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "ANNIVERSARY",
             "voiceAsset": "char_4230_mcnist/CN_044"
           }
@@ -46470,13 +46492,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_001",
-            "voiceText": "如果你不介意，可以试试这套测试版的全自动文件归档系统。绝对高效，绝对可靠。嗯，是的，得把你的整个书架和档案库都改造一遍，花不了太久。唔，你还是更喜欢现在的环境？我明白了。",
-            "voiceTitle": "任命助理",
+            "voiceText": "괜찮다면, 한번 이 전자동 아카이브 시스템의 프로토타입을 도입해 보지 않을래? 작동 효율도 신뢰성도 내가 보증하지. 아, 그래. 네 책장과 서류고는 전면적인 개조가 필요하지만, 그리 시간이 걸리지는 않을 거야. 음? 역시 지금 이대로가 좋다고? 그런가. 알았어.",
+            "voiceTitle": "어시스턴트 임명",
             "voiceIndex": 1,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "HOME_PLACE",
             "voiceAsset": "char_4230_mcnist/CN_001"
           },
@@ -46485,13 +46507,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_002",
-            "voiceText": "那是我的工作列表，虽然严格执行它的机会不多，但有一份总不是件坏事，至少它可以分割我的项目进程，在组装工厂用起重机时不至于把武器轴承嵌进去。",
-            "voiceTitle": "交谈1",
+            "voiceText": "그건 내 투두리스트야. 그대로 해내는 케이스는 많지 않지만, 적어 둬서 나쁠 건 없잖아. 적어도 이렇게 프로젝트의 작업 공정을 세분화해 두면, 공장용 크레인을 조립할 때 무기에 쓸 베어링을 끼워버리는 실수는 방지할 수 있으니까.",
+            "voiceTitle": "대화 1",
             "voiceIndex": 2,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "HOME_SHOW",
             "voiceAsset": "char_4230_mcnist/CN_002"
           },
@@ -46500,13 +46522,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_003",
-            "voiceText": "抱歉，再给我几秒钟，醒酒药还没生效……我知道了，下次会注意——你找我有什么事吗，博士？是新制式武器评选、罗德岛建设进度会议，还是进口重型机械贸易谈判？",
-            "voiceTitle": "交谈2",
+            "voiceText": "미안, 몇 초만 기다려 줘. 숙취해소제가 슬슬 돌 거다…… 알았어, 다음엔 조심하지…… 그래서, 용건이 뭐야, 박사? 뭐 대충 새 표준 장비의 설정이나 로도스 아일랜드 재건 진척 회의라거나, 아니면 수입 중장비의 무역 교섭 같은 거겠지?",
+            "voiceTitle": "대화 2",
             "voiceIndex": 3,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "HOME_SHOW",
             "voiceAsset": "char_4230_mcnist/CN_003"
           },
@@ -46515,13 +46537,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_004",
-            "voiceText": "矢量突破考核的数据已经传回工坊了，我标记了数个漏洞，修复后能让携带装备和结构性原理在极端环境下更稳定地发挥效用。对了，测试的时候玩得还开心吗，博士？",
-            "voiceTitle": "交谈3",
+            "voiceText": "벡터 돌파의 심사 데이터라면 이미 공방에 도착했어. 취약성이 있는 부분을 몇 군데 표시해 뒀는데, 그 수정이 끝나면 극한 환경에서도 전투 보급이나 구조적 원리가 더 안정적으로 기능하게 될 거다. 그러고 보니, 테스트는 즐거웠나, 박사?",
+            "voiceTitle": "대화 3",
             "voiceIndex": 4,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "HOME_SHOW",
             "voiceAsset": "char_4230_mcnist/CN_004"
           },
@@ -46530,8 +46552,8 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_005",
-            "voiceText": "你或许很难想象作品会比创作者本身更有价值，但沃尔沃特科钦斯基就是如此衡量的，只要经过“资产再组合”，发明和发明人就再无关联了。我很庆幸这套逻辑在罗德岛并不生效。",
-            "voiceTitle": "晋升后交谈1",
+            "voiceText": "작품이 그 창작자 이상의 가치를 지닌다는 건, 너에게는 상상하기 어려울지도 몰라. 하지만 볼보트 코친스키는 딱 그런 가치관으로 사물을 바라보고 있어. '자산 정돈'이 끝나기만 하면, 발명품과 발명가는 완전히 분리되고 말지. 로도스 아일랜드가 그런 논리가 통하는 곳이 아니라 다행이라고 생각해.",
+            "voiceTitle": "1차 정예화 후 대화",
             "voiceIndex": 5,
             "voiceType": "ONLY_TEXT",
             "unlockType": "AWAKE",
@@ -46554,8 +46576,8 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_006",
-            "voiceText": "没有Whitesmith的话，我确实有可能离开罗德岛回到哥伦比亚。你应该能够理解，科技那种剥离感性的璀璨。她把工坊留给了我，所以我仍在这里，用钢铁泛起的每一抹光来纪念她。",
-            "voiceTitle": "晋升后交谈2",
+            "voiceText": "화이트스미스가 없었다면, 확실히 난 로도스 아일랜드를 떠나 컬럼비아로 돌아갔을지도 몰라. 너라면 테크놀로지가 뿜어내는, 극한까지 감성이 깎여 나간 그 반짝임을 이해할 수 있겠지. 하지만 화이트스미스가 내게 공방을 남겨 줬기 때문에, 나는 지금도 여기에 있어. 그리고 강철에 떠오르는 한 줄기 한 줄기의 빛으로 화이트스미스를 기리고 있지.",
+            "voiceTitle": "2차 정예화 후 대화",
             "voiceIndex": 6,
             "voiceType": "ONLY_TEXT",
             "unlockType": "AWAKE",
@@ -46578,8 +46600,8 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_007",
-            "voiceText": "可能我也不算是纯粹的技术狂人，愿意为了说服投资人打扮自己、混酒会、上演讲课、学习打猎……这算是全面吗？好吧，那我就收下你的称赞了。",
-            "voiceTitle": "信赖提升后交谈1",
+            "voiceText": "어쩌면 나도 순수하게 기술에 미친 엔지니어라고는 할 수 없을 테지. 투자자를 구워삶기 위해 제대로 차려입기도 하고, 술자리도 나가고, 스피치 수업도 듣고, 사냥도 배우고…… 이걸 올라운더라고 해주는 건가? 그럼, 칭찬으로 받아들일게.",
+            "voiceTitle": "신뢰도 상승 후 대화 1",
             "voiceIndex": 7,
             "voiceType": "ONLY_TEXT",
             "unlockType": "FAVOR",
@@ -46598,8 +46620,8 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_008",
-            "voiceText": "女妖咒言其实是一种专业术语，只要放下对神秘学的某些偏见，学起来并不困难。哦，还得找位好女妖当师父。哈哈，别看逻各斯平时那样，其实他很擅长教学的，要不下次我带你一起去上课？",
-            "voiceTitle": "信赖提升后交谈2",
+            "voiceText": "밴시의 주문은 사실 일종의 전문 용어일 뿐이야. 신비학에 대한 편견을 버릴 수만 있다면 습득은 그렇게 어렵지 않아…… 좋은 스승이 될 만한 밴시와 만날 수만 있다면 말이지. 하하, 로고스는 저래 보여도 의외로 가르치는 데 능숙하거든. 너도 다음에 같이 수강해 볼래?",
+            "voiceTitle": "신뢰도 상승 후 대화 2",
             "voiceIndex": 8,
             "voiceType": "ONLY_TEXT",
             "unlockType": "FAVOR",
@@ -46618,8 +46640,8 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_009",
-            "voiceText": "罗德岛所有源石与钢铁的堆叠都只指向一个目标，虽然不知道这份消耗什么时候会让我手背上的石头停止扩散，但技术发展终会在未来回答这个问题。我很庆幸，能在这份答案上留下自己的注脚。",
-            "voiceTitle": "信赖提升后交谈3",
+            "voiceText": "로도스 아일랜드에서 쌓아온 오리지늄과 강철은 전부 단 하나의 목표를 위한 거야. 이렇게 소모를 거듭해도 내 손등에 있는 돌의 확산이 언제 멈출지는 모르겠지만, 언젠가 기술의 발전이 답을 제시해 주겠지. 나는 그 답에 내 손으로 주석을 달 수 있다는 걸 진심으로 행운이라고 생각해.",
+            "voiceTitle": "신뢰도 상승 후 대화 3",
             "voiceIndex": 9,
             "voiceType": "ONLY_TEXT",
             "unlockType": "FAVOR",
@@ -46638,13 +46660,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_010",
-            "voiceText": "来点喝的润润脑子？",
-            "voiceTitle": "闲置",
+            "voiceText": "뭐라도 마시면서 뇌에 기름칠 좀 할까?",
+            "voiceTitle": "방치",
             "voiceIndex": 10,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "HOME_WAIT",
             "voiceAsset": "char_4230_mcnist/CN_010"
           },
@@ -46653,13 +46675,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_011",
-            "voiceText": "已获取授权口令……比对无误……行，这就可以了，其他移交手续我会统一处理。罗德岛精英干员机械师，即日起纳入你的指挥序列。",
-            "voiceTitle": "干员报到",
+            "voiceText": "승인 지시 획득…… 대조 완료…… 좋아, 이거면 됐어. 남은 이관 절차는 나중에 내가 일괄 처리하지. 정예 오퍼레이터 메커니스트, 오늘부로 네 지휘하에 들어간다.",
+            "voiceTitle": "오퍼레이터 입사",
             "voiceIndex": 11,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "GACHA",
             "voiceAsset": "char_4230_mcnist/CN_011"
           },
@@ -46668,13 +46690,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_012",
-            "voiceText": "改进方案我已经有思路了，一会儿讨论下。",
-            "voiceTitle": "观看作战记录",
+            "voiceText": "개선안 구상은 떠올랐어. 나중에 같이 맞춰보도록 하지.",
+            "voiceTitle": "작전기록 학습",
             "voiceIndex": 12,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "LEVEL_UP",
             "voiceAsset": "char_4230_mcnist/CN_012"
           },
@@ -46683,8 +46705,8 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_013",
-            "voiceText": "虽然奖章是经我之手制作的，但你的信任无可替代，博士。",
-            "voiceTitle": "精英化晋升1",
+            "voiceText": "승진 훈장을 만든 건 다름 아닌 나지만, 네 신뢰는 무엇하고도 바꿀 수 없는 거지, 박사.",
+            "voiceTitle": "1차 정예화 (승진)",
             "voiceIndex": 13,
             "voiceType": "ONLY_TEXT",
             "unlockType": "AWAKE",
@@ -46707,8 +46729,8 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_014",
-            "voiceText": "有您的带领，我想有一天，我们可以破除源石对技术的桎梏。",
-            "voiceTitle": "精英化晋升2",
+            "voiceText": "네가 이끌어 간다면, 분명 언젠가, 우리는 오리지늄이 테크놀로지에 채운 족쇄를 부술 수 있겠지.",
+            "voiceTitle": "2차 정예화 (승진)",
             "voiceIndex": 14,
             "voiceType": "ONLY_TEXT",
             "unlockType": "AWAKE",
@@ -46731,13 +46753,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_017",
-            "voiceText": "设备已启动。",
-            "voiceTitle": "编入队伍",
+            "voiceText": "디바이스 기동.",
+            "voiceTitle": "팀 배치",
             "voiceIndex": 17,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "SQUAD",
             "voiceAsset": "char_4230_mcnist/CN_017"
           },
@@ -46746,13 +46768,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_018",
-            "voiceText": "已连接至指挥中枢，请各位确认简报。",
-            "voiceTitle": "任命队长",
+            "voiceText": "사령부 접속 완료. 각자 작전 개요를 확인해 줘.",
+            "voiceTitle": "팀장 임명",
             "voiceIndex": 18,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "SQUAD_FIRST",
             "voiceAsset": "char_4230_mcnist/CN_018"
           },
@@ -46761,13 +46783,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_019",
-            "voiceText": "再次检查设备。",
-            "voiceTitle": "行动出发",
+            "voiceText": "다시 한번, 디바이스 체크.",
+            "voiceTitle": "작전 출발",
             "voiceIndex": 19,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_START",
             "voiceAsset": "char_4230_mcnist/CN_019"
           },
@@ -46776,13 +46798,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_020",
-            "voiceText": "开始行动。",
-            "voiceTitle": "行动开始",
+            "voiceText": "행동 개시.",
+            "voiceTitle": "작전 개시",
             "voiceIndex": 20,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_FACE_ENEMY",
             "voiceAsset": "char_4230_mcnist/CN_020"
           },
@@ -46791,13 +46813,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_021",
-            "voiceText": "准备就绪。",
-            "voiceTitle": "选中干员1",
+            "voiceText": "스탠바이 완료.",
+            "voiceTitle": "오퍼레이터 선택 1",
             "voiceIndex": 21,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_SELECT",
             "voiceAsset": "char_4230_mcnist/CN_021"
           },
@@ -46806,13 +46828,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_022",
-            "voiceText": "设备整备完毕。",
-            "voiceTitle": "选中干员2",
+            "voiceText": "디바이스 셋업 완료.",
+            "voiceTitle": "오퍼레이터 선택 2",
             "voiceIndex": 22,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_SELECT",
             "voiceAsset": "char_4230_mcnist/CN_022"
           },
@@ -46821,13 +46843,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_023",
-            "voiceText": "结构性原理准备部署。",
-            "voiceTitle": "部署1",
+            "voiceText": "구조적 원리, 배치 스탠바이.",
+            "voiceTitle": "배치 1",
             "voiceIndex": 23,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_PLACE",
             "voiceAsset": "char_4230_mcnist/CN_023"
           },
@@ -46836,13 +46858,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_024",
-            "voiceText": "解除武器保险。",
-            "voiceTitle": "部署2",
+            "voiceText": "세이프티 해제.",
+            "voiceTitle": "배치 2",
             "voiceIndex": 24,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_PLACE",
             "voiceAsset": "char_4230_mcnist/CN_024"
           },
@@ -46851,13 +46873,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_025",
-            "voiceText": "协议一，火力覆盖。",
-            "voiceTitle": "作战中1",
+            "voiceText": "프로토콜 원, 제압 사격.",
+            "voiceTitle": "작전 중 1",
             "voiceIndex": 25,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_SKILL_1",
             "voiceAsset": "char_4230_mcnist/CN_025"
           },
@@ -46866,13 +46888,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_026",
-            "voiceText": "协议二，炮火抵御。",
-            "voiceTitle": "作战中2",
+            "voiceText": "프로토콜 투, 방어 포화.",
+            "voiceTitle": "작전 중 2",
             "voiceIndex": 26,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_SKILL_2",
             "voiceAsset": "char_4230_mcnist/CN_026"
           },
@@ -46881,13 +46903,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_027",
-            "voiceText": "协议三，根除威胁。",
-            "voiceTitle": "作战中3",
+            "voiceText": "프로토콜 쓰리, 위협 제거.",
+            "voiceTitle": "작전 중 3",
             "voiceIndex": 27,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_SKILL_3",
             "voiceAsset": "char_4230_mcnist/CN_027"
           },
@@ -46896,13 +46918,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_028",
-            "voiceText": "协议四，“机械黎明”。",
-            "voiceTitle": "作战中4",
+            "voiceText": "프로토콜 포, '메카니컬 던'.",
+            "voiceTitle": "작전 중 4",
             "voiceIndex": 28,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BATTLE_SKILL_4",
             "voiceAsset": "char_4230_mcnist/CN_028"
           },
@@ -46911,13 +46933,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_029",
-            "voiceText": "唉，看来我的模型又该升级了。",
-            "voiceTitle": "完成高难行动",
+            "voiceText": "이런 이런, 내 베이스 모델을 다시 업그레이드할 필요가 있겠군.",
+            "voiceTitle": "고난이도 작전 종료",
             "voiceIndex": 29,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "FOUR_STAR",
             "voiceAsset": "char_4230_mcnist/CN_029"
           },
@@ -46926,13 +46948,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_030",
-            "voiceText": "各项数据基本符合战前预估，辛苦了。",
-            "voiceTitle": "3星结束行动",
+            "voiceText": "모든 데이터가 대체로 작전 전 평가대로군. 수고했어.",
+            "voiceTitle": "3★ 작전 종료",
             "voiceIndex": 30,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "THREE_STAR",
             "voiceAsset": "char_4230_mcnist/CN_030"
           },
@@ -46941,13 +46963,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_031",
-            "voiceText": "数据波动还在可接受范围。",
-            "voiceTitle": "非3星结束行动",
+            "voiceText": "데이터 변동은 아직 허용 범위 내다.",
+            "voiceTitle": "비 3★ 작전 종료",
             "voiceIndex": 31,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "TWO_STAR",
             "voiceAsset": "char_4230_mcnist/CN_031"
           },
@@ -46956,13 +46978,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_032",
-            "voiceText": "启动应急预案，该离开了，博士。",
-            "voiceTitle": "行动失败",
+            "voiceText": "긴급 상황 대응 플랜으로 전환한다. 여길 벗어나자, 박사.",
+            "voiceTitle": "작전 실패",
             "voiceIndex": 32,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "LOSE",
             "voiceAsset": "char_4230_mcnist/CN_032"
           },
@@ -46971,13 +46993,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_033",
-            "voiceText": "在哪里干活都一样。",
-            "voiceTitle": "进驻设施",
+            "voiceText": "어디서 일하든 마찬가지야.",
+            "voiceTitle": "시설에 배치",
             "voiceIndex": 33,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BUILDING_PLACE",
             "voiceAsset": "char_4230_mcnist/CN_033"
           },
@@ -46986,13 +47008,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_034",
-            "voiceText": "我刚把头盔调整舒服……",
-            "voiceTitle": "戳一下",
+            "voiceText": "방금 헬멧을 겨우 편한 각도로 맞춰 놨는데 말이지……",
+            "voiceTitle": "터치",
             "voiceIndex": 34,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BUILDING_TOUCHING",
             "voiceAsset": "char_4230_mcnist/CN_034"
           },
@@ -47001,13 +47023,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_036",
-            "voiceText": "借一下你的终端，有些数据我没权限。",
-            "voiceTitle": "信赖触摸",
+            "voiceText": "단말기 좀 빌려줘. 열람 권한이 없는 데이터가 있어서 말이지.",
+            "voiceTitle": "신뢰도 터치",
             "voiceIndex": 36,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BUILDING_FAVOR_BUBBLE",
             "voiceAsset": "char_4230_mcnist/CN_036"
           },
@@ -47016,13 +47038,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_037",
-            "voiceText": "明日方舟。",
-            "voiceTitle": "标题",
+            "voiceText": "명일방주.",
+            "voiceTitle": "타이틀",
             "voiceIndex": 37,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "LOADING_PANEL",
             "voiceAsset": "char_4230_mcnist/CN_037"
           },
@@ -47031,13 +47053,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_038",
-            "voiceText": "这就已经到新年了？！唉，一忙起来就什么都忘了。走吧博士，我们该去和大家一起庆祝了。这次就不沾酒精了，有些时光还是清醒着好，这样能记得更清楚。",
-            "voiceTitle": "新年祝福",
+            "voiceText": "벌써 해가 바뀌었다고?! 하아, 일에 빠져 있으면 주변이 안 보이게 된단 말이지. 가자, 박사. 다들 있는 축하 자리에 합류하자고. 이번엔 알코올은 자제할 생각이야. 맨정신으로 보내는 게 나은 시간도 있지. 그래야 더 선명하게 기억에 남겨둘 수 있으니까.",
+            "voiceTitle": "새해",
             "voiceIndex": 38,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "NEW_YEAR",
             "voiceAsset": "char_4230_mcnist/CN_038"
           },
@@ -47046,13 +47068,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_042",
-            "voiceText": "气色不错，博士。",
-            "voiceTitle": "问候",
+            "voiceText": "건강해 보이는군, 박사.",
+            "voiceTitle": "인사",
             "voiceIndex": 42,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "GREETING",
             "voiceAsset": "char_4230_mcnist/CN_042"
           },
@@ -47061,13 +47083,13 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_043",
-            "voiceText": "我一直想知道，你出生时依据的历法，和我们用的是同一套吗？如果是，这究竟是巧合，还是某种承继？哎，这不就是好奇嘛，我知道你没答案，来，干杯，祝你生日快乐。",
-            "voiceTitle": "生日",
+            "voiceText": "전부터 궁금했는데, 네가 태어났을 때 쓰이던 역법은 우리가 쓰는 것과 같은 건가? 만약 같다면, 그건 우연의 일치인가 아니면 어떤 계승에 의한 건가? 아니, 그냥 호기심이야. 답이 없다는 건 알고 있어. 자, 건배하지. 생일 축하해.",
+            "voiceTitle": "생일",
             "voiceIndex": 43,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
             "placeType": "BIRTHDAY",
             "voiceAsset": "char_4230_mcnist/CN_043"
           },
@@ -47076,13 +47098,1259 @@
             "wordKey": "char_4230_mcnist",
             "charId": "char_4230_mcnist",
             "voiceId": "CN_044",
-            "voiceText": "时间就像源石，我们永远在哀叹不足，却又害怕得到更多。我们什么时候才能铸成承载它们的天平，好让那些难题彻底远离大地？呵，我明白，这是你的课题，只是，如果遇到问题了，记得来找我们。",
-            "voiceTitle": "周年庆典",
+            "voiceText": "시간이란 오리지늄 같은 거다. 우리는 늘 그 부족함을 한탄하면서도, 더 많이 얻는 것을 두려워하지. 대체 언제쯤이면 우리는 그걸 감당할 수 있는 저울을 만들어 내고, 그런 난제들을 이 대지에서 철저히 배제할 수 있을까? 훗, 그게 네 과제라는 건 알고 있어. 다만 문제에 부딪혔을 때는, 우리에게 의지하는 것도 잊지 말아 줘.",
+            "voiceTitle": "애니버서리",
             "voiceIndex": 44,
-            "voiceType": "ONLY_TEXT",
+            "voiceType": "ENUM",
             "unlockType": "DIRECT",
             "unlockParam": [],
-            "lockDescription": "",
+            "lockDescription": null,
+            "placeType": "ANNIVERSARY",
+            "voiceAsset": "char_4230_mcnist/CN_044"
+          }
+        ],
+        "KR": [
+          {
+            "charWordId": "char_4230_mcnist_CN_001",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_001",
+            "voiceText": "괜찮다면, 한번 이 전자동 아카이브 시스템의 프로토타입을 도입해 보지 않을래? 작동 효율도 신뢰성도 내가 보증하지. 아, 그래. 네 책장과 서류고는 전면적인 개조가 필요하지만, 그리 시간이 걸리지는 않을 거야. 음? 역시 지금 이대로가 좋다고? 그런가. 알았어.",
+            "voiceTitle": "어시스턴트 임명",
+            "voiceIndex": 1,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "HOME_PLACE",
+            "voiceAsset": "char_4230_mcnist/CN_001"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_002",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_002",
+            "voiceText": "그건 내 투두리스트야. 그대로 해내는 케이스는 많지 않지만, 적어 둬서 나쁠 건 없잖아. 적어도 이렇게 프로젝트의 작업 공정을 세분화해 두면, 공장용 크레인을 조립할 때 무기에 쓸 베어링을 끼워버리는 실수는 방지할 수 있으니까.",
+            "voiceTitle": "대화 1",
+            "voiceIndex": 2,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "HOME_SHOW",
+            "voiceAsset": "char_4230_mcnist/CN_002"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_003",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_003",
+            "voiceText": "미안, 몇 초만 기다려 줘. 숙취해소제가 슬슬 돌 거다…… 알았어, 다음엔 조심하지…… 그래서, 용건이 뭐야, 박사? 뭐 대충 새 표준 장비의 설정이나 로도스 아일랜드 재건 진척 회의라거나, 아니면 수입 중장비의 무역 교섭 같은 거겠지?",
+            "voiceTitle": "대화 2",
+            "voiceIndex": 3,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "HOME_SHOW",
+            "voiceAsset": "char_4230_mcnist/CN_003"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_004",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_004",
+            "voiceText": "벡터 돌파의 심사 데이터라면 이미 공방에 도착했어. 취약성이 있는 부분을 몇 군데 표시해 뒀는데, 그 수정이 끝나면 극한 환경에서도 전투 보급이나 구조적 원리가 더 안정적으로 기능하게 될 거다. 그러고 보니, 테스트는 즐거웠나, 박사?",
+            "voiceTitle": "대화 3",
+            "voiceIndex": 4,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "HOME_SHOW",
+            "voiceAsset": "char_4230_mcnist/CN_004"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_005",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_005",
+            "voiceText": "작품이 그 창작자 이상의 가치를 지닌다는 건, 너에게는 상상하기 어려울지도 몰라. 하지만 볼보트 코친스키는 딱 그런 가치관으로 사물을 바라보고 있어. '자산 정돈'이 끝나기만 하면, 발명품과 발명가는 완전히 분리되고 말지. 로도스 아일랜드가 그런 논리가 통하는 곳이 아니라 다행이라고 생각해.",
+            "voiceTitle": "1차 정예화 후 대화",
+            "voiceIndex": 5,
+            "voiceType": "ONLY_TEXT",
+            "unlockType": "AWAKE",
+            "unlockParam": [
+              {
+                "valueStr": null,
+                "valueInt": 1
+              },
+              {
+                "valueStr": null,
+                "valueInt": 1
+              }
+            ],
+            "lockDescription": null,
+            "placeType": "HOME_SHOW",
+            "voiceAsset": "char_4230_mcnist/CN_005"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_006",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_006",
+            "voiceText": "화이트스미스가 없었다면, 확실히 난 로도스 아일랜드를 떠나 컬럼비아로 돌아갔을지도 몰라. 너라면 테크놀로지가 뿜어내는, 극한까지 감성이 깎여 나간 그 반짝임을 이해할 수 있겠지. 하지만 화이트스미스가 내게 공방을 남겨 줬기 때문에, 나는 지금도 여기에 있어. 그리고 강철에 떠오르는 한 줄기 한 줄기의 빛으로 화이트스미스를 기리고 있지.",
+            "voiceTitle": "2차 정예화 후 대화",
+            "voiceIndex": 6,
+            "voiceType": "ONLY_TEXT",
+            "unlockType": "AWAKE",
+            "unlockParam": [
+              {
+                "valueStr": null,
+                "valueInt": 2
+              },
+              {
+                "valueStr": null,
+                "valueInt": 1
+              }
+            ],
+            "lockDescription": null,
+            "placeType": "HOME_SHOW",
+            "voiceAsset": "char_4230_mcnist/CN_006"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_007",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_007",
+            "voiceText": "어쩌면 나도 순수하게 기술에 미친 엔지니어라고는 할 수 없을 테지. 투자자를 구워삶기 위해 제대로 차려입기도 하고, 술자리도 나가고, 스피치 수업도 듣고, 사냥도 배우고…… 이걸 올라운더라고 해주는 건가? 그럼, 칭찬으로 받아들일게.",
+            "voiceTitle": "신뢰도 상승 후 대화 1",
+            "voiceIndex": 7,
+            "voiceType": "ONLY_TEXT",
+            "unlockType": "FAVOR",
+            "unlockParam": [
+              {
+                "valueStr": null,
+                "valueInt": 40
+              }
+            ],
+            "lockDescription": null,
+            "placeType": "HOME_SHOW",
+            "voiceAsset": "char_4230_mcnist/CN_007"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_008",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_008",
+            "voiceText": "밴시의 주문은 사실 일종의 전문 용어일 뿐이야. 신비학에 대한 편견을 버릴 수만 있다면 습득은 그렇게 어렵지 않아…… 좋은 스승이 될 만한 밴시와 만날 수만 있다면 말이지. 하하, 로고스는 저래 보여도 의외로 가르치는 데 능숙하거든. 너도 다음에 같이 수강해 볼래?",
+            "voiceTitle": "신뢰도 상승 후 대화 2",
+            "voiceIndex": 8,
+            "voiceType": "ONLY_TEXT",
+            "unlockType": "FAVOR",
+            "unlockParam": [
+              {
+                "valueStr": null,
+                "valueInt": 100
+              }
+            ],
+            "lockDescription": null,
+            "placeType": "HOME_SHOW",
+            "voiceAsset": "char_4230_mcnist/CN_008"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_009",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_009",
+            "voiceText": "로도스 아일랜드에서 쌓아온 오리지늄과 강철은 전부 단 하나의 목표를 위한 거야. 이렇게 소모를 거듭해도 내 손등에 있는 돌의 확산이 언제 멈출지는 모르겠지만, 언젠가 기술의 발전이 답을 제시해 주겠지. 나는 그 답에 내 손으로 주석을 달 수 있다는 걸 진심으로 행운이라고 생각해.",
+            "voiceTitle": "신뢰도 상승 후 대화 3",
+            "voiceIndex": 9,
+            "voiceType": "ONLY_TEXT",
+            "unlockType": "FAVOR",
+            "unlockParam": [
+              {
+                "valueStr": null,
+                "valueInt": 200
+              }
+            ],
+            "lockDescription": null,
+            "placeType": "HOME_SHOW",
+            "voiceAsset": "char_4230_mcnist/CN_009"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_010",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_010",
+            "voiceText": "뭐라도 마시면서 뇌에 기름칠 좀 할까?",
+            "voiceTitle": "방치",
+            "voiceIndex": 10,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "HOME_WAIT",
+            "voiceAsset": "char_4230_mcnist/CN_010"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_011",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_011",
+            "voiceText": "승인 지시 획득…… 대조 완료…… 좋아, 이거면 됐어. 남은 이관 절차는 나중에 내가 일괄 처리하지. 정예 오퍼레이터 메커니스트, 오늘부로 네 지휘하에 들어간다.",
+            "voiceTitle": "오퍼레이터 입사",
+            "voiceIndex": 11,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "GACHA",
+            "voiceAsset": "char_4230_mcnist/CN_011"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_012",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_012",
+            "voiceText": "개선안 구상은 떠올랐어. 나중에 같이 맞춰보도록 하지.",
+            "voiceTitle": "작전기록 학습",
+            "voiceIndex": 12,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "LEVEL_UP",
+            "voiceAsset": "char_4230_mcnist/CN_012"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_013",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_013",
+            "voiceText": "승진 훈장을 만든 건 다름 아닌 나지만, 네 신뢰는 무엇하고도 바꿀 수 없는 거지, 박사.",
+            "voiceTitle": "1차 정예화 (승진)",
+            "voiceIndex": 13,
+            "voiceType": "ONLY_TEXT",
+            "unlockType": "AWAKE",
+            "unlockParam": [
+              {
+                "valueStr": null,
+                "valueInt": 1
+              },
+              {
+                "valueStr": null,
+                "valueInt": 1
+              }
+            ],
+            "lockDescription": null,
+            "placeType": "EVOLVE_ONE",
+            "voiceAsset": "char_4230_mcnist/CN_013"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_014",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_014",
+            "voiceText": "네가 이끌어 간다면, 분명 언젠가, 우리는 오리지늄이 테크놀로지에 채운 족쇄를 부술 수 있겠지.",
+            "voiceTitle": "2차 정예화 (승진)",
+            "voiceIndex": 14,
+            "voiceType": "ONLY_TEXT",
+            "unlockType": "AWAKE",
+            "unlockParam": [
+              {
+                "valueStr": null,
+                "valueInt": 2
+              },
+              {
+                "valueStr": null,
+                "valueInt": 1
+              }
+            ],
+            "lockDescription": null,
+            "placeType": "EVOLVE_TWO",
+            "voiceAsset": "char_4230_mcnist/CN_014"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_017",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_017",
+            "voiceText": "디바이스 기동.",
+            "voiceTitle": "팀 배치",
+            "voiceIndex": 17,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "SQUAD",
+            "voiceAsset": "char_4230_mcnist/CN_017"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_018",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_018",
+            "voiceText": "사령부 접속 완료. 각자 작전 개요를 확인해 줘.",
+            "voiceTitle": "팀장 임명",
+            "voiceIndex": 18,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "SQUAD_FIRST",
+            "voiceAsset": "char_4230_mcnist/CN_018"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_019",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_019",
+            "voiceText": "다시 한번, 디바이스 체크.",
+            "voiceTitle": "작전 출발",
+            "voiceIndex": 19,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_START",
+            "voiceAsset": "char_4230_mcnist/CN_019"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_020",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_020",
+            "voiceText": "행동 개시.",
+            "voiceTitle": "작전 개시",
+            "voiceIndex": 20,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_FACE_ENEMY",
+            "voiceAsset": "char_4230_mcnist/CN_020"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_021",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_021",
+            "voiceText": "스탠바이 완료.",
+            "voiceTitle": "오퍼레이터 선택 1",
+            "voiceIndex": 21,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_SELECT",
+            "voiceAsset": "char_4230_mcnist/CN_021"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_022",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_022",
+            "voiceText": "디바이스 셋업 완료.",
+            "voiceTitle": "오퍼레이터 선택 2",
+            "voiceIndex": 22,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_SELECT",
+            "voiceAsset": "char_4230_mcnist/CN_022"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_023",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_023",
+            "voiceText": "구조적 원리, 배치 스탠바이.",
+            "voiceTitle": "배치 1",
+            "voiceIndex": 23,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_PLACE",
+            "voiceAsset": "char_4230_mcnist/CN_023"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_024",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_024",
+            "voiceText": "세이프티 해제.",
+            "voiceTitle": "배치 2",
+            "voiceIndex": 24,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_PLACE",
+            "voiceAsset": "char_4230_mcnist/CN_024"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_025",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_025",
+            "voiceText": "프로토콜 원, 제압 사격.",
+            "voiceTitle": "작전 중 1",
+            "voiceIndex": 25,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_SKILL_1",
+            "voiceAsset": "char_4230_mcnist/CN_025"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_026",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_026",
+            "voiceText": "프로토콜 투, 방어 포화.",
+            "voiceTitle": "작전 중 2",
+            "voiceIndex": 26,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_SKILL_2",
+            "voiceAsset": "char_4230_mcnist/CN_026"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_027",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_027",
+            "voiceText": "프로토콜 쓰리, 위협 제거.",
+            "voiceTitle": "작전 중 3",
+            "voiceIndex": 27,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_SKILL_3",
+            "voiceAsset": "char_4230_mcnist/CN_027"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_028",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_028",
+            "voiceText": "프로토콜 포, '메카니컬 던'.",
+            "voiceTitle": "작전 중 4",
+            "voiceIndex": 28,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_SKILL_4",
+            "voiceAsset": "char_4230_mcnist/CN_028"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_029",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_029",
+            "voiceText": "이런 이런, 내 베이스 모델을 다시 업그레이드할 필요가 있겠군.",
+            "voiceTitle": "고난이도 작전 종료",
+            "voiceIndex": 29,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "FOUR_STAR",
+            "voiceAsset": "char_4230_mcnist/CN_029"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_030",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_030",
+            "voiceText": "모든 데이터가 대체로 작전 전 평가대로군. 수고했어.",
+            "voiceTitle": "3★ 작전 종료",
+            "voiceIndex": 30,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "THREE_STAR",
+            "voiceAsset": "char_4230_mcnist/CN_030"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_031",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_031",
+            "voiceText": "데이터 변동은 아직 허용 범위 내다.",
+            "voiceTitle": "비 3★ 작전 종료",
+            "voiceIndex": 31,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "TWO_STAR",
+            "voiceAsset": "char_4230_mcnist/CN_031"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_032",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_032",
+            "voiceText": "긴급 상황 대응 플랜으로 전환한다. 여길 벗어나자, 박사.",
+            "voiceTitle": "작전 실패",
+            "voiceIndex": 32,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "LOSE",
+            "voiceAsset": "char_4230_mcnist/CN_032"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_033",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_033",
+            "voiceText": "어디서 일하든 마찬가지야.",
+            "voiceTitle": "시설에 배치",
+            "voiceIndex": 33,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BUILDING_PLACE",
+            "voiceAsset": "char_4230_mcnist/CN_033"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_034",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_034",
+            "voiceText": "방금 헬멧을 겨우 편한 각도로 맞춰 놨는데 말이지……",
+            "voiceTitle": "터치",
+            "voiceIndex": 34,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BUILDING_TOUCHING",
+            "voiceAsset": "char_4230_mcnist/CN_034"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_036",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_036",
+            "voiceText": "단말기 좀 빌려줘. 열람 권한이 없는 데이터가 있어서 말이지.",
+            "voiceTitle": "신뢰도 터치",
+            "voiceIndex": 36,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BUILDING_FAVOR_BUBBLE",
+            "voiceAsset": "char_4230_mcnist/CN_036"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_037",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_037",
+            "voiceText": "명일방주.",
+            "voiceTitle": "타이틀",
+            "voiceIndex": 37,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "LOADING_PANEL",
+            "voiceAsset": "char_4230_mcnist/CN_037"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_038",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_038",
+            "voiceText": "벌써 해가 바뀌었다고?! 하아, 일에 빠져 있으면 주변이 안 보이게 된단 말이지. 가자, 박사. 다들 있는 축하 자리에 합류하자고. 이번엔 알코올은 자제할 생각이야. 맨정신으로 보내는 게 나은 시간도 있지. 그래야 더 선명하게 기억에 남겨둘 수 있으니까.",
+            "voiceTitle": "새해",
+            "voiceIndex": 38,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "NEW_YEAR",
+            "voiceAsset": "char_4230_mcnist/CN_038"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_042",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_042",
+            "voiceText": "건강해 보이는군, 박사.",
+            "voiceTitle": "인사",
+            "voiceIndex": 42,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "GREETING",
+            "voiceAsset": "char_4230_mcnist/CN_042"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_043",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_043",
+            "voiceText": "전부터 궁금했는데, 네가 태어났을 때 쓰이던 역법은 우리가 쓰는 것과 같은 건가? 만약 같다면, 그건 우연의 일치인가 아니면 어떤 계승에 의한 건가? 아니, 그냥 호기심이야. 답이 없다는 건 알고 있어. 자, 건배하지. 생일 축하해.",
+            "voiceTitle": "생일",
+            "voiceIndex": 43,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BIRTHDAY",
+            "voiceAsset": "char_4230_mcnist/CN_043"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_044",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_044",
+            "voiceText": "시간이란 오리지늄 같은 거다. 우리는 늘 그 부족함을 한탄하면서도, 더 많이 얻는 것을 두려워하지. 대체 언제쯤이면 우리는 그걸 감당할 수 있는 저울을 만들어 내고, 그런 난제들을 이 대지에서 철저히 배제할 수 있을까? 훗, 그게 네 과제라는 건 알고 있어. 다만 문제에 부딪혔을 때는, 우리에게 의지하는 것도 잊지 말아 줘.",
+            "voiceTitle": "애니버서리",
+            "voiceIndex": 44,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "ANNIVERSARY",
+            "voiceAsset": "char_4230_mcnist/CN_044"
+          }
+        ],
+        "EN": [
+          {
+            "charWordId": "char_4230_mcnist_CN_001",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_001",
+            "voiceText": "괜찮다면, 한번 이 전자동 아카이브 시스템의 프로토타입을 도입해 보지 않을래? 작동 효율도 신뢰성도 내가 보증하지. 아, 그래. 네 책장과 서류고는 전면적인 개조가 필요하지만, 그리 시간이 걸리지는 않을 거야. 음? 역시 지금 이대로가 좋다고? 그런가. 알았어.",
+            "voiceTitle": "어시스턴트 임명",
+            "voiceIndex": 1,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "HOME_PLACE",
+            "voiceAsset": "char_4230_mcnist/CN_001"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_002",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_002",
+            "voiceText": "그건 내 투두리스트야. 그대로 해내는 케이스는 많지 않지만, 적어 둬서 나쁠 건 없잖아. 적어도 이렇게 프로젝트의 작업 공정을 세분화해 두면, 공장용 크레인을 조립할 때 무기에 쓸 베어링을 끼워버리는 실수는 방지할 수 있으니까.",
+            "voiceTitle": "대화 1",
+            "voiceIndex": 2,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "HOME_SHOW",
+            "voiceAsset": "char_4230_mcnist/CN_002"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_003",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_003",
+            "voiceText": "미안, 몇 초만 기다려 줘. 숙취해소제가 슬슬 돌 거다…… 알았어, 다음엔 조심하지…… 그래서, 용건이 뭐야, 박사? 뭐 대충 새 표준 장비의 설정이나 로도스 아일랜드 재건 진척 회의라거나, 아니면 수입 중장비의 무역 교섭 같은 거겠지?",
+            "voiceTitle": "대화 2",
+            "voiceIndex": 3,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "HOME_SHOW",
+            "voiceAsset": "char_4230_mcnist/CN_003"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_004",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_004",
+            "voiceText": "벡터 돌파의 심사 데이터라면 이미 공방에 도착했어. 취약성이 있는 부분을 몇 군데 표시해 뒀는데, 그 수정이 끝나면 극한 환경에서도 전투 보급이나 구조적 원리가 더 안정적으로 기능하게 될 거다. 그러고 보니, 테스트는 즐거웠나, 박사?",
+            "voiceTitle": "대화 3",
+            "voiceIndex": 4,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "HOME_SHOW",
+            "voiceAsset": "char_4230_mcnist/CN_004"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_005",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_005",
+            "voiceText": "작품이 그 창작자 이상의 가치를 지닌다는 건, 너에게는 상상하기 어려울지도 몰라. 하지만 볼보트 코친스키는 딱 그런 가치관으로 사물을 바라보고 있어. '자산 정돈'이 끝나기만 하면, 발명품과 발명가는 완전히 분리되고 말지. 로도스 아일랜드가 그런 논리가 통하는 곳이 아니라 다행이라고 생각해.",
+            "voiceTitle": "1차 정예화 후 대화",
+            "voiceIndex": 5,
+            "voiceType": "ONLY_TEXT",
+            "unlockType": "AWAKE",
+            "unlockParam": [
+              {
+                "valueStr": null,
+                "valueInt": 1
+              },
+              {
+                "valueStr": null,
+                "valueInt": 1
+              }
+            ],
+            "lockDescription": null,
+            "placeType": "HOME_SHOW",
+            "voiceAsset": "char_4230_mcnist/CN_005"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_006",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_006",
+            "voiceText": "화이트스미스가 없었다면, 확실히 난 로도스 아일랜드를 떠나 컬럼비아로 돌아갔을지도 몰라. 너라면 테크놀로지가 뿜어내는, 극한까지 감성이 깎여 나간 그 반짝임을 이해할 수 있겠지. 하지만 화이트스미스가 내게 공방을 남겨 줬기 때문에, 나는 지금도 여기에 있어. 그리고 강철에 떠오르는 한 줄기 한 줄기의 빛으로 화이트스미스를 기리고 있지.",
+            "voiceTitle": "2차 정예화 후 대화",
+            "voiceIndex": 6,
+            "voiceType": "ONLY_TEXT",
+            "unlockType": "AWAKE",
+            "unlockParam": [
+              {
+                "valueStr": null,
+                "valueInt": 2
+              },
+              {
+                "valueStr": null,
+                "valueInt": 1
+              }
+            ],
+            "lockDescription": null,
+            "placeType": "HOME_SHOW",
+            "voiceAsset": "char_4230_mcnist/CN_006"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_007",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_007",
+            "voiceText": "어쩌면 나도 순수하게 기술에 미친 엔지니어라고는 할 수 없을 테지. 투자자를 구워삶기 위해 제대로 차려입기도 하고, 술자리도 나가고, 스피치 수업도 듣고, 사냥도 배우고…… 이걸 올라운더라고 해주는 건가? 그럼, 칭찬으로 받아들일게.",
+            "voiceTitle": "신뢰도 상승 후 대화 1",
+            "voiceIndex": 7,
+            "voiceType": "ONLY_TEXT",
+            "unlockType": "FAVOR",
+            "unlockParam": [
+              {
+                "valueStr": null,
+                "valueInt": 40
+              }
+            ],
+            "lockDescription": null,
+            "placeType": "HOME_SHOW",
+            "voiceAsset": "char_4230_mcnist/CN_007"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_008",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_008",
+            "voiceText": "밴시의 주문은 사실 일종의 전문 용어일 뿐이야. 신비학에 대한 편견을 버릴 수만 있다면 습득은 그렇게 어렵지 않아…… 좋은 스승이 될 만한 밴시와 만날 수만 있다면 말이지. 하하, 로고스는 저래 보여도 의외로 가르치는 데 능숙하거든. 너도 다음에 같이 수강해 볼래?",
+            "voiceTitle": "신뢰도 상승 후 대화 2",
+            "voiceIndex": 8,
+            "voiceType": "ONLY_TEXT",
+            "unlockType": "FAVOR",
+            "unlockParam": [
+              {
+                "valueStr": null,
+                "valueInt": 100
+              }
+            ],
+            "lockDescription": null,
+            "placeType": "HOME_SHOW",
+            "voiceAsset": "char_4230_mcnist/CN_008"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_009",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_009",
+            "voiceText": "로도스 아일랜드에서 쌓아온 오리지늄과 강철은 전부 단 하나의 목표를 위한 거야. 이렇게 소모를 거듭해도 내 손등에 있는 돌의 확산이 언제 멈출지는 모르겠지만, 언젠가 기술의 발전이 답을 제시해 주겠지. 나는 그 답에 내 손으로 주석을 달 수 있다는 걸 진심으로 행운이라고 생각해.",
+            "voiceTitle": "신뢰도 상승 후 대화 3",
+            "voiceIndex": 9,
+            "voiceType": "ONLY_TEXT",
+            "unlockType": "FAVOR",
+            "unlockParam": [
+              {
+                "valueStr": null,
+                "valueInt": 200
+              }
+            ],
+            "lockDescription": null,
+            "placeType": "HOME_SHOW",
+            "voiceAsset": "char_4230_mcnist/CN_009"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_010",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_010",
+            "voiceText": "뭐라도 마시면서 뇌에 기름칠 좀 할까?",
+            "voiceTitle": "방치",
+            "voiceIndex": 10,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "HOME_WAIT",
+            "voiceAsset": "char_4230_mcnist/CN_010"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_011",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_011",
+            "voiceText": "승인 지시 획득…… 대조 완료…… 좋아, 이거면 됐어. 남은 이관 절차는 나중에 내가 일괄 처리하지. 정예 오퍼레이터 메커니스트, 오늘부로 네 지휘하에 들어간다.",
+            "voiceTitle": "오퍼레이터 입사",
+            "voiceIndex": 11,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "GACHA",
+            "voiceAsset": "char_4230_mcnist/CN_011"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_012",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_012",
+            "voiceText": "개선안 구상은 떠올랐어. 나중에 같이 맞춰보도록 하지.",
+            "voiceTitle": "작전기록 학습",
+            "voiceIndex": 12,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "LEVEL_UP",
+            "voiceAsset": "char_4230_mcnist/CN_012"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_013",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_013",
+            "voiceText": "승진 훈장을 만든 건 다름 아닌 나지만, 네 신뢰는 무엇하고도 바꿀 수 없는 거지, 박사.",
+            "voiceTitle": "1차 정예화 (승진)",
+            "voiceIndex": 13,
+            "voiceType": "ONLY_TEXT",
+            "unlockType": "AWAKE",
+            "unlockParam": [
+              {
+                "valueStr": null,
+                "valueInt": 1
+              },
+              {
+                "valueStr": null,
+                "valueInt": 1
+              }
+            ],
+            "lockDescription": null,
+            "placeType": "EVOLVE_ONE",
+            "voiceAsset": "char_4230_mcnist/CN_013"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_014",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_014",
+            "voiceText": "네가 이끌어 간다면, 분명 언젠가, 우리는 오리지늄이 테크놀로지에 채운 족쇄를 부술 수 있겠지.",
+            "voiceTitle": "2차 정예화 (승진)",
+            "voiceIndex": 14,
+            "voiceType": "ONLY_TEXT",
+            "unlockType": "AWAKE",
+            "unlockParam": [
+              {
+                "valueStr": null,
+                "valueInt": 2
+              },
+              {
+                "valueStr": null,
+                "valueInt": 1
+              }
+            ],
+            "lockDescription": null,
+            "placeType": "EVOLVE_TWO",
+            "voiceAsset": "char_4230_mcnist/CN_014"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_017",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_017",
+            "voiceText": "디바이스 기동.",
+            "voiceTitle": "팀 배치",
+            "voiceIndex": 17,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "SQUAD",
+            "voiceAsset": "char_4230_mcnist/CN_017"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_018",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_018",
+            "voiceText": "사령부 접속 완료. 각자 작전 개요를 확인해 줘.",
+            "voiceTitle": "팀장 임명",
+            "voiceIndex": 18,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "SQUAD_FIRST",
+            "voiceAsset": "char_4230_mcnist/CN_018"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_019",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_019",
+            "voiceText": "다시 한번, 디바이스 체크.",
+            "voiceTitle": "작전 출발",
+            "voiceIndex": 19,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_START",
+            "voiceAsset": "char_4230_mcnist/CN_019"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_020",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_020",
+            "voiceText": "행동 개시.",
+            "voiceTitle": "작전 개시",
+            "voiceIndex": 20,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_FACE_ENEMY",
+            "voiceAsset": "char_4230_mcnist/CN_020"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_021",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_021",
+            "voiceText": "스탠바이 완료.",
+            "voiceTitle": "오퍼레이터 선택 1",
+            "voiceIndex": 21,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_SELECT",
+            "voiceAsset": "char_4230_mcnist/CN_021"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_022",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_022",
+            "voiceText": "디바이스 셋업 완료.",
+            "voiceTitle": "오퍼레이터 선택 2",
+            "voiceIndex": 22,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_SELECT",
+            "voiceAsset": "char_4230_mcnist/CN_022"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_023",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_023",
+            "voiceText": "구조적 원리, 배치 스탠바이.",
+            "voiceTitle": "배치 1",
+            "voiceIndex": 23,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_PLACE",
+            "voiceAsset": "char_4230_mcnist/CN_023"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_024",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_024",
+            "voiceText": "세이프티 해제.",
+            "voiceTitle": "배치 2",
+            "voiceIndex": 24,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_PLACE",
+            "voiceAsset": "char_4230_mcnist/CN_024"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_025",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_025",
+            "voiceText": "프로토콜 원, 제압 사격.",
+            "voiceTitle": "작전 중 1",
+            "voiceIndex": 25,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_SKILL_1",
+            "voiceAsset": "char_4230_mcnist/CN_025"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_026",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_026",
+            "voiceText": "프로토콜 투, 방어 포화.",
+            "voiceTitle": "작전 중 2",
+            "voiceIndex": 26,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_SKILL_2",
+            "voiceAsset": "char_4230_mcnist/CN_026"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_027",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_027",
+            "voiceText": "프로토콜 쓰리, 위협 제거.",
+            "voiceTitle": "작전 중 3",
+            "voiceIndex": 27,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_SKILL_3",
+            "voiceAsset": "char_4230_mcnist/CN_027"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_028",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_028",
+            "voiceText": "프로토콜 포, '메카니컬 던'.",
+            "voiceTitle": "작전 중 4",
+            "voiceIndex": 28,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BATTLE_SKILL_4",
+            "voiceAsset": "char_4230_mcnist/CN_028"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_029",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_029",
+            "voiceText": "이런 이런, 내 베이스 모델을 다시 업그레이드할 필요가 있겠군.",
+            "voiceTitle": "고난이도 작전 종료",
+            "voiceIndex": 29,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "FOUR_STAR",
+            "voiceAsset": "char_4230_mcnist/CN_029"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_030",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_030",
+            "voiceText": "모든 데이터가 대체로 작전 전 평가대로군. 수고했어.",
+            "voiceTitle": "3★ 작전 종료",
+            "voiceIndex": 30,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "THREE_STAR",
+            "voiceAsset": "char_4230_mcnist/CN_030"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_031",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_031",
+            "voiceText": "데이터 변동은 아직 허용 범위 내다.",
+            "voiceTitle": "비 3★ 작전 종료",
+            "voiceIndex": 31,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "TWO_STAR",
+            "voiceAsset": "char_4230_mcnist/CN_031"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_032",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_032",
+            "voiceText": "긴급 상황 대응 플랜으로 전환한다. 여길 벗어나자, 박사.",
+            "voiceTitle": "작전 실패",
+            "voiceIndex": 32,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "LOSE",
+            "voiceAsset": "char_4230_mcnist/CN_032"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_033",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_033",
+            "voiceText": "어디서 일하든 마찬가지야.",
+            "voiceTitle": "시설에 배치",
+            "voiceIndex": 33,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BUILDING_PLACE",
+            "voiceAsset": "char_4230_mcnist/CN_033"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_034",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_034",
+            "voiceText": "방금 헬멧을 겨우 편한 각도로 맞춰 놨는데 말이지……",
+            "voiceTitle": "터치",
+            "voiceIndex": 34,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BUILDING_TOUCHING",
+            "voiceAsset": "char_4230_mcnist/CN_034"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_036",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_036",
+            "voiceText": "단말기 좀 빌려줘. 열람 권한이 없는 데이터가 있어서 말이지.",
+            "voiceTitle": "신뢰도 터치",
+            "voiceIndex": 36,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BUILDING_FAVOR_BUBBLE",
+            "voiceAsset": "char_4230_mcnist/CN_036"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_037",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_037",
+            "voiceText": "명일방주.",
+            "voiceTitle": "타이틀",
+            "voiceIndex": 37,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "LOADING_PANEL",
+            "voiceAsset": "char_4230_mcnist/CN_037"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_038",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_038",
+            "voiceText": "벌써 해가 바뀌었다고?! 하아, 일에 빠져 있으면 주변이 안 보이게 된단 말이지. 가자, 박사. 다들 있는 축하 자리에 합류하자고. 이번엔 알코올은 자제할 생각이야. 맨정신으로 보내는 게 나은 시간도 있지. 그래야 더 선명하게 기억에 남겨둘 수 있으니까.",
+            "voiceTitle": "새해",
+            "voiceIndex": 38,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "NEW_YEAR",
+            "voiceAsset": "char_4230_mcnist/CN_038"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_042",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_042",
+            "voiceText": "건강해 보이는군, 박사.",
+            "voiceTitle": "인사",
+            "voiceIndex": 42,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "GREETING",
+            "voiceAsset": "char_4230_mcnist/CN_042"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_043",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_043",
+            "voiceText": "전부터 궁금했는데, 네가 태어났을 때 쓰이던 역법은 우리가 쓰는 것과 같은 건가? 만약 같다면, 그건 우연의 일치인가 아니면 어떤 계승에 의한 건가? 아니, 그냥 호기심이야. 답이 없다는 건 알고 있어. 자, 건배하지. 생일 축하해.",
+            "voiceTitle": "생일",
+            "voiceIndex": 43,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
+            "placeType": "BIRTHDAY",
+            "voiceAsset": "char_4230_mcnist/CN_043"
+          },
+          {
+            "charWordId": "char_4230_mcnist_CN_044",
+            "wordKey": "char_4230_mcnist",
+            "charId": "char_4230_mcnist",
+            "voiceId": "CN_044",
+            "voiceText": "시간이란 오리지늄 같은 거다. 우리는 늘 그 부족함을 한탄하면서도, 더 많이 얻는 것을 두려워하지. 대체 언제쯤이면 우리는 그걸 감당할 수 있는 저울을 만들어 내고, 그런 난제들을 이 대지에서 철저히 배제할 수 있을까? 훗, 그게 네 과제라는 건 알고 있어. 다만 문제에 부딪혔을 때는, 우리에게 의지하는 것도 잊지 말아 줘.",
+            "voiceTitle": "애니버서리",
+            "voiceIndex": 44,
+            "voiceType": "ENUM",
+            "unlockType": "DIRECT",
+            "unlockParam": [],
+            "lockDescription": null,
             "placeType": "ANNIVERSARY",
             "voiceAsset": "char_4230_mcnist/CN_044"
           }
@@ -47090,74 +48358,74 @@
       }
     },
     "handbook": {
-      "profile": "机械师，罗德岛精英干员，主导罗德岛的武器装备、工程设施及实验器材的研发、制造及维护工作，为罗德岛各部门干员提供必要的硬件支持。",
+      "profile": "    메커니스트, 로도스 아일랜드의 정예 오퍼레이터로, 로도스 아일랜드의 무기 장비, 엔지니어링 시설 및 실험 장비의 연구 개발, 제조 및 유지보수 작업을 주도하며, 로도스 아일랜드 각 부서의 오퍼레이터들에게 필요한 하드웨어 지원을 제공한다.",
       "basicInfo": [
         {
-          "title": "代号",
-          "value": "机械师"
+          "title": "코드네임",
+          "value": "메커니스트"
         },
         {
-          "title": "性别",
-          "value": "男"
+          "title": "성별",
+          "value": "남"
         },
         {
-          "title": "战斗经验",
-          "value": "六年"
+          "title": "전투 경험",
+          "value": "6년"
         },
         {
-          "title": "出身地",
-          "value": "哥伦比亚"
+          "title": "출신지",
+          "value": "컬럼비아"
         },
         {
-          "title": "生日",
-          "value": "7月16日"
+          "title": "생일",
+          "value": "7월 16일"
         },
         {
-          "title": "种族",
-          "value": "埃拉菲亚"
+          "title": "종족",
+          "value": "엘라피아"
         },
         {
-          "title": "身高",
+          "title": "신장",
           "value": "180cm"
         },
         {
-          "title": "矿石病感染情况",
-          "value": "参照医学检测报告，确认为感染者。"
+          "title": "광석병 감염 상황",
+          "value": "의학 테스트 보고서 참고 결과 감염자로 확인."
         }
       ],
       "physicalExam": [
         {
-          "title": "物理强度",
-          "value": "标准"
+          "title": "물리적 강도",
+          "value": "표준"
         },
         {
-          "title": "战场机动",
-          "value": "标准"
+          "title": "전장 기동력",
+          "value": "표준"
         },
         {
-          "title": "生理耐受",
-          "value": "优良"
+          "title": "생체 인내도",
+          "value": "우수"
         },
         {
-          "title": "战术规划",
-          "value": "优良"
+          "title": "전술 계획력",
+          "value": "우수"
         },
         {
-          "title": "战斗技巧",
-          "value": "优良"
+          "title": "전투 기술력",
+          "value": "우수"
         },
         {
-          "title": "源石技艺适应性",
-          "value": "标准"
+          "title": "오리지늄 아츠 적응성",
+          "value": "표준"
         }
       ],
-      "clinicalAnalysis": "造影检测结果显示，该干员体内脏器轮廓模糊，可见异常阴影，循环系统内源石颗粒检测异常，有矿石病感染迹象，现阶段可确认为矿石病感染者。\n\n【体细胞与源石融合率】5%\n干员机械师体表有少量源石结晶分布。\n\n【血液源石结晶密度】0.17u/L\n干员机械师严格遵守最标准的防护流程，甚至在非工作场合也极少脱下工作服。\n\n“现在你知道机械工程是多危险的爱好了。”\n——机械师",
-      "promotionRecord": "是的，这就是结构性原理，机械师最骄傲的作品。\n它远不像看起来那么可爱。我们很少用“领地意识极强”描述一台机器，但用在结构性原理身上确实再合适不过。工程部的载具停放库原本没有车位归属之分，不论是风笛的小型拖拉机、地灵的偏三轮摩托，还是那几个自律作业平台，都是想停哪就停哪——直到结构性原理问世。谁也不知道它是怎样选中了那个车位，但只要有人靠近它的车位，它就会梗起脖子，摆出攻击姿态驱赶来者。\n机械师在清醒时拒绝承认结构性原理作为机械有任何性格可言，但所有人都知道它为什么是这个性格。就像他总是意识不到自己的诗作都在描绘自己，他也不会意识到结构性原理与他有多么相像。\n是的，机械师就是个“领地意识极强”的人。最初，他的“领地”里只有不可撼动的物理法则，和他所有那些绝不许别人染指的骄傲作品。但如今，他已经说不清他的“领地”里都有些什么了，那里面多了些他在意的人，多了些他认可的道理，或许也多了些他想做到的事。\n既然当初他能为了保护自己的作品不顾后果地违抗联邦政府的处罚令，那现在，为了他在意的人和事，他想必也不会退让半步。\n\n“就像他给结构性原理设置了二十道防御程序？”\n“就像结构性原理梗着脖子守护自己的车位。”",
+      "clinicalAnalysis": "    방사선 검사 결과 본 오퍼레이터는 내장 기관의 윤곽이 흐릿하며, 비정상적인 음영이 존재하는 것으로 확인. 순환계통 내 오리지늄 입자 검사 결과 이상 확인, 광석병 감염 증세 발견. 현 단계로서는 광석병 감염자로 확인.\n\n[체세포와 오리지늄 융합률] 5%\n오퍼레이터 메커니스트의 체표면에는 소량의 오리지늄 결정이 분포되어 있음.\n\n[혈중 오리지늄 결정 밀도] 0.17u/L\n오퍼레이터 메커니스트는 가장 표준적인 방호 절차를 엄격히 준수하고 있으며, 심지어 업무 외의 장소에서도 작업복을 벗는 일이 거의 없음.\n\n    “이제 기계공학이 얼마나 위험한 취미인지 알겠지.”\n——메커니스트",
+      "promotionRecord": "    그렇다, 이것이 바로 구조적 원리, 메커니스트가 가장 자랑스러워하는 작품이다.\n    이 녀석은 겉보기처럼 그리 귀여운 물건이 아니다. 우리는 기계를 묘사할 때 '영역 소유욕이 극도로 강하다'라는 표현을 거의 사용하지 않지만, 구조적 원리에게는 이보다 더 적절한 표현이 없다. 엔지니어링부의 차량 보관소에는 원래 지정된 주차 구역이 따로 없었다. 백파이프의 소형 트랙터든, 어스스피릿의 사이드카 오토바이든, 혹은 몇몇 자율 작업 플랫폼이든, 다들 발길 닿는 대로 편하게 세워두곤 했다. 구조적 원리가 세상에 나타나기 전까지는 말이다. 녀석이 대체 무슨 기준으로 그 주차 공간을 점찍었는지는 아무도 모르지만, 누군가 자신의 주차 공간에 접근하기만 하면 목을 꼿꼿이 세우고 공격 태세를 취하며, 다가오는 사람을 가차 없이 쫓아낸다.\n    메커니스트는 맨정신일 때면 구조적 원리라는 기계에 모종의 성격이 존재한다는 사실을 결코 인정하려 하지 않지만, 그것이 왜 이런 성격을 띠게 되었는지는 우리 모두가 알고 있다. 자신이 읊는 시가 사실은 본인을 묘사하고 있다는 사실을 자각하지 못하듯, 그저 구조적 원리가 자신과 얼마나 쏙 빼닮았는지 깨닫지 못하고 있을 뿐이다.\n    그렇다, 메커니스트는 바로 '영역 소유욕이 극도로 강한' 사람이다. 애당초 그의 '영역' 안에 있던 것이라곤 흔들리지 않는 물리 법칙과 그 누구의 손길도 허락하지 않는 그의 자랑스러운 작품들뿐이었다. 하지만, 지금은 자신의 '영역' 안에 대체 무엇이 들어차 있는지 본인조차 다 설명하지 못할 것이다. 그 영역 안에는 메커니스트 본인이 아끼고 신경 쓰는 사람들이 늘어났고, 그가 진심으로 수긍하는 이치가 늘어났으며, 어쩌면 그가 이루고자 하는 목표들까지 늘어났을 테니까.\n    메커니스트는 과거에 자신의 작품을 지키고자 연방정부의 처벌 명령에도 굴하지 않고 맹렬히 저항했다. 그렇기에 지금 그가 소중히 여기는 사람들과 신념을 위해서라면, 그는 단 한 발짝도 물러서지 않을 것이다.\n\n    “마치 메커니스트가 구조적 원리에게 방어 프로그램을 20개나 설정해 둔 것처럼?”\n    “마치 구조적 원리가 목을 꼿꼿이 세우고 자신의 주차 공간을 꿋꿋이 지켜내는 것처럼.”",
       "archives": [
-        "机械师几乎从来不会脱下他的工作服。\n当然，不是说有谁真的想看他杂草一般的头发，或因缺乏睡眠而时大时小的眼睛，但当他穿着工作服坐上饭桌时，我们多多少少还是会感到疑惑。\n“为了方便随时投入工作”是我们最初的猜想。不难想象，一个刚刚萌生出绝妙灵感的人，如果发现自己不得不在实验室门口完成一整套繁琐的工作服穿戴流程，会有多么绝望。\n但以机械师的技术，打造一套能帮他快速穿脱工作服的装置，并不是难事——至少没难到会让人甘愿忍受一直穿着工作服带来的种种不便。\n后来我们才知道，他根本没有在“忍受”任何不便。\n行动不便？鞋底的暗轮和喷气罐不这么认为。\n穿着太热？内置的空调、风扇和降温贴会解决问题。\n需要挠痒怎么办？工作服里前后各有一只小机械手，沿导轨上下移动，能挠到除脚底外的每一寸皮肤。\n需要露脸又怎么办？所有人都该欣赏欣赏他时隔多年重回哥伦比亚，任务又恰好需要他出入沃尔沃特科钦斯基的总部时，他缝进工作服里的那些能够滚动显示哥伦比亚粗口的显示屏。\n这一层工作服，把许多问题都转化成了机械师最擅长解决的情况——可以用机械手段解决的情况。\n如果你因此而夸奖他，他会礼貌地表示他只是在按自己的方式做事罢了。你不会看见他的表情，但你能听到工作服里的小机械手替他挠头的声音。",
-        "机械师最早出现在我们的聚会上时，他还不是精英干员。\n那不算是我们最好过的时候，哪怕在开聚会也没几个人开心得起来，从Misery脸上就看得出——他会为此感到抱歉，但每次对事情感到悲观的时候，他还是会露出那种……好像所有人都命不久矣的眼神。Raidian有时会让“小树”和“小轴”牵起手，合着拍子在桌上旋转两圈，但她原来是会自己上场跳舞的。Logos偶尔还是会尝试用他那些怪异的咒言逗乐大伙儿，但他也在很小心地避免搞出太不合时宜的恶作剧。\n剩下的，就只有收音机在响。\n就在那种时候，机械师若无其事地提着工具箱从我们中间穿过去，开始折腾墙上那个温度表似的装置。那也是他从哥伦比亚带来的玩意之一，但似乎一直在出故障，每次我们来这聚会，都能看见他来修。\n他开始敲敲打打，收音机里的歌词就听不清了，反倒叫人能注意到很多别的动静，像是罗德岛在我们身下碾过砂石的声音。\n“你们之中到底是谁在一会儿产热一会儿制冷？”他突然转头来问。\nLogos不好意思地看了看手上那壶一半结了冰，一半还在燃烧的酒。\n“热力学在上。”他嘟哝着甩过来一卷隔热布。\n“日子还没到头呢，”我看着他，忽然没来由地冒出了这么一句，“至少那家伙还在修他的东西。”\n大家都笑了。\n——Ace\n\n机械师加入后，我们才逐渐开始有了组织各式游戏和比赛的习惯。\n他是个比许多雷姆必拓人都更出色的击球选手，也比许多莱塔尼亚人更擅长模仿歌舞杂耍的桥段。他认得每个品牌的香烟卡和它们对应的下注规则，也精通那些科幻杂志上刊登的解谜游戏。他过去是如何通过这些方式取悦投资人的，我们不得而知；但他熟练地用这些东西取悦自己的模样，我们有目共睹。更多时候，他不介意自创一套荒诞的规则——回形针击剑擂台赛或是土豆不糊锅烹炒大赛——然后把所有人拖进他的混沌赌局。\n取决于聚会的时机，我们会哭、会笑、会吵闹、会沉默，但机械师永远在做同样的事。如果我们没心情同他一起玩，他便同结构性原理一起；若是需要三人，就再加上他身后的机械臂。\n待到赌局结束，酒精也在他的身体里充分地晕开，他便会开始作诗——如同把物理学专著扔进坩埚搅拌一般地作诗。他最近的诗作如是结尾：\n“谁在时间的流变中连续对称，谁生命中的守恒量就是生命本身。”\n他常常不请自来地翻译我的话，我也该偶尔翻译一次他的诗。如同平生的规则都是由播种的时机、缝纫的方法和宰杀瘤兽的手艺划定的农人，不会因这片大地上的任何剧变而去怀疑自己的人生，一个生活的规则永远不会被打破的人，他生命的意义也永远不会丧失。\n我或许该再补充一个笑话：机械师从来意识不到自己就是这样的人。\n这确实令我们所有人感到安心。偶尔，我们都会没来由地冒出这么一句——\n“日子还没到头呢，至少机械师还在念他的诗。”\n——逻各斯",
-        "这是我在专利局工作的第五个年头了。\n女儿又在学校说长大了想做我这份工作，她的老师来告诉我，我也只好尽可能真诚地夸上两句。毕竟下次，我还要拜托老师给全班学生发放我们的调查问卷。\n每天的工作在一个不到十平米的胶囊式实验舱里展开。技术部门把筛选出的专利送到我们手里，由我们“像刚拿到新玩具的小孩子一样”，把这些技术用在我们能想到的一切场合。拿到的是老年代步车的防颠簸轴承，为什么不试试用来做棉花糖机的转轴呢？\n调查问卷就是这样派上用场的。从理工学院带来的知识都放在一边，我们得先来了解一下这个国家可能存在的一切需求。天，我甚至知道小学生攀比文具的“阶级划分”。\n上面说，我们是在把一项也许永远没人买单的专利，变成十项、二十项一定能投产、获利的“应用专利”。当然，这些“应用专利”的所有权，和原始专利的发明者无关，和我们也无关——它们属于哥伦比亚。\n——哥伦比亚思想产权与专利局的一位研究员\n\n决议通过，权力像决堤般涌入专利局。让管理局去对付物件吧，专利局收缴的是想法。\n一位专利局缉查员的标准装备是两支圆珠笔、一打专利申请表，以及一个便携破门器。凭这些，他就可以精准地找出所有未经专利局认证的技术设计。私自投产？违法。出售图纸？违法。只是自己用？存在潜在的违法风险。\n一切真正有价值的设计都必须成为专利，那之后，专利应用部的研究员们才好在它们的基础上，成倍地变出新的应用方式。至于发明者是不是真的需要对专利的“保护”，无关紧要。\n可以想见这项决议在刚通过时引发了多少不满。专利局迫切地需要办一个足够有震慑力的案子，来强调他们的权威。\n沃尔沃特科钦斯基送来了一个合适的受害者，一个太执着于维护自己的作品，以至于和他们闹翻了脸的埃拉菲亚工程师。他的工作室被翻了个底朝天，除了交付给公司的设计，其他的一切——他试图私自投产获利的那些、他送给母校用作教具的那些，还有他给自己用的那些——将被悉数收缴，他也被处以高额罚金。\n当然，专利局最终没能收缴到什么，那个埃拉菲亚带着他的图纸逃到了一个境外医疗企业。但也得益于此，专利局才能大肆传扬他身份可疑、动机不纯，借此坐实了收缴工作的正义性。\n\n【一封离舰申请书】\n等到自适应温控系统也在这艘船上正式投入使用，我就回哥伦比亚。\n感谢贵司，我带来的所有技术都得到了合理的运用，这意味着我来此的目的已经完满达成了。\n我清楚回哥伦比亚对我来说是件危险事，但我的直觉在驱使我关注事情的另一方面。\n很多人把国家比作机器，要么是为了声明政治主张，要么是为了抛出政治批判。但这次之后，我确实能清晰地感受到——\n哥伦比亚是一台机器。\n我依然不会对它有半分认可，但它的运作逻辑……有着那种独属于机械的纯粹理性和效率。我是不是其中的受害者，都不影响这一点。我不喜欢阴谋论，但如果现在有人说这个国家的运作在根基上确实是由一台机器推动的，我不会感到奇怪。\n我很好奇。\n\n这封申请书被压在机械师的工作台下，从未被递交给人事部。",
-        "【非客观履历节选，p.04】\n机械师确实想过要离开罗德岛回哥伦比亚。那时候，他还不认识Whitesmith。\nWhitesmith主动找上了他。当时机械师的第一句话，是问她为什么不把轮椅换成自动的，她明明有能力打造一辆。\n天才之间的默契吧，我猜。他不需要认识她就看得出她血管里都是熔铁，她也不需要见过他就能想到他脑子里都是齿轮。Whitesmith清楚自己的身体状况，也明白罗德岛的工坊需要一个继任者，而机械师来得正是时候。\n她没有料到，机械师极其不擅长这份工作。最初接手精英干员的装备维护和制造工作时，他的作品没有一件能正常使用。他精心打磨三天的复合弓，在Stormeye手里三分钟就四分五裂，崩飞的弓弦险些切断了Stormeye的半只角。\n第二天，机械师的工作间门口多了一个塑料筐，里面放着一瓶威士忌。之后的一阵子，机械师再没离开过工作间，而门口的筐子里每天都会多出一瓶酒。机械师在工作时间从不喝酒，他说，这些是留到他把问题解决之后再喝的。到时候，他要一口气把这些天里想喝但没机会喝的酒都补上。\n不难理解他为什么如此执着。哪怕他一直戴着头盔大家也都看得出，他二十多年来深信不疑的真理碎在了罗德岛。他不能明白自己那些仿佛物理法则化身的完美设计，为什么在精英干员们手里显得如此拙劣。他以每天五稿的速度迭代自己的设计，当然，结果依然没能如他所愿。\n不论是接手别人的工程，还是以人为基准去调整机械，对于那时的他都还太陌生。他还不明白，那些不甚循规蹈矩的精英干员，需要的其实都只是一点古怪的“瑕疵”。\n\n【非客观履历节选，p.11】\n那时候Whitesmith的状况已经很差了，工坊已经是由机械师在全权打理。但某天，她忽然说想再锻造点什么。\n她久违地点起了锻炉，原本只是想替谁修修武器，但机械师告诉她，所有武器修理需求都已经处理完了。最后这一次，他希望Whitesmith的锻炉只为她自己而燃。\n她要用的所有设备，机械师都改造到了一个恰到好处的程度，每个步骤都还需要手动操作，但每项操作都只需要很小幅度的动作就能完成。哪怕是那时候连活动手臂都很费力的Whitesmith，也能操作得了。\n一枚小小的挂坠，Whitesmith从白天锻到黑夜，又从黑夜锻到白天，但她最不缺的就是真诚和毅力。机械师从始至终在一旁看着，他知道这件事不论要花费多久，都只能由她亲手完成。\n最后，当挂坠终于完工，机械师削去了宝石上的一个面。这颗宝石映出的辉光再也不会完美地落在它的正中央，但这样，它看起来才更像Whitesmith的眼睛。\n在此之后，Whitesmith的锻炉再也没能燃起火焰。那天晚上，机械师一个人喝光了工作间门口所有的酒。\n\n“第一次见面的时候，我问她为什么不把轮椅换成自动的。她说，因为她的手还能动。\n“这就是我留在罗德岛的理由。”\n——机械师"
+        "    메커니스트는 좀처럼 작업복을 벗는 법이 없다.\n    물론, 잡초처럼 뻗친 머리카락이나 수면 부족으로 인해 수시로 커졌다 작아지기를 반복하는 동공을 굳이 보고 싶어 하는 사람이 있다는 뜻은 아니지만, 그가 작업복을 입은 채 식탁에 앉아 있을 때면, 약간의 의아함을 느끼게 된다.\n    '언제든 바로 업무에 돌입하기 위함'이라는 것이 우리의 첫 번째 추측이었다. 기가 막힌 영감이 막 떠오른 사람이 실험실 문 앞에서 번거로운 작업복 착용 절차를 거쳐야 한다는 사실을 깨달았을 때, 그 심정이 얼마나 절망적일지 상상하기란 어렵지 않다.\n    하지만 메커니스트의 기술력이라면 작업복을 신속하게 입고 벗을 수 있도록 도와주는 장치를 만드는 것쯤은 식은 죽 먹기였을 것이다. 적어도 작업복을 온종일 입고 있어서 생기는 온갖 불편함을 기꺼이 감수해야 할 만큼 어려운 일은 아니었을 것이다.\n    나중이 되어서야 우리는 그가 그 어떤 불편함도 '감수'하고 있지 않다는 사실을 알게 되었다.\n    움직임이 불편하다고? 신발 밑창에 숨겨진 바퀴와 가스 분사 장치의 생각은 다를 것이다.\n    너무 덥지 않냐고? 내장된 에어컨과 팬, 그리고 쿨링 패치가 그 문제를 해결해 준다.\n    가려울 때는 어떻게 하냐고? 작업복 안쪽 앞뒤에 하나씩 달린 소형 기계손이 레일을 따라 위아래로 이동하며 발바닥을 제외한 모든 피부를 긁어줄 수 있다.\n    얼굴을 보여야 할 때는 어떻게 하냐고? 오랜만에 컬럼비아로 돌아가 임무 차 볼보트 코친스키 본부에 출입했을 때, 사람들은 그의 작업복 디스플레이에 컬럼비아식 욕설이 스크롤되는 광경을 감상해야만 했다.\n    이 작업복이라는 한 겹의 장벽은 수많은 일상적 문제들을 메커니스트가 가장 자신 있어 하는 상황, 즉 기계적인 수단으로 해결할 수 있는 영역으로 치환해 주었다.\n    만약 당신이 이 일로 메커니스트를 칭찬한다면, 그는 그저 자신만의 방식으로 일할 뿐이라며 정중하게 대답할 것이다. 비록 그의 표정을 볼 수는 없겠지만, 작업복 안에서 소형 기계손이 그의 머리를 긁적이는 소리만큼은 똑똑히 들을 수 있을 것이다.",
+        "    메커니스트가 처음 우리 모임에 나타났을 때, 그는 아직 정예 오퍼레이터가 아니었어.\n    그때는 우리의 형편이 그리 좋지 못했을 때라, 모임을 가져도 기뻐하는 사람이 거의 없었지. 미저리의 얼굴만 봐도 알 수 있었어. 미저리는 겉으로는 미안해하긴 했지만, 상황을 비관적으로 바라볼 때면 항상…… 마치 모두의 수명이 얼마 남지 않은 듯한 눈빛을 하곤 했으니까. 라이디언은 가끔 덴디와 액시의 손을 잡게 하고 장단에 맞춰 테이블 위에서 몇 바퀴 돌게 만들곤 했지만, 원래 라이디언은 직접 무대에 올라 춤을 추던 사람이었어. 로고스는 가끔 자신의 기괴한 주문으로 모두를 웃기려 시도했지만, 그 역시 분위기에 너무 어긋나는 장난은 치지 않으려고 조심하고 있었지.\n    남은 것은 라디오 소리뿐이었어.\n    바로 그런 상황에서, 메커니스트는 아무렇지도 않게 공구함을 들고 우리 사이를 가로질러 벽에 걸린 온도계처럼 생긴 장치를 만지작거리기 시작했어. 그건 녀석이 컬럼비아에서 가져온 물건 중 하나였는데, 툭하면 고장이 나는 모양인지 우리가 모임을 가질 때마다 고치러 오더군.\n    녀석이 뚝딱거리며 망치질을 시작하자 라디오 가사는 잘 들리지 않게 되었고, 대신 발밑에서 로도스 아일랜드가 모래와 자갈을 짓밟고 지나가는 소리 같은 다른 소리들에 주의를 기울이게 되었어.\n    “너희 중에 도대체 누가 자꾸 열을 냈다가 식혔다가 하는 거야?” 메커니스트가 갑자기 고개를 돌리며 이렇게 묻더라고.\n    로고스는 멋쩍은 표정으로 자신이 들고 있던 술병, 반은 얼어붙고 반은 불타오르고 있던 그 술병을 바라보았지.\n    “열역학이시여.” 메커니스트는 투덜거리며 단열재 한 롤을 휙 던져주었어.\n    나는 그런 녀석을 바라보며 갑자기 뜬금없이 이런 말을 내뱉었어. “우리의 삶이 아직 끝난 건 아니야. 적어도 저 녀석은 여전히 자기 물건을 고치고 있으니까.”\n    결국, 모두들 웃음을 터뜨리고 말았지.\n——Ace\n\n    메커니스트가 합류한 후에야 우리는 점차 다양한 게임과 대회를 개최하는 습관을 갖게 되었어.\n    그는 웬만한 림 빌리턴 사람들보다 뛰어난 승부사였고, 웬만한 라이타니엔 사람들보다 보드빌 흉내를 더 능청스럽게 냈지. 그는 모든 브랜드의 담배 카드와 그에 대응하는 베팅 규칙을 꿰고 있었고, SF 잡지에 실린 퍼즐 게임에도 통달해 있었어. 과거에 그가 이런 방식으로 어떻게 투자자들의 환심을 샀는지는 알 길이 없으나, 이런 자잘한 것들로 자신을 즐겁게 만드는 그의 능숙한 모습만큼은 우리 모두가 똑똑히 목격했지. 더 나아가 그는 클립 펜싱 매치나 감자 타지 않게 볶기 대회 같은 황당무계한 규칙을 스스로 만들어낸 뒤, 기꺼이 모두를 그 혼돈의 도박판으로 끌어들였어.\n    모이는 타이밍에 따라 우리는 울고, 웃고, 떠들고, 침묵했지만, 메커니스트만큼은 언제나 한결같이 똑같은 일을 하고 있었어. 만약 우리가 그와 함께 놀 기분이 아니라면 그는 혼자 구조적 원리와 함께 놀았고, 3명이 필요할 때면 자신의 등 뒤에 달린 기계 팔까지 동원했지.\n    도박판이 끝나고 알코올이 몸에 충분히 퍼지면, 그는 시를 짓기 시작했어. 마치 물리학 전문 서적을 도가니에 통째로 넣고 휘젓는 듯한 기묘한 시였지. 그가 최근 지은 시의 결말은 이렇다.\n    “시간의 흐름 속에서 연속적인 대칭을 이루는 자, 그 삶 속의 보존량은 생명 그 자체이다.”\n    게다가, 그는 묻지도 않았는데 내 말을 멋대로 통역해 버리는 경우가 잦았으니, 나 역시 가끔은 그의 시를 번역해 주는 게 공평하겠지. 파종 시기, 바느질하는 방법, 그리고 치스티비스트를 도축하는 솜씨만을 평생의 규칙으로 삼은 농부가 이 대지에서 그 어떤 천지개벽이 일어난다 한들 자신의 삶을 의심하지 않듯, 삶의 규칙이 절대 깨지지 않는 사람이라면, 그 삶의 의미 또한 절대 사라지지 않아.\n    여기에 농담을 하나 더 덧붙여야 할 것 같군. 메커니스트는 자신이 바로 그런 부류의 사람이라는 것을 전혀 자각하지 못해.\n    그리고 이 사실은 참으로 우리 모두를 묘하게 안심시켜. 그래서 가끔 우리는 아무런 이유도 없이 이런 말을 툭 던지곤 해.\n    “우리의 삶이 아직 끝난 건 아니군. 적어도 메커니스트는 여전히 시를 읊고 있으니까.”\n——로고스",
+        "    이곳 특허국에서 일한 지도 벌써 5년째다.\n    딸이 나중에 커서 아빠 같은 일을 하고 싶다고 말했다며 선생님이 전해주길래, 나도 최대한 진심을 담아 칭찬을 건넬 수밖에 없었다. 어차피 다음에 또 선생님께 부탁해서 반 학생 전체에게 우리의 설문조사지를 돌려야 하니까.\n    매일의 업무는 10제곱미터도 채 되지 않는 캡슐형 실험실 안에서 진행된다. 기술 부서에서 선별한 특허를 우리에게 보내주면, 우리는 마치 '새 장난감을 얻은 어린아이'처럼 머릿속으로 떠올릴 수 있는 모든 상황에 그 기술을 적용해 본다. 노인용 전동차의 방진 베어링을 받았다면, 솜사탕 기계의 회전축으로 써보는 건 어떨까?\n    설문조사지는 바로 이럴 때 유용하게 쓰인다. 이공계 대학에서 배운 지식은 잠시 접어두고, 우리는 우선 이 나라에 존재할 법한 모든 수요를 파악해야 한다. 내가 초등학생들이 학용품으로 기싸움을 벌일 때 쓰는 '계급 분류'까지 꿰고 있게 될 줄이야.\n    윗선의 말에 따르면, 우리는 아무도 돈을 지불하지 않을 법한 특허 하나를 가져다가, 반드시 생산에 들어가 이익을 창출할 수 있는 10개, 20개의 '응용 특허'로 탈바꿈시키는 일을 하고 있다고 한다. 물론 이 '응용 특허'의 소유권은 원본 특허의 발명가와 아무런 상관이 없으며, 우리와도 무관하다. 그것들은 전부 컬럼비아의 소유다.\n——컬럼비아 지식재산권 및 특허국의 한 연구원\n\n    결의안이 통과되자 권력은 마치 둑이 터진 것처럼 특허국으로 쏟아졌다. 관리국더러 실물이나 상대하라고 내버려 두자, 특허국이 몰수하는 것은 발상 그 자체니까.\n    특허국 단속원의 표준 장비는 볼펜 2자루, 특허 신청서 한 묶음, 그리고 휴대용 문 개방기 하나다. 이것만 있으면 그들은 특허국의 인증을 받지 않은 모든 기술 설계를 샅샅이 찾아낼 수 있다. 사적으로 생산했다고? 위법이다. 도면을 판매했다고? 위법이다. 그냥 혼자 썼다고? 잠재적인 위법 위험이 존재한다.\n    진정으로 가치 있는 모든 설계는 반드시 특허로 등록되어야 한다. 그래야 특허 응용부의 연구원들이 그것을 바탕으로 새로운 응용 방식을 수배로 부풀려 낼 수 있기 때문이다. 발명가가 진심으로 특허의 '보호'를 필요로 하는지는 중요하지 않다.\n    이 결의안이 막 통과되었을 때 얼마나 많은 불만이 터져 나왔을지는 불 보듯 뻔했다. 특허국은 자신들의 권위를 세우기 위해 충분히 위협적인 본보기 사건을 하나 만들어 낼 필요가 있었다.\n    볼보트 코친스키에서 아주 적절한 희생양을 보내왔다. 자신의 작품을 지키는 데 너무 집착한 나머지 그들과 완전히 척을 져버린 엘라피아인 엔지니어였다. 그들은 그 엔지니어의 실험실을 샅샅이 뒤졌고, 회사에 납품한 설계를 제외한 다른 모든 것들, 이를테면 그가 사적으로 생산해 이익을 취하려 했던 것들, 모교에 교구로 기증했던 것들, 그리고 본인이 쓰려고 만들었던 것들 전부가 몰수 대상이 되었으며, 거액의 벌금까지 부과되었다.\n    물론 특허국은 결국 아무것도 몰수하지 못했다. 그 엘라피아인은 도면을 챙겨 국외의 의료 기업으로 도망쳐 버렸기 때문이다. 하지만 덕분에 특허국은 그의 신분이 의심스럽고 동기가 불순하다는 소문을 대대적으로 퍼뜨려 몰수 작업의 정당성을 입증할 수 있었다.\n\n[이함 신청서]\n    자체 적응형 온도 조절 시스템이 이 함선에서도 정식으로 가동되기 시작하면, 나는 컬럼비아로 돌아가겠다.\n    귀사에 감사를 표하지. 내가 가져온 모든 기술이 합리적으로 활용되었으니, 내가 이곳에 온 목적은 이미 완벽히 달성된 셈이야.\n    컬럼비아로 돌아가는 것이 내게 위험한 일이라는 것은 잘 알고 있지만, 내 직감은 사건의 다른 이면에 주목하라고 재촉하고 있어.\n    많은 이들이 국가를 기계에 비유하지. 정치적 주장을 펼치기 위해서든, 정치적 비판을 던지기 위해서든. 하지만 이번 일을 겪은 후, 나는 확실하게 깨달았어.\n    컬럼비아는 하나의 기계다.\n    나는 여전히 그 국가를 조금도 인정하지 않지만, 그 국가의 작동 논리만큼은…… 기계 특유의 순수한 이성과 효율성을 지니고 있어. 내가 피해자인지 아닌지 따위는 아무런 영향도 주지 못하지. 나는 음모론을 좋아하지 않지만, 만약 누군가 이 나라가 근본적으로 정말 하나의 기계에 의해 작동하고 있다고 말한다면, 나는 전혀 이상하게 여기지 않을 거야.\n    호기심이 동한다.\n\n    이 신청서는 메커니스트의 작업대 아래에 깔려 있으며, 인사부에는 단 한 번도 제출되지 않았다.",
+        "[비객관적 이력 발췌, p.04]\n    메커니스트는 진심으로 로도스 아일랜드를 떠나 컬럼비아로 돌아갈 생각을 했다. 그때만 해도 그는 아직 화이트스미스를 알지 못했다.\n    화이트스미스가 먼저 그를 찾아왔다. 그녀를 본 메커니스트가 한 첫마디는, 어째서 휠체어를 자동 휠체어로 바꾸지 않느냐는 질문이었다. 그녀에게는 충분히 그럴 능력이 있었기 때문이다.\n    천재들만의 묵계였을 것이다. 메커니스트는 화이트스미스를 제대로 알기도 전에 그녀의 혈관 속에 피 대신 쇳물이 흐르고 있음을 알아보았고, 화이트스미스 역시 메커니스트를 보기도 전에 그의 머릿속이 온통 톱니바퀴로 맞물려 있다는 것을 짐작했다. 화이트스미스는 자신의 신체 상태를 잘 알고 있었고, 로도스 아일랜드 공방에 후임자가 필요하다는 사실 또한 알고 있었다. 그리고 마침, 메커니스트가 가장 적절한 때에 찾아온 것이다.\n    다만 그녀조차도 메커니스트가 이 일에 그토록 서툴 줄은 미처 예상하지 못했다. 그가 처음 정예 오퍼레이터들의 장비 유지보수 및 제작 업무를 맡았을 때, 그의 작품 중 제대로 쓸 수 있는 것은 단 하나도 없었다. 그가 사흘 밤낮으로 정성껏 다듬은 컴파운드 보우는 스톰아이의 손에 쥐어지자마자 불과 3분 만에 산산조각이 났고, 튕겨 나간 활시위는 하마터면 스톰아이의 뿔 절반을 날려버릴 뻔했다.\n    다음 날, 메커니스트의 작업실 문 앞에 플라스틱 바구니 하나가 놓였고, 그 안에는 위스키 1병이 들어 있었다. 그 후 한동안 메커니스트는 작업실 밖으로 한 발자국도 나오지 않았고, 문 앞의 바구니에는 매일 술이 1병씩 늘어났다. 메커니스트는 근무 시간 중에는 절대 술을 입에 대지 않았다. 그는 문제를 완벽히 해결한 뒤에 마시기 위해 술을 남겨둔 것이라 말했다. 때가 되면, 요 며칠간 마시고 싶어도 꾹 참아야 했던 술들을 단숨에 들이켤 것이라고 했다.\n    그가 왜 그토록 집착했는지 이해하기 어렵지 않았다. 비록 그가 늘 헬멧을 쓰고 있었음에도 모두가 눈치챌 수 있을 정도로, 그가 20년 넘게 굳게 믿어왔던 진리가 로도스 아일랜드에서 산산조각 나버렸기 때문이다. 그는 마치 물리 법칙의 화신과도 같았던 자신의 완벽한 설계가 왜 정예 오퍼레이터들의 손에만 들어가면 그토록 무용지물이 되어버리는지 도무지 이해할 수 없었다. 그는 하루에 5번씩 도면을 수정하며 설계를 반복했지만, 결과는 여전히 그의 뜻대로 되지 않았다.\n    다른 사람의 공정을 이어받는 것도, 사람을 기준으로 기계를 조정하는 것도 당시의 그에게는 너무나 낯선 일이었다. 당시의 그는, 규칙 따위는 안중에도 없는 정예 오퍼레이터들에게 진정으로 필요한 것은 사실 아주 사소하고 기묘한 '결함'뿐이라는 사실을 아직 이해하지 못하고 있었다.\n\n[비객관적 이력 발췌, p.11]\n    그 무렵 화이트스미스의 상태는 이미 심각하게 악화되어 있었고, 공방은 일찌감치 메커니스트가 전권을 맡아 관리하고 있었다. 하지만 어느 날, 화이트스미스는 무언가를 다시 한번 단조하고 싶다고 말했다.\n    그렇게 화이트스미스는 오랜만에 단조로에 불을 지폈다. 원래는 누군가의 무기를 고쳐주려 했던 것이지만, 메커니스트는 밀린 무기 수리 요청은 자신이 전부 처리해 두었다고 말했다. 이 마지막 순간만큼은, 메커니스트 역시 화이트스미스의 단조로가 오직 그녀 자신만을 위해 타오르기를 간절히 바랐다.\n    화이트스미스가 사용해야 할 모든 설비를 메커니스트는 아주 적절한 수준으로 개조해 두었다. 모든 공정은 여전히 수동으로 조작해야 했지만, 각 조작은 아주 미세한 움직임만으로도 무리 없이 완료될 수 있었다. 당시에는 팔을 들어 올리는 것조차 힘겨워했던 화이트스미스라도 충분히 다룰 수 있을 정도였다.\n    아주 작은 펜던트 하나를 화이트스미스는 낮부터 밤까지, 그리고 다시 밤부터 낮까지 단조했다. 하지만 화이트스미스에게 가장 넘쳐나는 것은 진심과 끈기였다. 메커니스트는 처음부터 끝까지 그녀의 곁을 지켜보았다. 그는 이 작업이 얼마나 오랜 시간을 필요로 하든, 반드시 화이트스미스가 직접 본인의 손으로 완성해야만 한다는 것을 너무도 잘 알고 있었다.\n    마침내 펜던트가 완성되었을 때, 메커니스트는 보석의 한 면을 미세하게 깎아냈다. 이 보석이 반사하는 빛은 두 번 다시 완벽하게 정중앙에 맺히지 않게 되었지만, 이래야만 화이트스미스의 눈동자와 훨씬 더 닮아 보였기 때문이다.\n    그 이후로 화이트스미스의 단조로에는 두 번 다시 불꽃이 피어오르지 않았다. 그날 밤, 메커니스트는 홀로 작업실 문 앞에 쌓여 있던 모든 술을 비웠다.\n\n    “처음 만났을 때, 왜 휠체어를 자동 휠체어로 바꾸지 않느냐고 물었어. 근데, 그 사람은 자신의 손이 아직 움직일 수 있기 때문이라고 대답하더군.\n    “이게 내가 로도스 아일랜드에 남은 이유야.”\n——메커니스트"
       ],
       "classConversionRecord": []
     },
@@ -47166,8 +48434,8 @@
       {
         "moduleId": "uniequip_002_mcnist",
         "moduleIcon": "SO-A",
-        "moduleName": "机械师特勤证章",
-        "moduleDescription": "精英干员机械师，特别外勤干员权限现已开放\n已为其配置集成战略系列任务定向战术选择\n特别颁发此证章\n以兹证明\n“协议成立。”",
+        "moduleName": "메커니스트의 특근 배지",
+        "moduleDescription": "    정예 오퍼레이터 메커니스트의 특별 외근 권한 개방, 본 오퍼레이터를 위한 통합 전략 작전에서의 맞춤형 전략 적용 완료. 이에 따라 특별히 본 배지를 수여한다. “협의 성립!”",
         "phases": [
           {
             "candidates": [
@@ -47189,7 +48457,7 @@
                 "requiredPotentialRank": 0,
                 "talentEffect": null,
                 "talentIndex": -1,
-                "traitEffect": "在【沉沦者的黑流树海】中，攻击被自身或召唤物阻挡的敌人时攻击力提升至150%",
+                "traitEffect": "통합 전략 [침몰자의 블랙 플로우]에서, 자신 또는 소환물이 저지한 적을 공격 시 공격력이 150%로 증가",
                 "traitEffectType": "update",
                 "tokenAttributeBlackboard": {}
               }
@@ -47213,9 +48481,9 @@
                 "displayRange": false,
                 "range": null,
                 "requiredPotentialRank": 0,
-                "talentEffect": "持续时间无限",
+                "talentEffect": "무한 지속",
                 "talentIndex": 0,
-                "traitEffect": "在【沉沦者的黑流树海】中，攻击被自身或召唤物阻挡的敌人时攻击力提升至150%",
+                "traitEffect": "통합 전략 [침몰자의 블랙 플로우]에서, 자신 또는 소환물이 저지한 적을 공격 시 공격력이 150%로 증가",
                 "traitEffectType": "update",
                 "tokenAttributeBlackboard": {}
               }
@@ -47239,9 +48507,9 @@
                 "displayRange": false,
                 "range": null,
                 "requiredPotentialRank": 0,
-                "talentEffect": "持续时间无限",
+                "talentEffect": "무한 지속",
                 "talentIndex": 0,
-                "traitEffect": "在【沉沦者的黑流树海】中，攻击被自身或召唤物阻挡的敌人时攻击力提升至150%",
+                "traitEffect": "통합 전략 [침몰자의 블랙 플로우]에서, 자신 또는 소환물이 저지한 적을 공격 시 공격력이 150%로 증가",
                 "traitEffectType": "update",
                 "tokenAttributeBlackboard": {}
               }
@@ -47263,8 +48531,8 @@
             "buffId": "manu_formula_spd[011]",
             "minElite": "PHASE_0",
             "minLevel": 1,
-            "name": "作战指导录像",
-            "description": "进驻制造站时，<@cc.kw>作战记录</>类配方的生产力<@cc.vup>+30%</>",
+            "name": "작전 지도 비디오",
+            "description": "제조소에 배치 시, <@cc.kw>작전기록</>류에 대한 생산력 <@cc.vup>+30%</>",
             "skillIcon": "bskill_man_exp2"
           }
         ]
@@ -47275,8 +48543,8 @@
             "buffId": "manu_prod_cost_min[001]",
             "minElite": "PHASE_2",
             "minLevel": 1,
-            "name": "“我睡过了”",
-            "description": "进驻制造站时，若单次工作时长达到<@cc.vup>12</>小时，生产力<@cc.vup>+10%</>",
+            "name": "'늦잠 자버렸어'",
+            "description": "제조소에 배치 시, 단일 작업 시간이 <@cc.vup>12</>시간에 도달하면 생산력 <@cc.vup>+10%</>",
             "skillIcon": "bskill_man_spd_mechanist"
           }
         ]
@@ -336394,6 +337662,22 @@
       },
       {
         "type": "skin",
+        "name": "검은 날개 아래",
+        "skinId": "char_4133_logos@sale#21",
+        "illustId": "illust_char_4133_logos_sale#21",
+        "avatarId": "char_4133_logos_sale#21",
+        "portraitId": "char_4133_logos_sale#21",
+        "dynIllustId": "dyn_illust_char_4133_logos_sale#21",
+        "displaySkin": {
+          "modelName": "Logos",
+          "drawerList": [
+            "Skade"
+          ]
+        },
+        "voiceId": null
+      },
+      {
+        "type": "skin",
         "name": "찬란한 평온",
         "skinId": "char_4133_logos@ambienceSynesthesia#6",
         "illustId": "illust_char_4133_logos_ambienceSynesthesia#6",
@@ -351317,6 +352601,22 @@
           "modelName": "Ascalon",
           "drawerList": [
             "Cenm0"
+          ]
+        },
+        "voiceId": null
+      },
+      {
+        "type": "skin",
+        "name": "옥빛 누대 위에",
+        "skinId": "char_4132_ascln@sale#21",
+        "illustId": "illust_char_4132_ascln_sale#21",
+        "avatarId": "char_4132_ascln_sale#21",
+        "portraitId": "char_4132_ascln_sale#21",
+        "dynIllustId": null,
+        "displaySkin": {
+          "modelName": "Ascalon",
+          "drawerList": [
+            "若干爪"
           ]
         },
         "voiceId": null
@@ -1031231,7 +1032531,7 @@
       },
       {
         "type": "skin",
-        "name": "底绒舞会",
+        "name": "솜털 무도회",
         "skinId": "char_4198_christ@epoque#56",
         "illustId": "illust_char_4198_christ_epoque#56",
         "avatarId": "char_4198_christ_epoque#56",
@@ -1454018,6 +1455318,22 @@
           "modelName": "Amiya",
           "drawerList": [
             "唯@W"
+          ]
+        },
+        "voiceId": null
+      },
+      {
+        "type": "skin",
+        "name": "일렁이는 달빛",
+        "skinId": "char_002_amiya@sale#21",
+        "illustId": "illust_char_002_amiya_sale#21",
+        "avatarId": "char_002_amiya_sale#21",
+        "portraitId": "char_002_amiya_sale#21",
+        "dynIllustId": "dyn_illust_char_002_amiya_sale#21",
+        "displaySkin": {
+          "modelName": "Amiya",
+          "drawerList": [
+            "温泉瓜"
           ]
         },
         "voiceId": null

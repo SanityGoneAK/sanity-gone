@@ -113,7 +113,7 @@
   },
   "char_4230_mcnist": {
     "charId": "char_4230_mcnist",
-    "name": "Mechanist",
+    "name": "메커니스트",
     "slug": "mechanist",
     "position": "MELEE",
     "rarity": 6,

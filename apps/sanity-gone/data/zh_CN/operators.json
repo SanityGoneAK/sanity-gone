@@ -43061,7 +43061,10 @@
     "charId": "char_4230_mcnist",
     "slug": "mechanist",
     "serverLocales": [
-      "zh_CN"
+      "zh_CN",
+      "en_US",
+      "ja_JP",
+      "ko_KR"
     ],
     "skillData": [
       {
@@ -45237,7 +45240,10 @@
         "charId": "token_10069_mcnist_mcgraf",
         "slug": "structural-principle",
         "serverLocales": [
-          "zh_CN"
+          "zh_CN",
+          "en_US",
+          "ja_JP",
+          "ko_KR"
         ],
         "skillData": [
           {
@@ -332608,6 +332614,22 @@
       },
       {
         "type": "skin",
+        "name": "栖玄羽",
+        "skinId": "char_4133_logos@sale#21",
+        "illustId": "illust_char_4133_logos_sale#21",
+        "avatarId": "char_4133_logos_sale#21",
+        "portraitId": "char_4133_logos_sale#21",
+        "dynIllustId": "dyn_illust_char_4133_logos_sale#21",
+        "displaySkin": {
+          "modelName": "Logos",
+          "drawerList": [
+            "Skade"
+          ]
+        },
+        "voiceId": null
+      },
+      {
+        "type": "skin",
         "name": "辉煌的静谧",
         "skinId": "char_4133_logos@ambienceSynesthesia#6",
         "illustId": "illust_char_4133_logos_ambienceSynesthesia#6",
@@ -347531,6 +347553,22 @@
           "modelName": "Ascalon",
           "drawerList": [
             "Cenm0"
+          ]
+        },
+        "voiceId": null
+      },
+      {
+        "type": "skin",
+        "name": "驻玉台",
+        "skinId": "char_4132_ascln@sale#21",
+        "illustId": "illust_char_4132_ascln_sale#21",
+        "avatarId": "char_4132_ascln_sale#21",
+        "portraitId": "char_4132_ascln_sale#21",
+        "dynIllustId": null,
+        "displaySkin": {
+          "modelName": "Ascalon",
+          "drawerList": [
+            "若干爪"
           ]
         },
         "voiceId": null
@@ -1448888,6 +1448926,22 @@
           "modelName": "Amiya",
           "drawerList": [
             "唯@W"
+          ]
+        },
+        "voiceId": null
+      },
+      {
+        "type": "skin",
+        "name": "溶溶月",
+        "skinId": "char_002_amiya@sale#21",
+        "illustId": "illust_char_002_amiya_sale#21",
+        "avatarId": "char_002_amiya_sale#21",
+        "portraitId": "char_002_amiya_sale#21",
+        "dynIllustId": "dyn_illust_char_002_amiya_sale#21",
+        "displaySkin": {
+          "modelName": "Amiya",
+          "drawerList": [
+            "温泉瓜"
           ]
         },
         "voiceId": null
